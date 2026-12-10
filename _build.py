@@ -270,11 +270,20 @@ page('agenda.html', 'Agenda · Hormones Zen',
      'Les prochains ateliers, conférences et cercles de femmes de l’association Hormones Zen.',
      f'''<section class="p-hero"><div class="wrap narrow">
  <span class="eyebrow">Agenda</span><h1>Nos rendez-vous</h1>
- <p class="lead">Ateliers, conférences et cercles de femmes. Les prochaines dates sont en cours de programmation avec plusieurs mairies parisiennes.</p>
+ <p class="lead">Ateliers, conférences et cercles de femmes. De février à juin 2027, un atelier par mois sur un thème différent ; les dates et lieux sont en cours de programmation avec plusieurs mairies parisiennes.</p>
 </div></section>
 <section><div class="wrap narrow">
- <h2>À venir</h2>
- <div class="card" style="margin-top:16px"><h3>Prochaines dates bientôt annoncées</h3><p>Pour être prévenue dès qu’un atelier est programmé près de chez vous, écrivez-nous ou suivez <b>@hormoneszen</b> sur Instagram et Facebook.</p><div class="btns"><a class="btn btn-p" href="mailto:{MAIL}?subject=Me%20pr%C3%A9venir%20des%20prochains%20ateliers">{ICO["mail"]}Être prévenue</a><a class="btn btn-o" href="https://wa.me/{WA}" target="_blank" rel="noopener">{ICO["wa"]}WhatsApp</a></div></div>
+ <h2>À venir : un atelier par mois, de février à juin 2027</h2>
+ <p>Cinq thèmes, cinq rendez-vous. Dates et lieux en cours de programmation avec nos structures partenaires : ils seront annoncés ici.</p>
+ <ul class="tl">
+  <li><span class="d">Février 2027</span><div><b>Stress, cortisol et hormones : sortir du mode survie.</b> Comprendre ce que le stress et la charge mentale font aux hormones, et retrouver des gestes simples pour souffler. Pour toutes, de 18 à 60 ans.</div></li>
+  <li><span class="d">Mars 2027</span><div><b>Règles douloureuses, endométriose, SOPK : comprendre, s’aider, savoir quand consulter.</b> Des repères clairs pour ne plus banaliser la douleur, autour du 8 mars et de la Journée mondiale de l’endométriose. Pour les adolescentes et les jeunes femmes.</div></li>
+  <li><span class="d">Avril 2027</span><div><b>Fibromes, règles abondantes et fatigue : ce que les femmes afro-descendantes doivent savoir.</b> Un sujet fréquent et trop peu abordé : reconnaître les signes, en parler à son médecin, prendre soin de soi au quotidien.</div></li>
+  <li><span class="d">Mai 2027</span><div><b>Mères épuisées : charge mentale, sommeil et post-partum.</b> Un temps pour les mamans, à l’approche de la fête des mères, pour poser le fardeau et repartir avec des ressources.</div></li>
+  <li><span class="d">Juin 2027</span><div><b>Glycémie, ventre et fringales : l’assiette qui équilibre les hormones.</b> Comprendre les pics de sucre et composer des repas qui apaisent, avec dégustations et recettes inspirées des cuisines africaines.</div></li>
+ </ul>
+ <p class="mini">Nos ateliers sont des temps d’information et d’échange. Ils ne remplacent pas un avis médical.</p>
+ <div class="card" style="margin-top:24px"><h3>Être prévenue des dates</h3><p>Pour savoir dès qu’un de ces ateliers est programmé près de chez vous, écrivez-nous ou suivez <b>@hormoneszen</b> sur Instagram et Facebook.</p><div class="btns"><a class="btn btn-p" href="mailto:{MAIL}?subject=Me%20pr%C3%A9venir%20des%20prochains%20ateliers">{ICO["mail"]}Être prévenue</a><a class="btn btn-o" href="https://wa.me/{WA}" target="_blank" rel="noopener">{ICO["wa"]}WhatsApp</a></div></div>
  <h2 style="margin-top:48px">Ils ont eu lieu</h2>
  <ul class="tl">
   <li><span class="d">5 déc. 2026</span><div><b>Ménopause &amp; Renaissance</b>, atelier-conférence au MINA, le marché de créateur·ice·s africain·e·s, Paris 17e. Une dizaine de participantes, près d’une heure et demie d’échanges.<img src="assets/img/atelier-mina-2026.webp" alt="Affiche de l’atelier-conférence Ménopause et Renaissance au MINA, le 5 décembre 2026" width="800" height="875" style="display:block;width:100%;max-width:340px;height:auto;margin-top:16px;border-radius:18px;box-shadow:var(--shadow)"></div></li>
