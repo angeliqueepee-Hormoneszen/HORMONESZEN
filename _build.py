@@ -15,7 +15,7 @@ HA_PAGE = 'https://www.helloasso.com/associations/hormoneszen'
 RNA = 'W751286329'
 SIEGE = '88 boulevard Saint-Germain, 75005 Paris'
 
-NAV = [('index.html', 'Accueil'), ('association.html', 'L’association'), ('ateliers.html', 'Ateliers'),
+NAV = [('index.html', 'Accueil'), ('association.html', 'L’association'), ('ateliers.html', 'Ateliers'), ('nyango.html', 'Nyango'),
        ('agenda.html', 'Agenda'), ('partenaires.html', 'Partenaires & presse'), ('soutenir.html', 'Nous soutenir')]
 
 ICO = {
@@ -112,7 +112,7 @@ def page(fname, title, desc, body, current=None):
     <img class="fb" src="assets/img/hormoneszen-logo.png" alt="Hormones Zen" width="180" height="125" style="background:#FAF6EE;border-radius:14px;padding:6px">
     <p>Association loi 1901 d’éducation et de prévention en santé hormonale féminine, de l’adolescence à la ménopause.</p>
    </div>
-   <div><h4>L’association</h4><ul><li><a href="association.html">Qui sommes-nous</a></li><li><a href="ateliers.html">Ateliers et conférences</a></li><li><a href="agenda.html">Agenda</a></li><li><a href="soutenir.html">Adhérer, faire un don</a></li></ul></div>
+   <div><h4>L’association</h4><ul><li><a href="association.html">Qui sommes-nous</a></li><li><a href="ateliers.html">Ateliers et conférences</a></li><li><a href="nyango.html">Nyango, action humanitaire</a></li><li><a href="agenda.html">Agenda</a></li><li><a href="soutenir.html">Adhérer, faire un don</a></li></ul></div>
    <div><h4>Collectivités</h4><ul><li><a href="partenaires.html">Devenir partenaire</a></li><li><a href="partenaires.html#presse">Espace presse</a></li><li><a href="contact.html">Organiser un atelier</a></li></ul></div>
    <div><h4>Nous suivre</h4><ul><li><a href="https://www.instagram.com/hormoneszen" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61575293000595" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@hormoneszen" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@HormoneZen" target="_blank" rel="noopener">YouTube</a></li></ul></div>
   </div>
@@ -160,6 +160,15 @@ page('index.html', 'Hormones Zen · Association de santé hormonale féminine, P
   <ul class="checks"><li>Un langage clair, sans jargon</li><li>Des repères pour savoir quand consulter un médecin ou une sage-femme</li><li>Des approches naturelles présentées avec discernement</li><li>Un ancrage dans les cultures et les cuisines de chacune</li></ul>
  </div>
  <figure class="portrait"><img src="assets/img/atelier-mina-2026.webp" alt="Affiche de l’atelier-conférence Ménopause et Renaissance au MINA, le 5 décembre 2026" width="800" height="875"><figcaption>Ménopause &amp; Renaissance<span>Atelier-conférence au MINA, 5 décembre 2026</span></figcaption></figure>
+</div></section>
+
+<section><div class="wrap split">
+ <div>
+  <span class="eyebrow">Action humanitaire</span><h2>Nyango, une appli qui parle aux futures mamans</h2>
+  <p>88 réponses audio gratuites pour accompagner la grossesse dans les villages d’Afrique francophone, même sans savoir lire et sans internet. L’association soutient sa diffusion auprès des femmes qui en ont le plus besoin.</p>
+  <div class="btns"><a class="btn btn-p" href="nyango.html">Découvrir Nyango</a></div>
+ </div>
+ <figure class="portrait" style="max-width:260px"><img src="assets/img/ny1.webp" alt="Écran d’accueil de l’application Nyango" width="390" height="780" style="aspect-ratio:390/780"><figcaption>Nyango<span>88 réponses audio</span></figcaption></figure>
 </div></section>
 
 <section><div class="wrap">
@@ -265,6 +274,67 @@ page('agenda.html', 'Agenda · Hormones Zen',
  </ul>
 </div></section>
 ''' + band('Vous voulez accueillir une date ?', 'Mairie, association, entreprise : proposez-nous un lieu et un public.', '<a class="btn btn-g" href="partenaires.html">Devenir partenaire</a>'))
+
+
+# ---------------- Nyango
+NY = 'https://mussima.fr/installer-nyango.html'
+page('nyango.html', 'Nyango, une appli qui parle aux futures mamans · Hormones Zen',
+     'Nyango : 88 réponses audio gratuites pour les futures mamans des zones rurales d’Afrique francophone, sans internet et partageables par WhatsApp. Une action humanitaire soutenue par Hormones Zen.',
+     f"""<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Action humanitaire</span><h1>Nyango, une appli qui parle aux futures mamans</h1>
+ <p class="lead">88 réponses audio, gratuites, pour accompagner la grossesse et les premiers jours du bébé dans les villages d’Afrique francophone. Même sans savoir lire. Même sans internet.</p>
+ <div class="btns"><a class="btn btn-p" href="#agir">{ICO["heart"]}Agir avec nous</a><a class="btn btn-o" href="{NY}" target="_blank" rel="noopener">Découvrir l’appli</a></div>
+</div></section>
+
+<section><div class="wrap split">
+ <div>
+  <span class="eyebrow">Pourquoi Nyango</span><h2>Là où l’information n’arrive pas</h2>
+  <p>Dans beaucoup de villages, les futures mamans sont loin d’un centre de santé. Beaucoup sont très jeunes, parfois quinze ans, et lisent peu. Une infirmière exerçant en brousse le résume simplement : il n’y a souvent aucun suivi de grossesse, et les signes de danger ne sont pas reconnus à temps.</p>
+  <p>Nyango est née de ce constat. Elle met dans le téléphone que ces femmes ont déjà une voix rassurante, en français simple, qui répond aux questions que l’on n’ose pas toujours poser, et qui dit clairement quand il faut partir au centre de santé.</p>
+ </div>
+ <figure class="portrait" style="max-width:300px"><img src="assets/img/ny1.webp" alt="Écran d’accueil de l’application Nyango" width="390" height="780" style="aspect-ratio:390/780"><figcaption>Nyango<span>Ma grossesse en questions</span></figcaption></figure>
+</div></section>
+
+<section class="alt"><div class="wrap">
+ <div class="sec-head center"><span class="eyebrow">Ce que contient Nyango</span><h2>Simple, gratuite, faite pour le terrain</h2></div>
+ <div class="grid g3">
+  <div class="card"><h3>88 réponses audio</h3><p>Enregistrées par Angélique Epée : grossesse, accouchement, allaitement, premiers jours du bébé, perte d’un bébé.</p></div>
+  <div class="card"><h3>Les signes de danger en premier</h3><p>Saignements, fièvre, maux de tête, convulsions : ce qui impose d’aller tout de suite au centre de santé.</p></div>
+  <div class="card"><h3>Un calendrier illustré</h3><p>Mois par mois, les repères et les gestes à faire, sans avoir besoin de lire.</p></div>
+  <div class="card"><h3>Sans internet</h3><p>Une fois installée, l’appli fonctionne partout, même là où le réseau ne passe pas.</p></div>
+  <div class="card"><h3>Partagée par WhatsApp</h3><p>D’une femme à l’autre, d’une sage-femme à ses patientes, sans boutique d’applications.</p></div>
+  <div class="card"><h3>Respectueuse</h3><p>Aucun compte, aucune donnée collectée, aucune publicité. Gratuite pour toutes.</p></div>
+ </div>
+ <p class="notice" style="margin-top:24px"><b>Un pont vers le soin, jamais un substitut.</b> Nyango ne remplace ni la sage-femme, ni l’infirmière, ni le médecin. Elle aide à poser les bonnes questions, à reconnaître les signes d’alerte et à se rendre au centre de santé au bon moment.</p>
+</div></section>
+
+<section><div class="wrap narrow">
+ <span class="eyebrow">Où en est le projet</span><h2>Premiers pas au Cameroun</h2>
+ <ul class="tl">
+  <li><span class="d">Déc. 2026</span><div><b>Lancement.</b> Les 88 audios sont enregistrés, l’appli Android est disponible gratuitement, et la diffusion commence au Cameroun par WhatsApp.</div></li>
+  <li><span class="d">2027</span><div><b>Élargir.</b> Former des relais sur place (sages-femmes, animatrices, associations de femmes), faire valider les contenus par des professionnels de santé, et enregistrer des versions en langues locales là où le besoin se confirme.</div></li>
+ </ul>
+</div></section>
+
+<section class="alt" id="agir"><div class="wrap">
+ <div class="sec-head center"><span class="eyebrow">Agir avec nous</span><h2>Chacun peut aider Nyango à aller plus loin</h2></div>
+ <div class="grid g3">
+  <div class="card"><h3>Devenir relais</h3><p>Vous êtes sage-femme, infirmière, animatrice, membre d’une association de femmes, en Afrique ou dans la diaspora ? Recevez l’appli et transmettez-la aux futures mamans autour de vous.</p><a class="more" href="mailto:{MAIL}?subject=Devenir%20relais%20Nyango">Devenir relais →</a></div>
+  <div class="card"><h3>Diffuser avec votre structure</h3><p>Centres de santé, ONG, réseaux de santé communautaire, collectivités : intégrons Nyango à vos programmes de santé maternelle.</p><a class="more" href="mailto:{MAIL}?subject=Partenariat%20Nyango">Proposer un partenariat →</a></div>
+  <div class="card"><h3>Financer de nouveaux contenus</h3><p>Traductions en langues locales, nouveaux audios, formation des relais : un don ou un mécénat fait avancer le projet.</p><a class="more" href="soutenir.html">Soutenir l’association →</a></div>
+ </div>
+</div></section>
+
+<section><div class="wrap split">
+ <div>
+  <span class="eyebrow">Installer Nyango</span><h2>Gratuite, pour Android et en ligne</h2>
+  <p>Scannez le code ou ouvrez la page d’installation : elle explique pas à pas comment installer Nyango sur un téléphone Android, ou l’utiliser en ligne. La page peut être envoyée telle quelle par WhatsApp.</p>
+  <div class="btns"><a class="btn btn-p" href="{NY}" target="_blank" rel="noopener">Page d’installation</a></div>
+  <p class="mini" style="margin-top:14px">Nyango est éditée par Mussima, l’entreprise d’Angélique Epée. L’association Hormones Zen soutient sa diffusion auprès des femmes qui en ont le plus besoin.</p>
+ </div>
+ <div class="card center" style="max-width:300px;justify-self:center"><img src="assets/img/qr-nyango.png" alt="QR code vers la page d’installation de Nyango" width="240" height="240" style="width:220px;height:220px;margin:0 auto"><p style="margin:10px 0 0;font-weight:700">Installer Nyango</p></div>
+</div></section>
+""" + band('Vous voulez aider Nyango ?', 'Relais, partenaire ou donateur : écrivez-nous, nous vous répondons personnellement.', f'<a class="btn btn-g" href="mailto:{MAIL}?subject=Nyango">{ICO["mail"]}{MAIL}</a>'))
 
 # ---------------- Partenaires & presse
 page('partenaires.html', 'Partenaires et presse · Hormones Zen',
