@@ -153,13 +153,12 @@ page('index.html', 'Hormones Zen · Association de santé hormonale féminine, P
  </div>
 </div></section>
 
-<section class="alt"><div class="wrap split">
+<section class="alt"><div class="wrap narrow">
  <div>
   <span class="eyebrow">Pour qui</span><h2>Toutes les femmes, des jeunes filles aux femmes ménopausées</h2>
   <p>Nos actions s’adressent aux adolescentes, aux femmes en âge de procréer, aux futures et jeunes mamans, et aux femmes en périménopause et ménopause. Nous portons une attention particulière aux femmes africaines et afrodescendantes vivant en France, dont les besoins sont trop peu pris en compte.</p>
   <ul class="checks"><li>Un langage clair, sans jargon</li><li>Des repères pour savoir quand consulter un médecin ou une sage-femme</li><li>Des approches naturelles présentées avec discernement</li><li>Un ancrage dans les cultures et les cuisines de chacune</li></ul>
  </div>
- <figure class="portrait"><img src="assets/img/atelier-mina-2026.webp" alt="Affiche de l’atelier-conférence Ménopause et Renaissance au MINA, le 5 décembre 2026" width="800" height="875"><figcaption>Ménopause &amp; Renaissance<span>Atelier-conférence au MINA, 5 décembre 2026</span></figcaption></figure>
 </div></section>
 
 <section><div class="wrap split">
@@ -234,7 +233,16 @@ page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
  </div>
  <p class="center" style="margin-top:24px">D’autres thèmes peuvent être construits sur mesure : cycles et syndrome prémenstruel, adolescence, grossesse et post-partum, santé hormonale au travail.</p>
 </div></section>
-<section class="alt" id="formats"><div class="wrap split">
+<section class="alt"><div class="wrap split">
+ <div>
+  <span class="eyebrow">Notre dernier atelier</span><h2>Ménopause &amp; Renaissance au MINA</h2>
+  <p>Le 5 décembre 2026, l’association a animé un atelier-conférence au MINA, le marché de créateur·ice·s africain·e·s, à Paris. Une dizaine de femmes, près d’une heure et demie d’échanges : comprendre la transition hormonale, reconnaître les changements, découvrir des solutions naturelles et concrètes.</p>
+  <p>Pas de cours magistral, mais un temps de partage où chacune a pris la parole, des plus timides aux plus volubiles. C’est cette méthode que nous proposons aux mairies et aux structures.</p>
+  <div class="btns"><a class="btn btn-p" href="mailto:{MAIL_AT}?subject=Organiser%20un%20atelier">{ICO["mail"]}Accueillir cet atelier</a></div>
+ </div>
+ <figure class="portrait"><img src="assets/img/atelier-mina-2026.webp" alt="Affiche de l’atelier-conférence Ménopause et Renaissance au MINA, le 5 décembre 2026" width="800" height="875"><figcaption>Ménopause &amp; Renaissance<span>MINA, Paris, 5 décembre 2026</span></figcaption></figure>
+</div></section>
+<section id="formats"><div class="wrap split">
  <div>
   <span class="eyebrow">Comment ça se passe</span><h2>Une méthode éprouvée</h2>
   <ol class="steps">
@@ -252,7 +260,7 @@ page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
   <a class="btn btn-p" href="mailto:{MAIL_AT}?subject=Organiser%20un%20atelier">{ICO["mail"]}Organiser un atelier</a>
  </div>
 </div></section>
-<section><div class="wrap narrow">
+<section class="alt"><div class="wrap narrow">
  <span class="eyebrow">Ressources gratuites</span><h2>Pour aller plus loin après l’atelier</h2>
  <p>Les participantes repartent avec des outils gratuits créés par Angélique Epée : l’application <a href="https://mussima.fr/mafo.html" target="_blank" rel="noopener">Mafo</a> pour la périménopause et la ménopause, l’application audio <a href="https://mussima.fr/nyango.html" target="_blank" rel="noopener">Nyango</a> pour la grossesse, et le podcast HormonesZen sur <a href="https://open.spotify.com/show/4NzC1UsA0jLHVyaeM6UFED" target="_blank" rel="noopener">Spotify</a>.</p>
 </div></section>
