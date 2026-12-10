@@ -1,0 +1,360 @@
+# Générateur du site de l'association Hormones Zen (hormoneszen.com)
+# python3 build.py  -> écrit les pages HTML à la racine
+import json
+
+SITE = 'https://hormoneszen.com/'
+MAIL = 'contact@hormoneszen.com'
+MAIL_AT = 'ateliers@hormoneszen.com'
+MAIL_PR = 'presse@hormoneszen.com'
+WA = '33763562515'
+WA_TXT = '+33 7 63 56 25 15'
+# Liens HelloAsso : à renseigner dès qu'ils sont connus ('' = bouton « bientôt »)
+HA_ADH = ''
+HA_DON = ''
+HA_PAGE = 'https://www.helloasso.com/associations/hormoneszen'
+RNA = 'W751286329'
+SIEGE = '88 boulevard Saint-Germain, 75005 Paris'
+
+NAV = [('index.html', 'Accueil'), ('association.html', 'L’association'), ('ateliers.html', 'Ateliers'),
+       ('agenda.html', 'Agenda'), ('partenaires.html', 'Partenaires & presse'), ('soutenir.html', 'Nous soutenir')]
+
+ICO = {
+ 'heart': '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C.9 8.1 3.3 4.5 6.9 4.5c2 0 3.4 1.1 5.1 3 1.7-1.9 3.1-3 5.1-3 3.6 0 6 3.6 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg>',
+ 'mail': '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg>',
+ 'wa': '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>',
+}
+
+
+def mail(a=MAIL, sujet=''):
+    q = ('?subject=' + sujet.replace(' ', '%20')) if sujet else ''
+    return f'<a href="mailto:{a}{q}">{a}</a>'
+
+
+def ha_btn(url, label, cls='btn btn-p'):
+    if url:
+        return f'<a class="{cls}" href="{url}" target="_blank" rel="noopener">{ICO["heart"]}{label}</a>'
+    return f'<a class="{cls}" href="contact.html">{ICO["heart"]}{label}<small>bientôt en ligne sur HelloAsso, écrivez-nous</small></a>'
+
+
+def page(fname, title, desc, body, current=None):
+    url = SITE if fname == 'index.html' else SITE + fname
+    nav = ''.join(f'<a href="{h}"' + (' aria-current="page"' if h == (current or fname) else '') + f'>{t}</a>' for h, t in NAV)
+    ld = ''
+    if fname == 'index.html':
+        ld = '<script type="application/ld+json">' + json.dumps({
+            "@context": "https://schema.org", "@type": "NGO", "name": "Hormones Zen",
+            "alternateName": "Association Hormones Zen", "url": SITE,
+            "logo": SITE + "assets/img/hormoneszen-logo.png",
+            "description": "Association loi 1901 d’éducation et de prévention en santé hormonale féminine : ateliers, conférences et cercles de femmes, de l’adolescence à la ménopause.",
+            "email": MAIL, "address": {"@type": "PostalAddress", "streetAddress": "88 boulevard Saint-Germain", "postalCode": "75005", "addressLocality": "Paris", "addressCountry": "FR"},
+            "founder": {"@type": "Person", "name": "Angélique Epée"},
+            "sameAs": ["https://www.instagram.com/hormoneszen", "https://www.tiktok.com/@hormoneszen", "https://www.facebook.com/profile.php?id=61575293000595", "https://www.youtube.com/@HormoneZen"]
+        }, ensure_ascii=False) + '</script>\n'
+    html = f'''<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<meta name="theme-color" content="#FAF6EE">
+<link rel="canonical" href="{url}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{url}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Hormones Zen">
+<meta property="og:image" content="{SITE}assets/img/hormoneszen-logo.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.hz-logo{{width:100%;max-width:380px;}}
+.brand img{{}}
+.mini{{font-size:.95rem;color:var(--muted)}}
+.g2{{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){{.g2{{grid-template-columns:1fr}}}}
+.p-hero{{background:linear-gradient(180deg,var(--mist),var(--ivory))}}
+.p-hero .wrap.narrow{{display:block}}
+.card .btns{{margin-top:14px}}
+.hero-logo{{background:transparent;box-shadow:none;border:0;padding:0;text-align:center}}
+.portrait figcaption{{white-space:normal;width:max-content;max-width:88%}}
+.portrait figcaption span{{display:block}}
+.facts{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}}
+.facts div{{background:var(--white);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}}
+.facts b{{display:block;font-family:Lora,serif;font-size:1.9rem;color:var(--forest)}}
+@media (max-width:720px){{.facts{{grid-template-columns:1fr}}}}
+.tl{{list-style:none;padding:0;margin:20px 0 0}}
+.tl li{{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--ivory-2)}}
+.tl .d{{font-family:Lora,serif;font-weight:700;color:var(--forest)}}
+@media (max-width:560px){{.tl li{{grid-template-columns:1fr;gap:4px}}}}
+.kv{{display:grid;grid-template-columns:200px 1fr;gap:8px 18px;margin:16px 0}}
+.kv dt{{font-weight:700}} .kv dd{{margin:0}}
+@media (max-width:560px){{.kv{{grid-template-columns:1fr}}}}
+</style>
+{ld}</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="index.html" aria-label="Hormones Zen, accueil"><img src="assets/img/hormoneszen-logo.png" alt="Hormones Zen" width="75" height="52"></a>
+  <button class="burger" aria-expanded="false" aria-controls="menu" onclick="var t=document.getElementById('top');var o=t.classList.toggle('nav-open');this.setAttribute('aria-expanded',o)"><span></span>Menu</button>
+  <nav class="menu" id="menu" aria-label="Navigation principale">{nav}<a class="cta" href="contact.html">Contact</a></nav>
+ </div>
+</header>
+<main id="contenu">
+{body}
+</main>
+<footer>
+ <div class="wrap">
+  <div class="foot">
+   <div>
+    <img class="fb" src="assets/img/hormoneszen-logo.png" alt="Hormones Zen" width="180" height="125" style="background:#FAF6EE;border-radius:14px;padding:6px">
+    <p>Association loi 1901 d’éducation et de prévention en santé hormonale féminine, de l’adolescence à la ménopause.</p>
+   </div>
+   <div><h4>L’association</h4><ul><li><a href="association.html">Qui sommes-nous</a></li><li><a href="ateliers.html">Ateliers et conférences</a></li><li><a href="agenda.html">Agenda</a></li><li><a href="soutenir.html">Adhérer, faire un don</a></li></ul></div>
+   <div><h4>Collectivités</h4><ul><li><a href="partenaires.html">Devenir partenaire</a></li><li><a href="partenaires.html#presse">Espace presse</a></li><li><a href="contact.html">Organiser un atelier</a></li></ul></div>
+   <div><h4>Nous suivre</h4><ul><li><a href="https://www.instagram.com/hormoneszen" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61575293000595" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@hormoneszen" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@HormoneZen" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Association Hormones Zen · {SIEGE}</span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a></span></div>
+  <p style="font-size:.82rem;margin-top:14px;opacity:.8">Les actions de l’association sont éducatives et préventives. Elles ne remplacent pas une consultation médicale.</p>
+ </div>
+</footer>
+</body>
+</html>
+'''
+    open(fname, 'w', encoding='utf-8').write(html)
+
+
+def band(t, p, btn):
+    return f'<section><div class="wrap"><div class="band"><div><h2>{t}</h2><p>{p}</p></div>{btn}</div></div></section>'
+
+
+# ---------------- Accueil
+page('index.html', 'Hormones Zen · Association de santé hormonale féminine, Paris',
+     'Hormones Zen, association loi 1901 : ateliers, conférences et cercles de femmes sur la santé hormonale, de l’adolescence à la ménopause, avec les mairies et les structures publiques.',
+     f'''<section class="hero"><div class="wrap">
+ <div>
+  <span class="eyebrow">Association loi 1901 · Paris</span>
+  <h1>Comprendre son corps, à chaque âge de la vie</h1>
+  <p class="lead">Hormones Zen mène des actions d’éducation et de prévention en santé hormonale féminine : ateliers, conférences et cercles de femmes, avec les mairies, les centres sociaux, les associations et les entreprises.</p>
+  <div class="btns"><a class="btn btn-p" href="ateliers.html">Découvrir nos ateliers</a><a class="btn btn-o" href="partenaires.html">Collectivités et partenaires</a></div>
+ </div>
+ <div class="hero-logo"><img class="hz-logo" src="assets/img/hormoneszen-logo.png" alt="Logo Hormones Zen : profil de femme au turban, bleu nuit et or" width="360" height="250"></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">Notre mission</span><h2>Que chaque femme sache ce qui se passe dans son corps, et quand consulter</h2>
+ <p>Règles douloureuses, fertilité, grossesse, périménopause : la santé hormonale touche toutes les femmes, à tous les âges. Pourtant l’information de prévention reste rare, souvent mal adaptée, et elle atteint encore moins les femmes africaines et afrodescendantes. Hormones Zen veut changer cela, avec des rencontres simples, chaleureuses et sans jugement.</p></div>
+ <div class="grid g3">
+  <div class="card"><h3>Ateliers collectifs</h3><p>Alimentation, cycles, ménopause : des thèmes concrets, expliqués simplement, avec des dégustations et des gestes à refaire chez soi.</p><a class="more" href="ateliers.html">Voir les ateliers →</a></div>
+  <div class="card"><h3>Conférences de prévention</h3><p>Pour un public large, dans une mairie, une médiathèque, une entreprise ou un événement : comprendre, défaire les idées reçues, savoir quand consulter.</p><a class="more" href="ateliers.html#formats">Les formats →</a></div>
+  <div class="card"><h3>Cercles de femmes</h3><p>Des temps de parole où chacune peut s’exprimer sans être jugée, partager son expérience et repartir moins seule.</p><a class="more" href="agenda.html">L’agenda →</a></div>
+ </div>
+</div></section>
+
+<section class="alt"><div class="wrap split">
+ <div>
+  <span class="eyebrow">Pour qui</span><h2>Toutes les femmes, des jeunes filles aux femmes ménopausées</h2>
+  <p>Nos actions s’adressent aux adolescentes, aux femmes en âge de procréer, aux futures et jeunes mamans, et aux femmes en périménopause et ménopause. Nous portons une attention particulière aux femmes africaines et afrodescendantes vivant en France, dont les besoins sont trop peu pris en compte.</p>
+  <ul class="checks"><li>Un langage clair, sans jargon</li><li>Des repères pour savoir quand consulter un médecin ou une sage-femme</li><li>Des approches naturelles présentées avec discernement</li><li>Un ancrage dans les cultures et les cuisines de chacune</li></ul>
+ </div>
+ <figure class="portrait"><img src="assets/img/atelier-mina-2026.webp" alt="Affiche de l’atelier-conférence Ménopause et Renaissance au MINA, le 5 décembre 2026" width="800" height="875"><figcaption>Ménopause &amp; Renaissance<span>Atelier-conférence au MINA, 5 décembre 2026</span></figcaption></figure>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-head center"><span class="eyebrow">Agir ensemble</span><h2>Trois manières de nous rejoindre</h2></div>
+ <div class="grid g3">
+  <div class="card"><h3>Vous êtes une mairie ou une structure</h3><p>Accueillez un atelier ou une conférence dans votre commune, votre centre social ou votre entreprise.</p><a class="more" href="partenaires.html">Devenir partenaire →</a></div>
+  <div class="card"><h3>Vous voulez participer</h3><p>Retrouvez les prochaines dates et soyez prévenue des nouveaux ateliers près de chez vous.</p><a class="more" href="agenda.html">Voir l’agenda →</a></div>
+  <div class="card"><h3>Vous voulez nous soutenir</h3><p>Adhérez à l’association ou faites un don : chaque soutien permet d’ouvrir de nouveaux ateliers gratuits.</p><a class="more" href="soutenir.html">Nous soutenir →</a></div>
+ </div>
+</div></section>
+''' + band('Organiser un atelier dans votre commune', 'Écrivez-nous en indiquant votre structure, votre public et vos disponibilités. Nous construisons le format avec vous.', f'<a class="btn btn-g" href="mailto:{MAIL_AT}?subject=Organiser%20un%20atelier">{ICO["mail"]}{MAIL_AT}</a>'))
+
+# ---------------- L'association
+page('association.html', 'L’association · Hormones Zen',
+     'Hormones Zen, association loi 1901 fondée par Angélique Epée, naturopathe : objet, valeurs et fonctionnement.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Qui sommes-nous</span><h1>Une association d’éducation à la santé hormonale féminine</h1>
+ <p class="lead">Hormones Zen est une association loi 1901, dont le siège est à Paris. Elle agit exclusivement dans le champ de l’éducation pour la santé et de l’intérêt général.</p>
+</div></section>
+<section><div class="wrap split">
+ <div>
+  <h2>Notre objet</h2>
+  <ul class="checks">
+   <li>La prévention et l’éducation à la santé hormonale féminine, à tous les âges de la vie</li>
+   <li>L’organisation d’ateliers collectifs, de conférences, de séminaires et de cercles de femmes : déséquilibres hormonaux, fertilité, maternité, ménopause</li>
+   <li>La promotion des approches naturopathiques, de la phytothérapie et des médecines traditionnelles africaines appliquées à la santé féminine</li>
+   <li>La diffusion d’informations scientifiques et pratiques au grand public, notamment aux femmes africaines et afrodescendantes vivant en France</li>
+   <li>Des partenariats avec des professionnels de santé, des associations communautaires et des institutions publiques</li>
+   <li>La publication de supports éducatifs : guides, livres, contenus numériques</li>
+  </ul>
+  <p class="notice">L’association ne réalise aucune consultation médicale individuelle ni aucune prestation de soin.</p>
+ </div>
+ <figure class="portrait"><img src="assets/img/angelique-epee.webp" alt="Portrait d’Angélique Epée" width="720" height="765"><figcaption>Angélique Epée<span>Fondatrice et présidente</span></figcaption></figure>
+</div></section>
+<section class="alt"><div class="wrap narrow">
+ <span class="eyebrow">La fondatrice</span><h2>Angélique Epée, naturopathe</h2>
+ <p>Née à Douala, au Cameroun, Angélique Epée est naturopathe, spécialisée dans la santé hormonale féminine. Formée d’abord à la philosophie, elle relie dans sa pratique la naturopathie moderne, la médecine traditionnelle chinoise et les savoirs ancestraux africains.</p>
+ <p>Elle est l’autrice de la collection Hormones Zen, quatre livres pour chaque saison de la vie d’une femme : <i>Adolescence &amp; Hormones</i>, <i>La Femme que je suis</i>, <i>Les Saisons d’une Maman</i> et <i>Ménopause &amp; Renaissance</i>. Ses consultations, ses livres et ses applications sont portés par son entreprise, <a href="https://mussima.fr" target="_blank" rel="noopener">Mussima</a> ; l’association porte les actions collectives et de prévention.</p>
+</div></section>
+<section><div class="wrap narrow">
+ <span class="eyebrow">Nos valeurs</span><h2>Ce qui guide nos actions</h2>
+ <div class="grid g3" style="margin-top:20px">
+  <div class="card"><h3>Comprendre avant d’agir</h3><p>Expliquer le corps sans jargon, pour que chacune puisse faire ses propres choix.</p></div>
+  <div class="card"><h3>Un pont vers le soin</h3><p>Le naturel avec discernement, toujours en complément du suivi médical.</p></div>
+  <div class="card"><h3>Sans jugement</h3><p>Chaque femme parle librement, des plus timides aux plus volubiles.</p></div>
+ </div>
+ <h2 style="margin-top:40px">L’association en bref</h2>
+ <dl class="kv"><dt>Forme</dt><dd>Association loi 1901</dd><dt>Siège</dt><dd>{SIEGE}</dd><dt>Numéro RNA</dt><dd>{RNA}</dd><dt>Présidente</dt><dd>Angélique Epée</dd><dt>Contact</dt><dd>{mail()}</dd></dl>
+</div></section>
+''' + band('Rejoignez l’association', 'Adhérer, c’est soutenir la prévention et être prévenue en priorité des ateliers.', '<a class="btn btn-g" href="soutenir.html">Adhérer ou donner</a>'))
+
+# ---------------- Ateliers
+page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
+     'Ateliers et conférences de santé hormonale féminine pour les mairies, centres sociaux, associations et entreprises : alimentation, ménopause, cycles.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Ateliers et conférences</span><h1>Apprendre ensemble, dans la bonne humeur</h1>
+ <p class="lead">Des interventions ludiques et accessibles à toutes, des jeunes filles aux femmes ménopausées. Plus qu’un cours, un temps d’échange où chacune repart avec des gestes concrets.</p>
+</div></section>
+<section><div class="wrap">
+ <div class="grid g2">
+  <div class="card"><span class="tag">Alimentation · tous âges</span><h3>Ton corps change, ton assiette aussi</h3><p><b>Manger juste, de l’adolescence à la ménopause.</b> Ce dont le corps a besoin à chaque âge, expliqué simplement, avec des dégustations de jus, de fruits et de légumes pendant l’exposé.</p><p class="mini">Environ 1 heure · jusqu’à 30 personnes</p></div>
+  <div class="card"><span class="tag">Ménopause</span><h3>Ménopause &amp; Renaissance</h3><p><b>Et si la ménopause était ton meilleur recommencement ?</b> Comprendre la transition hormonale, reconnaître les changements, découvrir des solutions naturelles et concrètes, et faire de ce passage une nouvelle étape.</p><p class="mini">30 minutes à 1 h 30 avec les échanges · ouvert à toutes et tous</p></div>
+ </div>
+ <p class="center" style="margin-top:24px">D’autres thèmes peuvent être construits sur mesure : cycles et syndrome prémenstruel, adolescence, grossesse et post-partum, santé hormonale au travail.</p>
+</div></section>
+<section class="alt" id="formats"><div class="wrap split">
+ <div>
+  <span class="eyebrow">Comment ça se passe</span><h2>Une méthode éprouvée</h2>
+  <ol class="steps">
+   <li><b>En amont</b>, nous construisons le format avec vous : public, durée, lieu, jauge, thème.</li>
+   <li><b>Nous allons à la rencontre des participantes</b> avant l’atelier, pour que chacune se sente attendue.</li>
+   <li><b>Pendant l’atelier</b>, pas de lecture de diapositives : des explications claires, des expériences partagées, des recettes et des conseils dans les deux sens.</li>
+   <li><b>Chacune prend la parole</b>, des plus timides aux plus volubiles, sans jugement.</li>
+   <li><b>À la fin</b>, chaque participante repart avec des repères concrets et des ressources gratuites.</li>
+  </ol>
+ </div>
+ <div class="card">
+  <h3>Pour les organisateurs</h3>
+  <ul class="checks"><li>Mairies, centres sociaux, maisons des associations</li><li>Médiathèques, maisons de santé, PMI</li><li>Associations de femmes et communautaires</li><li>Entreprises et comités sociaux et économiques</li><li>Événements, salons, marchés de créateurs</li></ul>
+  <p class="mini">Conditions et tarifs sur demande, selon le format et le public.</p>
+  <a class="btn btn-p" href="mailto:{MAIL_AT}?subject=Organiser%20un%20atelier">{ICO["mail"]}Organiser un atelier</a>
+ </div>
+</div></section>
+<section><div class="wrap narrow">
+ <span class="eyebrow">Ressources gratuites</span><h2>Pour aller plus loin après l’atelier</h2>
+ <p>Les participantes repartent avec des outils gratuits créés par Angélique Epée : l’application <a href="https://mussima.fr/mafo.html" target="_blank" rel="noopener">Mafo</a> pour la périménopause et la ménopause, l’application audio <a href="https://mussima.fr/nyango.html" target="_blank" rel="noopener">Nyango</a> pour la grossesse, et le podcast HormonesZen sur <a href="https://open.spotify.com/show/4NzC1UsA0jLHVyaeM6UFED" target="_blank" rel="noopener">Spotify</a>.</p>
+</div></section>
+''' + band('Un atelier pour votre public ?', 'Dites-nous qui vous accueillez et quand : nous vous répondons avec une proposition.', f'<a class="btn btn-g" href="mailto:{MAIL_AT}?subject=Organiser%20un%20atelier">{ICO["mail"]}Nous écrire</a>'))
+
+# ---------------- Agenda
+page('agenda.html', 'Agenda · Hormones Zen',
+     'Les prochains ateliers, conférences et cercles de femmes de l’association Hormones Zen.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Agenda</span><h1>Nos rendez-vous</h1>
+ <p class="lead">Ateliers, conférences et cercles de femmes. Les prochaines dates sont en cours de programmation avec plusieurs mairies parisiennes.</p>
+</div></section>
+<section><div class="wrap narrow">
+ <h2>À venir</h2>
+ <div class="card" style="margin-top:16px"><h3>Prochaines dates bientôt annoncées</h3><p>Pour être prévenue dès qu’un atelier est programmé près de chez vous, écrivez-nous ou suivez <b>@hormoneszen</b> sur Instagram et Facebook.</p><div class="btns"><a class="btn btn-p" href="mailto:{MAIL}?subject=Me%20pr%C3%A9venir%20des%20prochains%20ateliers">{ICO["mail"]}Être prévenue</a><a class="btn btn-o" href="https://wa.me/{WA}" target="_blank" rel="noopener">{ICO["wa"]}WhatsApp</a></div></div>
+ <h2 style="margin-top:48px">Ils ont eu lieu</h2>
+ <ul class="tl">
+  <li><span class="d">5 déc. 2026</span><div><b>Ménopause &amp; Renaissance</b>, atelier-conférence au MINA, le marché de créateur·ice·s africain·e·s, Paris 17e. Une dizaine de participantes, près d’une heure et demie d’échanges.</div></li>
+ </ul>
+</div></section>
+''' + band('Vous voulez accueillir une date ?', 'Mairie, association, entreprise : proposez-nous un lieu et un public.', '<a class="btn btn-g" href="partenaires.html">Devenir partenaire</a>'))
+
+# ---------------- Partenaires & presse
+page('partenaires.html', 'Partenaires et presse · Hormones Zen',
+     'Mairies, collectivités, associations, entreprises et médias : travailler avec l’association Hormones Zen.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Collectivités et partenaires</span><h1>Agissons ensemble pour la santé des femmes</h1>
+ <p class="lead">Hormones Zen travaille avec les mairies, les centres sociaux, les associations, les professionnels de santé et les entreprises pour porter la prévention au plus près des femmes.</p>
+</div></section>
+<section><div class="wrap">
+ <div class="grid g3">
+  <div class="card"><h3>Ce que nous apportons</h3><ul class="checks"><li>Des ateliers clés en main, adaptés à votre public</li><li>Une intervenante naturopathe et autrice</li><li>Des ressources gratuites pour les participantes</li></ul></div>
+  <div class="card"><h3>Ce que vous apportez</h3><ul class="checks"><li>Un lieu et un créneau</li><li>Le relais auprès de vos publics</li><li>Si possible, un soutien à l’organisation</li></ul></div>
+  <div class="card"><h3>Ce que nous construisons</h3><ul class="checks"><li>Des cycles d’ateliers dans la durée</li><li>Des actions lors des temps forts : journée des droits des femmes, journée mondiale de la ménopause</li><li>Des projets financés à plusieurs</li></ul></div>
+ </div>
+</div></section>
+<section class="alt"><div class="wrap split">
+ <div>
+  <span class="eyebrow">Documents</span><h2>Dossier pour les mairies et les partenaires</h2>
+  <p>Présentation de l’association, catalogue des ateliers, références et conditions : nous vous envoyons le dossier complet sur simple demande, avec une proposition adaptée à votre structure.</p>
+  <div class="btns"><a class="btn btn-p" href="mailto:{MAIL_AT}?subject=Demande%20de%20dossier%20partenaire">{ICO["mail"]}Recevoir le dossier</a></div>
+ </div>
+ <div class="card">
+  <h3>L’association en bref</h3>
+  <dl class="kv"><dt>Forme</dt><dd>Association loi 1901</dd><dt>Siège</dt><dd>{SIEGE}</dd><dt>RNA</dt><dd>{RNA}</dd><dt>Présidente</dt><dd>Angélique Epée</dd></dl>
+ </div>
+</div></section>
+<section id="presse"><div class="wrap narrow">
+ <span class="eyebrow">Espace presse</span><h2>Journalistes et médias</h2>
+ <p>Angélique Epée intervient sur la santé hormonale féminine, la ménopause, la maternité et les savoirs de soin africains. Interviews, chroniques, portraits, lives : écrivez-nous.</p>
+ <dl class="kv"><dt>Contact presse</dt><dd>{mail(MAIL_PR, 'Demande presse')}</dd><dt>WhatsApp</dt><dd><a href="https://wa.me/{WA}" target="_blank" rel="noopener">{WA_TXT}</a></dd><dt>Livres</dt><dd><a href="https://mussima.fr/livres.html" target="_blank" rel="noopener">La collection Hormones Zen</a></dd><dt>Podcast</dt><dd><a href="https://open.spotify.com/show/4NzC1UsA0jLHVyaeM6UFED" target="_blank" rel="noopener">HormonesZen sur Spotify</a></dd></dl>
+</div></section>
+''')
+
+# ---------------- Soutenir
+page('soutenir.html', 'Adhérer et faire un don · Hormones Zen',
+     'Soutenez l’association Hormones Zen : adhésion et dons sur HelloAsso, pour des ateliers de prévention accessibles à toutes.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Nous soutenir</span><h1>Chaque soutien ouvre un atelier de plus</h1>
+ <p class="lead">L’association vit des adhésions, des dons et du soutien de ses partenaires. Les paiements se font en toute sécurité sur HelloAsso.</p>
+</div></section>
+<section><div class="wrap">
+ <div class="grid g2">
+  <div class="card"><h3>Adhérer à l’association</h3><p>Devenez membre de Hormones Zen : vous soutenez la prévention, vous êtes prévenue en priorité des ateliers et vous pouvez participer à la vie de l’association.</p><div class="btns">{ha_btn(HA_ADH, 'J’adhère')}</div></div>
+  <div class="card"><h3>Faire un don</h3><p>Un don, même modeste, finance le matériel, les dégustations et l’accès gratuit des participantes aux ateliers.</p><div class="btns">{ha_btn(HA_DON, 'Je fais un don', 'btn btn-o')}</div></div>
+ </div>
+ <p style="margin-top:20px">Retrouvez l’association sur <a href="{HA_PAGE}" target="_blank" rel="noopener">sa page HelloAsso</a>.</p>
+ <p class="notice" style="margin-top:12px">HelloAsso est une plateforme solidaire : elle ne prélève aucune commission sur les paiements aux associations. Lors du paiement, une contribution volontaire à HelloAsso vous est proposée : elle est facultative, et vous pouvez la mettre à zéro.</p>
+</div></section>
+''' + band('Une entreprise ou une fondation ?', 'Parlons d’un partenariat ou d’un mécénat pour financer un cycle d’ateliers.', f'<a class="btn btn-g" href="mailto:{MAIL}?subject=Partenariat%20ou%20m%C3%A9c%C3%A9nat">{ICO["mail"]}Nous écrire</a>'))
+
+# ---------------- Contact
+page('contact.html', 'Contact · Hormones Zen',
+     'Contacter l’association Hormones Zen : organiser un atelier, devenir partenaire, presse, adhésion.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Contact</span><h1>Écrivez-nous</h1>
+ <p class="lead">Nous répondons personnellement, en général sous quelques jours.</p>
+</div></section>
+<section><div class="wrap">
+ <div class="grid g3">
+  <div class="card"><h3>Organiser un atelier</h3><p>Mairies, centres sociaux, associations, entreprises.</p><p>{mail(MAIL_AT, 'Organiser un atelier')}</p></div>
+  <div class="card"><h3>Presse et médias</h3><p>Interviews, chroniques, portraits.</p><p>{mail(MAIL_PR, 'Demande presse')}</p></div>
+  <div class="card"><h3>Toute autre question</h3><p>Adhésion, participation, partenariat.</p><p>{mail()}</p></div>
+ </div>
+ <div class="card" style="margin-top:22px"><h3>Par WhatsApp</h3><p>{WA_TXT}</p><a class="btn btn-o" href="https://wa.me/{WA}?text=Bonjour%2C%20je%20vous%20%C3%A9cris%20depuis%20le%20site%20Hormones%20Zen." target="_blank" rel="noopener">{ICO["wa"]}Écrire sur WhatsApp</a></div>
+ <p class="mini" style="margin-top:18px">Siège : Association Hormones Zen, {SIEGE}</p>
+</div></section>
+''')
+
+# ---------------- Mentions légales
+page('mentions-legales.html', 'Mentions légales · Hormones Zen', 'Mentions légales du site hormoneszen.com.',
+     f'''<section class="p-hero"><div class="wrap narrow"><h1>Mentions légales</h1></div></section>
+<section><div class="wrap narrow prose">
+ <h2>Éditeur du site</h2>
+ <p>Association Hormones Zen, association régie par la loi du 1er juillet 1901.<br>Siège social : {SIEGE}<br>Numéro RNA : {RNA}<br>Contact : {mail()}</p>
+ <h2>Directrice de la publication</h2><p>Angélique Epée, présidente de l’association.</p>
+ <h2>Hébergement</h2><p>GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+ <h2>Propriété intellectuelle</h2><p>Les textes, logos et visuels de ce site appartiennent à l’association Hormones Zen ou à leurs auteurs. Toute reproduction sans autorisation est interdite.</p>
+ <h2>Avertissement</h2><p>Les contenus de ce site et les actions de l’association sont informatifs, éducatifs et préventifs. Ils ne remplacent pas une consultation médicale.</p>
+</div></section>''')
+
+# ---------------- Confidentialité
+page('confidentialite.html', 'Confidentialité · Hormones Zen', 'Politique de confidentialité du site hormoneszen.com.',
+     f'''<section class="p-hero"><div class="wrap narrow"><h1>Confidentialité</h1></div></section>
+<section><div class="wrap narrow prose">
+ <h2>Ce que nous collectons</h2>
+ <p>Ce site ne dépose aucun cookie et ne contient aucun formulaire. Lorsque vous nous écrivez par e-mail ou par WhatsApp, nous utilisons vos coordonnées uniquement pour vous répondre et, si vous le demandez, pour vous prévenir des prochains ateliers.</p>
+ <h2>Adhésions et dons</h2>
+ <p>Les adhésions et les dons sont traités par HelloAsso, qui nous transmet les informations nécessaires à la gestion des membres et à l’émission des reçus. Ces données ne sont jamais revendues.</p>
+ <h2>Vos droits</h2>
+ <p>Vous pouvez demander l’accès, la rectification ou la suppression de vos données en écrivant à {mail()}. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
+</div></section>''')
+
+print('ok')
