@@ -59,6 +59,9 @@ def page(fname, title, desc, body, current=None, body_class=''):
 <meta name="description" content="{desc}">
 <meta name="theme-color" content="#FAF6EE">
 <link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="fr" href="{url}">
+<link rel="alternate" hreflang="en" href="{SITE}en/{'' if fname == 'index.html' else fname}">
+<link rel="alternate" hreflang="x-default" href="{url}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
@@ -90,6 +93,11 @@ def page(fname, title, desc, body, current=None, body_class=''):
 @media (max-width:560px){{.tl li{{grid-template-columns:1fr;gap:4px}}}}
 .kv{{display:grid;grid-template-columns:200px 1fr;gap:8px 18px;margin:16px 0}}
 .kv dt{{font-weight:700}} .kv dd{{margin:0}}
+.lang{{display:inline-flex;border:1px solid var(--gold-l);border-radius:999px;background:#fff;padding:3px;gap:2px;flex-shrink:0}}
+.lang a{{font-weight:700;font-size:.82rem;letter-spacing:.04em;color:var(--forest-d);text-decoration:none;padding:5px 10px;border-radius:999px}}
+.lang a[aria-current]{{background:var(--forest);color:#fff}}
+.menu a{{padding:8px 9px}}
+@media (max-width:920px){{.lang{{margin-left:auto;order:2}}.burger{{order:3}}}}
 @media (max-width:560px){{.kv{{grid-template-columns:1fr}}}}
 </style>
 {ld}</head>
@@ -100,6 +108,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
   <a class="brand" href="index.html" aria-label="Hormones Zen, accueil"><img src="assets/img/hormoneszen-logo.png" alt="Hormones Zen" width="75" height="52"></a>
   <button class="burger" aria-expanded="false" aria-controls="menu" onclick="var t=document.getElementById('top');var o=t.classList.toggle('nav-open');this.setAttribute('aria-expanded',o)"><span></span>Menu</button>
   <nav class="menu" id="menu" aria-label="Navigation principale">{nav}<a class="cta" href="contact.html">Contact</a></nav>
+  <div class="lang" role="group" aria-label="Langue / Language"><a href="{fname}" aria-current="true" lang="fr">FR</a><a href="en/{fname}" lang="en" hreflang="en">EN</a></div>
  </div>
 </header>
 <main id="contenu">

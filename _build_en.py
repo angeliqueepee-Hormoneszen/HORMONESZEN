@@ -1,0 +1,471 @@
+# English version of the Hormones Zen site (hormoneszen.com/en/)
+# python3 _build_en.py  -> writes the HTML pages into en/
+# Same layout and photos as the French site built by _build.py: only the text is translated.
+import json, os, re
+
+SITE = 'https://hormoneszen.com/'
+MAIL = 'contact@hormoneszen.com'
+MAIL_AT = 'ateliers@hormoneszen.com'
+MAIL_PR = 'presse@hormoneszen.com'
+WA = '33763562515'
+WA_TXT = '+33 7 63 56 25 15'
+# HelloAsso links: same values as in _build.py ('' = "coming soon" button)
+HA_ADH = ''
+HA_DON = ''
+HA_PAGE = 'https://www.helloasso.com/associations/hormoneszen'
+RNA = 'W751286329'
+SIEGE = '88 boulevard Saint-Germain, 75005 Paris, France'
+OUT = 'en'
+A = '../assets/'   # assets live at the site root
+
+NAV = [('index.html', 'Home'), ('association.html', 'About us'), ('ateliers.html', 'Workshops'), ('nyango.html', 'Nyango'),
+       ('agenda.html', 'Events'), ('partenaires.html', 'Partners & press'), ('soutenir.html', 'Support us')]
+
+# Icons copied from the French build so both versions stay identical
+_src = open('_build.py', encoding='utf-8').read()
+_svgs = re.findall(r'<svg.*?</svg>', _src)
+def _svg(marker):
+    return next(x for x in _svgs if marker in x)
+ICO = {
+    'heart': _svg('M12 21s-7.5-4.6'),
+    'mail': _svg('M3 6h18v12H3z'),
+    'wa': _svg('A10 10 0 1 0 12 2z'),
+    'android': _svg('M17.6 9.5'),
+    'wa2': _svg('A10 10 0 1012 2z'),
+    'globe': _svg('circle cx="12"'),
+    'play': _svg('M8 5v14l11-7z'),
+}
+FR_NOTE = ' <span class="mini">(in French)</span>'
+
+
+def mail(a=MAIL, subject=''):
+    q = ('?subject=' + subject.replace(' ', '%20')) if subject else ''
+    return f'<a href="mailto:{a}{q}">{a}</a>'
+
+
+def ha_btn(url, label, cls='btn btn-p'):
+    if url:
+        return f'<a class="{cls}" href="{url}" target="_blank" rel="noopener">{ICO["heart"]}{label}</a>'
+    return f'<a class="{cls}" href="contact.html">{ICO["heart"]}{label}<small>coming soon on HelloAsso, write to us</small></a>'
+
+
+def page(fname, title, desc, body, current=None, body_class=''):
+    url = SITE + 'en/' + ('' if fname == 'index.html' else fname)
+    fr_url = SITE if fname == 'index.html' else SITE + fname
+    nav = ''.join(f'<a href="{h}"' + (' aria-current="page"' if h == (current or fname) else '') + f'>{t}</a>' for h, t in NAV)
+    ld = ''
+    if fname == 'index.html':
+        ld = '<script type="application/ld+json">' + json.dumps({
+            "@context": "https://schema.org", "@type": "NGO", "name": "Hormones Zen",
+            "alternateName": "Association Hormones Zen", "url": url,
+            "logo": SITE + "assets/img/hormoneszen-logo.png",
+            "description": "French non-profit association for education and prevention in women’s hormonal health: workshops, talks and women’s circles, from adolescence to menopause.",
+            "email": MAIL, "address": {"@type": "PostalAddress", "streetAddress": "88 boulevard Saint-Germain", "postalCode": "75005", "addressLocality": "Paris", "addressCountry": "FR"},
+            "founder": {"@type": "Person", "name": "Angélique Epee"},
+            "sameAs": ["https://www.instagram.com/hormoneszen", "https://www.tiktok.com/@hormoneszen", "https://www.facebook.com/profile.php?id=61575293000595", "https://www.youtube.com/@HormoneZen"]
+        }, ensure_ascii=False) + '</script>\n'
+    html = f'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<meta name="theme-color" content="#FAF6EE">
+<link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="fr" href="{fr_url}">
+<link rel="alternate" hreflang="en" href="{url}">
+<link rel="alternate" hreflang="x-default" href="{fr_url}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{url}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:site_name" content="Hormones Zen">
+<meta property="og:image" content="{SITE}assets/img/hormoneszen-logo.png">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="stylesheet" href="{A}site.css">
+<style>
+.hz-logo{{width:100%;max-width:380px;}}
+.mini{{font-size:.95rem;color:var(--muted)}}
+.g2{{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){{.g2{{grid-template-columns:1fr}}}}
+.p-hero{{background:linear-gradient(180deg,var(--mist),var(--ivory))}}
+.p-hero .wrap.narrow{{display:block}}
+.card .btns{{margin-top:14px}}
+.hero-logo{{background:transparent;box-shadow:none;border:0;padding:0;text-align:center}}
+.portrait figcaption{{white-space:normal;width:max-content;max-width:88%}}
+.portrait figcaption span{{display:block}}
+.facts{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}}
+.facts div{{background:var(--white);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}}
+.facts b{{display:block;font-family:Lora,serif;font-size:1.9rem;color:var(--forest)}}
+@media (max-width:720px){{.facts{{grid-template-columns:1fr}}}}
+.tl{{list-style:none;padding:0;margin:20px 0 0}}
+.tl li{{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--ivory-2)}}
+.tl .d{{font-family:Lora,serif;font-weight:700;color:var(--forest)}}
+@media (max-width:560px){{.tl li{{grid-template-columns:1fr;gap:4px}}}}
+.kv{{display:grid;grid-template-columns:200px 1fr;gap:8px 18px;margin:16px 0}}
+.kv dt{{font-weight:700}} .kv dd{{margin:0}}
+.lang{{display:inline-flex;border:1px solid var(--gold-l);border-radius:999px;background:#fff;padding:3px;gap:2px;flex-shrink:0}}
+.lang a{{font-weight:700;font-size:.82rem;letter-spacing:.04em;color:var(--forest-d);text-decoration:none;padding:5px 10px;border-radius:999px}}
+.lang a[aria-current]{{background:var(--forest);color:#fff}}
+.menu a{{padding:8px 9px}}
+@media (max-width:920px){{.lang{{margin-left:auto;order:2}}.burger{{order:3}}}}
+@media (max-width:560px){{.kv{{grid-template-columns:1fr}}}}
+</style>
+{ld}</head>
+<body{(' class="'+body_class+'"') if body_class else ''}>
+<a class="skip" href="#contenu">Skip to content</a>
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="index.html" aria-label="Hormones Zen, home"><img src="{A}img/hormoneszen-logo.png" alt="Hormones Zen" width="75" height="52"></a>
+  <button class="burger" aria-expanded="false" aria-controls="menu" onclick="var t=document.getElementById('top');var o=t.classList.toggle('nav-open');this.setAttribute('aria-expanded',o)"><span></span>Menu</button>
+  <nav class="menu" id="menu" aria-label="Main navigation">{nav}<a class="cta" href="contact.html">Contact</a></nav>
+  <div class="lang" role="group" aria-label="Langue / Language"><a href="../{fname}" lang="fr" hreflang="fr">FR</a><a href="{fname}" aria-current="true" lang="en">EN</a></div>
+ </div>
+</header>
+<main id="contenu">
+{body}
+</main>
+<footer>
+ <div class="wrap">
+  <div class="foot">
+   <div>
+    <img class="fb" src="{A}img/hormoneszen-logo.png" alt="Hormones Zen" width="180" height="125" style="background:#FAF6EE;border-radius:14px;padding:6px">
+    <p>A non-profit association (French law of 1901) for education and prevention in women’s hormonal health, from adolescence to menopause.</p>
+   </div>
+   <div><h4>The association</h4><ul><li><a href="association.html">About us</a></li><li><a href="ateliers.html">Workshops and talks</a></li><li><a href="nyango.html">Nyango, humanitarian project</a></li><li><a href="agenda.html">Events</a></li><li><a href="soutenir.html">Join, donate</a></li></ul></div>
+   <div><h4>Organisations</h4><ul><li><a href="partenaires.html">Become a partner</a></li><li><a href="partenaires.html#presse">Press</a></li><li><a href="contact.html">Host a workshop</a></li></ul></div>
+   <div><h4>Follow us</h4><ul><li><a href="https://www.instagram.com/hormoneszen" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61575293000595" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@hormoneszen" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@HormoneZen" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Association Hormones Zen · {SIEGE}</span><span><a href="mentions-legales.html">Legal notice</a> · <a href="confidentialite.html">Privacy</a></span></div>
+  <p style="font-size:.82rem;margin-top:14px;opacity:.8">The association’s activities are educational and preventive. They are not a substitute for medical advice.</p>
+ </div>
+</footer>
+</body>
+</html>
+'''
+    os.makedirs(OUT, exist_ok=True)
+    open(os.path.join(OUT, fname), 'w', encoding='utf-8').write(html)
+
+
+def band(t, p, btn):
+    return f'<section><div class="wrap"><div class="band"><div><h2>{t}</h2><p>{p}</p></div>{btn}</div></div></section>'
+
+
+# ---------------- Home
+page('index.html', 'Hormones Zen · Women’s hormonal health association, Paris',
+     'Hormones Zen, a French non-profit association: workshops, talks and women’s circles on hormonal health, from adolescence to menopause, with town halls and public organisations.',
+     f'''<section class="hero"><div class="wrap">
+ <div>
+  <span class="eyebrow">Non-profit association · Paris</span>
+  <h1>Understanding your body, at every stage of life</h1>
+  <p class="lead">Hormones Zen runs education and prevention activities in women’s hormonal health: workshops, talks and women’s circles, with town halls, community centres, associations and companies.</p>
+  <div class="btns"><a class="btn btn-p" href="ateliers.html">Discover our workshops</a><a class="btn btn-o" href="partenaires.html">Local authorities and partners</a></div>
+ </div>
+ <div class="hero-logo"><img class="hz-logo" src="{A}img/hormoneszen-logo.png" alt="Hormones Zen logo: profile of a woman wearing a turban, midnight blue and gold" width="360" height="250"></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">Our mission</span><h2>That every woman knows what is happening in her body, and when to see a doctor</h2>
+ <p>Painful periods, fertility, pregnancy, perimenopause: hormonal health concerns all women, at every age. Yet prevention information remains scarce and often poorly suited. Hormones Zen wants to change that, with simple, warm and non-judgemental gatherings.</p></div>
+ <div class="grid g3">
+  <div class="card"><h3>Group workshops</h3><p>Nutrition, cycles, menopause: practical topics, explained simply, with tastings and habits to take home.</p><a class="more" href="ateliers.html">See the workshops →</a></div>
+  <div class="card"><h3>Prevention talks</h3><p>For a wide audience, in a town hall, a library, a company or at an event: understanding, debunking myths, knowing when to see a doctor.</p><a class="more" href="ateliers.html#formats">The formats →</a></div>
+  <div class="card"><h3>Women’s circles</h3><p>Safe spaces where every woman can speak without being judged, share her experience and leave feeling less alone.</p><a class="more" href="agenda.html">Events →</a></div>
+ </div>
+</div></section>
+
+<section class="alt"><div class="wrap split">
+ <div>
+  <span class="eyebrow">Who we work with</span><h2>All women, from young girls to women after menopause</h2>
+  <p>Our activities are for teenage girls, women of childbearing age, mothers-to-be and new mothers, and women in perimenopause and menopause.</p>
+  <ul class="checks"><li>Clear language, no jargon</li><li>Guidance on when to see a doctor or a midwife</li><li>Natural approaches presented with discernment</li><li>Rooted in each woman’s culture and cooking</li></ul>
+ </div>
+ <figure class="portrait"><img src="{A}img/angelique-epee-conference.webp" alt="Angélique Epee giving a prevention talk on women’s hormonal health" width="960" height="1200" loading="lazy" style="aspect-ratio:4/5;object-position:50% 20%"><figcaption>Angélique Epee<span>Prevention talk</span></figcaption></figure>
+</div></section>
+
+<section><div class="wrap split">
+ <div>
+  <span class="eyebrow">Humanitarian project</span><h2>Nyango, an app that speaks to mothers-to-be</h2>
+  <p>88 free audio answers to support pregnancy in villages of French-speaking Africa, even for women who cannot read and have no internet. The association supports its distribution to the women who need it most.</p>
+  <div class="btns"><a class="btn btn-p" href="nyango.html">Discover Nyango</a></div>
+ </div>
+ <figure class="portrait" style="max-width:260px"><img src="{A}img/ny1.webp" alt="Home screen of the Nyango app" width="390" height="780" style="aspect-ratio:390/780"><figcaption>Nyango<span>88 audio answers</span></figcaption></figure>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-head center"><span class="eyebrow">Act together</span><h2>Three ways to join us</h2></div>
+ <div class="grid g3">
+  <div class="card"><h3>You are a town hall or an organisation</h3><p>Host a workshop or a talk in your town, your community centre or your company.</p><a class="more" href="partenaires.html">Become a partner →</a></div>
+  <div class="card"><h3>You would like to take part</h3><p>Find the upcoming dates and be told about new workshops near you.</p><a class="more" href="agenda.html">See the events →</a></div>
+  <div class="card"><h3>You would like to support us</h3><p>Join the association or make a donation: every contribution helps us open new free workshops.</p><a class="more" href="soutenir.html">Support us →</a></div>
+ </div>
+</div></section>
+''' + band('Host a workshop in your town', 'Write to us with your organisation, your audience and your availability. We will design the format with you.', f'<a class="btn btn-g" href="mailto:{MAIL_AT}?subject=Hosting%20a%20workshop">{ICO["mail"]}{MAIL_AT}</a>'))
+
+# ---------------- About us
+page('association.html', 'About us · Hormones Zen',
+     'Hormones Zen, a French non-profit association founded by Angélique Epee, naturopath: purpose, values and organisation.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">About us</span><h1>An association for education in women’s hormonal health</h1>
+ <p class="lead">Hormones Zen is a non-profit association under the French law of 1901, based in Paris. It works exclusively in the fields of health education and the public interest.</p>
+</div></section>
+<section><div class="wrap narrow">
+ <div>
+  <h2>Our purpose</h2>
+  <ul class="checks">
+   <li>Prevention and education in women’s hormonal health, at every stage of life</li>
+   <li>Organising group workshops, talks, seminars and women’s circles: hormonal imbalances, fertility, motherhood, menopause</li>
+   <li>Promoting naturopathic approaches, herbal medicine and traditional African medicine applied to women’s health</li>
+   <li>Sharing scientific and practical information with the general public</li>
+   <li>Partnerships with health professionals, community associations and public institutions</li>
+   <li>Publishing educational materials: guides, books, digital content</li>
+  </ul>
+  <p class="notice">The association does not provide any individual medical consultation or any care service.</p>
+ </div>
+</div></section>
+<section class="alt"><div class="wrap split">
+ <div>
+ <span class="eyebrow">The founder</span><h2>Angélique Epee, naturopath</h2>
+ <p>Angélique Epee is a naturopath specialising in women’s hormonal health. In her practice, she brings together modern naturopathy, traditional Chinese medicine and ancestral African knowledge.</p>
+ <p>She is the author of the Hormones Zen collection, four books for each season of a woman’s life: <i>Adolescence &amp; Hormones</i>, <i>La Femme que je suis</i>, <i>Les Saisons d’une Maman</i> and <i>Ménopause &amp; Renaissance</i> (in French). Her consultations, books and apps are run by her company, <a href="https://mussima.fr" target="_blank" rel="noopener">Mussima</a>; the association runs the group and prevention activities.</p>
+ </div>
+ <figure class="portrait"><img src="{A}img/angelique-epee.webp" alt="Angélique Epee, naturopath, founder and president of the Hormones Zen association" width="1254" height="1254" loading="lazy"><figcaption>Angélique Epee<span>Founder and president</span></figcaption></figure>
+</div></section>
+<section><div class="wrap narrow">
+ <span class="eyebrow">Our values</span><h2>What guides our work</h2>
+ <div class="grid g3" style="margin-top:20px">
+  <div class="card"><h3>Understand before acting</h3><p>Explaining the body without jargon, so that every woman can make her own choices.</p></div>
+  <div class="card"><h3>A bridge to care</h3><p>Natural approaches with discernment, always alongside medical follow-up.</p></div>
+  <div class="card"><h3>No judgement</h3><p>Every woman speaks freely, from the shyest to the most talkative.</p></div>
+ </div>
+ <h2 style="margin-top:40px">The association at a glance</h2>
+ <dl class="kv"><dt>Legal form</dt><dd>Non-profit association (French law of 1901)</dd><dt>Registered office</dt><dd>{SIEGE}</dd><dt>RNA number</dt><dd>{RNA}</dd><dt>President</dt><dd>Angélique Epee</dd><dt>Contact</dt><dd>{mail()}</dd></dl>
+</div></section>
+''' + band('Join the association', 'Becoming a member supports prevention, and you are the first to hear about our workshops.', '<a class="btn btn-g" href="soutenir.html">Join or donate</a>'))
+
+# ---------------- Workshops
+page('ateliers.html', 'Workshops and talks · Hormones Zen',
+     'Workshops and talks on women’s hormonal health for town halls, community centres, associations and companies: nutrition, menopause, cycles.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Workshops and talks</span><h1>Learning together, in good spirits</h1>
+ <p class="lead">Fun, accessible sessions for everyone, from young girls to women after menopause. More than a lecture, a time for sharing, where everyone leaves with practical tips.</p>
+</div></section>
+<section><div class="wrap">
+ <div class="grid g2">
+  <div class="card"><span class="tag">Nutrition · all ages</span><h3>Your body changes, so should your plate</h3><p><b>Eating right, from adolescence to menopause.</b> What the body needs at every age, explained simply, with tastings of juices, fruit and vegetables during the talk.</p><p class="mini">About 1 hour · up to 30 people</p></div>
+  <div class="card"><span class="tag">Menopause</span><h3>Menopause &amp; Renaissance</h3><p><b>What if menopause were your best new beginning?</b> Understanding the hormonal transition, recognising the changes, discovering natural and practical solutions, and making this passage a new chapter.</p><p class="mini">30 minutes to 1 h 30 with discussion · open to all</p></div>
+ </div>
+ <figure style="margin:34px auto 0;max-width:560px"><img src="{A}img/angelique-epee-conference.webp" alt="Angélique Epee giving a talk on women’s hormonal health" width="960" height="1200" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;border-radius:22px;box-shadow:var(--shadow)"></figure>
+ <p class="center" style="margin-top:24px">Other topics can be tailored to your audience: cycles and premenstrual syndrome, adolescence, pregnancy and postpartum, hormonal health at work.</p>
+</div></section>
+<section class="alt"><div class="wrap split">
+ <div>
+  <span class="eyebrow">Our latest workshop</span><h2>Menopause &amp; Renaissance at MINA</h2>
+  <p>On 5 December 2026, the association led a workshop-talk at MINA, the African designers’ market in Paris. Around ten women and nearly an hour and a half of discussion: understanding the hormonal transition, recognising the changes, discovering natural and practical solutions.</p>
+  <p>No lecture, but a time of sharing where everyone spoke, from the shyest to the most talkative. This is the method we offer to town halls and organisations.</p>
+  <div class="btns"><a class="btn btn-p" href="mailto:{MAIL_AT}?subject=Hosting%20a%20workshop">{ICO["mail"]}Host this workshop</a></div>
+ </div>
+ <figure class="portrait"><img src="{A}img/atelier-mina-2026.webp" alt="Poster for the Menopause and Renaissance workshop-talk at MINA, 5 December 2026" width="800" height="875"><figcaption>Menopause &amp; Renaissance<span>MINA, Paris, 5 December 2026</span></figcaption></figure>
+</div></section>
+<section id="formats"><div class="wrap split">
+ <div>
+  <span class="eyebrow">How it works</span><h2>A proven method</h2>
+  <ol class="steps">
+   <li><b>Beforehand</b>, we design the format with you: audience, length, venue, group size, topic.</li>
+   <li><b>We reach out to the participants</b> before the workshop, so that everyone feels welcome.</li>
+   <li><b>During the workshop</b>, no reading from slides: clear explanations, shared experiences, recipes and tips flowing both ways.</li>
+   <li><b>Everyone gets to speak</b>, from the shyest to the most talkative, without judgement.</li>
+   <li><b>At the end</b>, every participant leaves with practical guidance and free resources.</li>
+  </ol>
+ </div>
+ <div class="card">
+  <h3>For organisers</h3>
+  <ul class="checks"><li>Town halls, community centres, associations’ hubs</li><li>Libraries, health centres, mother and child health centres</li><li>Women’s and community associations</li><li>Companies and works councils</li><li>Events, fairs, designers’ markets</li></ul>
+  <p class="mini">Terms and fees on request, depending on the format and audience.</p>
+  <a class="btn btn-p" href="mailto:{MAIL_AT}?subject=Hosting%20a%20workshop">{ICO["mail"]}Host a workshop</a>
+ </div>
+</div></section>
+<section class="alt"><div class="wrap narrow">
+ <span class="eyebrow">Free resources</span><h2>To go further after the workshop</h2>
+ <p>Participants leave with free tools created by Angélique Epee: the <a href="https://mussima.fr/mafo.html" target="_blank" rel="noopener">Mafo</a> app for perimenopause and menopause, the <a href="https://mussima.fr/nyango.html" target="_blank" rel="noopener">Nyango</a> audio app for pregnancy, and the HormonesZen podcast on <a href="https://open.spotify.com/show/4NzC1UsA0jLHVyaeM6UFED" target="_blank" rel="noopener">Spotify</a> (all in French for now).</p>
+</div></section>
+''' + band('A workshop for your audience?', 'Tell us who you welcome and when: we will reply with a proposal.', f'<a class="btn btn-g" href="mailto:{MAIL_AT}?subject=Hosting%20a%20workshop">{ICO["mail"]}Write to us</a>'))
+
+# ---------------- Events
+page('agenda.html', 'Events · Hormones Zen',
+     'Upcoming workshops, talks and women’s circles of the Hormones Zen association.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Events</span><h1>Our gatherings</h1>
+ <p class="lead">Workshops, talks and women’s circles. From February to June 2027, one workshop a month on a different topic; dates and venues are being scheduled with several Paris town halls.</p>
+</div></section>
+<section><div class="wrap narrow">
+ <h2>Coming up: one workshop a month, February to June 2027</h2>
+ <p>Five topics, five gatherings. Dates and venues are being scheduled with our partner organisations and will be announced here.</p>
+ <ul class="tl">
+  <li><span class="d">February 2027</span><div><b>Stress, cortisol and hormones: getting out of survival mode.</b> Understanding what stress and mental load do to your hormones, and finding simple ways to breathe again. For all women aged 18 to 60.</div></li>
+  <li><span class="d">March 2027</span><div><b>Painful periods, endometriosis, PCOS: understanding, helping yourself, knowing when to see a doctor.</b> Clear guidance to stop dismissing pain, around 8 March and World Endometriosis Day. For teenage girls and young women.</div></li>
+  <li><span class="d">April 2027</span><div><b>Fibroids, heavy periods and fatigue: what you need to know.</b> A common topic that is too rarely discussed: recognising the signs, talking to your doctor, taking care of yourself every day.</div></li>
+  <li><span class="d">May 2027</span><div><b>Exhausted mothers: mental load, sleep and postpartum.</b> A time for mums, as Mother’s Day approaches, to put the burden down and leave with resources.</div></li>
+  <li><span class="d">June 2027</span><div><b>Blood sugar, belly and cravings: the plate that balances hormones.</b> Understanding sugar spikes and putting together soothing meals, with tastings and recipes inspired by African cuisines.</div></li>
+ </ul>
+ <p class="mini">Our workshops are times for information and discussion. They are not a substitute for medical advice.</p>
+ <div class="card" style="margin-top:24px"><h3>Hear about the dates</h3><p>To know as soon as one of these workshops is scheduled near you, write to us or follow <b>@hormoneszen</b> on Instagram and Facebook.</p><div class="btns"><a class="btn btn-p" href="mailto:{MAIL}?subject=Tell%20me%20about%20upcoming%20workshops">{ICO["mail"]}Keep me posted</a><a class="btn btn-o" href="https://wa.me/{WA}" target="_blank" rel="noopener">{ICO["wa"]}WhatsApp</a></div></div>
+ <h2 style="margin-top:48px">Past events</h2>
+ <ul class="tl">
+  <li><span class="d">5 Dec. 2026</span><div><b>Menopause &amp; Renaissance</b>, workshop-talk at MINA, the African designers’ market, Paris 17th. Around ten participants and nearly an hour and a half of discussion.<img src="{A}img/atelier-mina-2026.webp" alt="Poster for the Menopause and Renaissance workshop-talk at MINA, 5 December 2026" width="800" height="875" style="display:block;width:100%;max-width:340px;height:auto;margin-top:16px;border-radius:18px;box-shadow:var(--shadow)"></div></li>
+ </ul>
+</div></section>
+''' + band('Would you like to host a date?', 'Town hall, association, company: offer us a venue and an audience.', '<a class="btn btn-g" href="partenaires.html">Become a partner</a>'))
+
+# ---------------- Nyango
+NY = f'''<section class="p-hero"><div class="wrap">
+ <div class="logo-box"><img src="{A}img/nyango-logo.webp" alt="Nyango logo: pregnant woman wearing a turban, orange tones" width="420" height="840"></div>
+ <div><span class="tag ny">Pregnancy app · free</span><h1>Nyango, my pregnancy in questions</h1>
+ <p class="lead">An app that speaks. 88 audio answers, recorded by Angélique Epee, to support mothers-to-be during pregnancy and the baby’s first days. Even without being able to read. Even without internet. The audio is in simple French.</p>
+ <div class="btns"><a class="btn btn-ny" href="https://mussima.fr/telechargements/Nyango.apk" download>{ICO["android"]}Download for Android</a><a class="btn btn-ny-o" href="https://mussima.fr/nyango/app/" target="_blank" rel="noopener">{ICO["play"]}Try it online</a></div></div>
+</div></section>
+
+<section class="alt"><div class="wrap split">
+ <div><span class="eyebrow" style="color:var(--ny)">Who it is for</span><h2>For the women information does not reach</h2>
+ <p>In many villages of French-speaking Africa, mothers-to-be live far from a health centre, read little and are often very young. Nyango brings them the right information, in a reassuring voice, on the phone they already have.</p>
+ <ul class="checks"><li><b>88 short audio answers</b>, in simple French</li><li><b>Danger signs</b> at the top of the app: when to go to the health centre straight away</li><li><b>An illustrated calendar</b>, month by month, with what to do</li><li><b>Works without internet</b> once installed</li><li><b>Shared via WhatsApp</b>, from one woman to the next</li></ul></div>
+ <div class="phones"><div class="phone"><img src="{A}img/ny1.webp" alt="Nyango home screen: listen to the introduction and danger signs" width="390" height="780" loading="lazy"></div><div class="phone"><img src="{A}img/ny2.webp" alt="Nyango pregnancy calendar, month 1" width="390" height="780" loading="lazy"></div></div>
+</div></section>
+
+<section><div class="wrap narrow center">
+ <span class="eyebrow" style="color:var(--ny)">Our commitment</span><h2>A bridge to care, never a substitute</h2>
+ <p class="lead">Nyango does not replace the midwife, the nurse or the doctor. It helps women ask the right questions, recognise warning signs and go to the health centre at the right time.</p>
+</div></section>
+
+<section class="alt" id="telecharger"><div class="wrap split">
+ <div><span class="eyebrow" style="color:var(--ny)">Get Nyango</span><h2>Three ways to have it on your phone</h2><p>Need help? <a href="https://mussima.fr/installer-nyango.html" target="_blank" rel="noopener"><b>The step-by-step installation guide, Android and iPhone</b></a> (in French), to share via WhatsApp.</p>
+ <div class="dl">
+  <div class="dl-item"><div class="ico">{ICO["android"]}</div><div><h3>The Android app</h3><p>For Android phones. A Nyango icon on the home screen, and everything works without internet. About 10 MB.</p><a class="btn btn-ny" href="https://mussima.fr/telechargements/Nyango.apk" download>{ICO["android"]}Download the APK</a></div></div>
+  <div class="dl-item"><div class="ico">{ICO["wa2"]}</div><div><h3>The file to share via WhatsApp</h3><p>For all phones, even without installing anything. Send it as a “Document” and open it in the browser. About 13 MB.</p><a class="btn btn-ny-o" href="https://mussima.fr/telechargements/Nyango.html" download>{ICO["wa2"]}Download the file</a></div></div>
+  <div class="dl-item"><div class="ico">{ICO["globe"]}</div><div><h3>Online</h3><p>To try the app straight away, with an internet connection.</p><a class="btn btn-ny-o" href="https://mussima.fr/nyango/app/" target="_blank" rel="noopener">{ICO["play"]}Open Nyango</a></div></div>
+ </div></div>
+ <div><h3>Installing the Android app</h3><ol class="steps"><li>Download the file, or receive it via WhatsApp as a “Document”.</li><li>Tap the file, then <b>Install</b>.</li><li>If the phone blocks it, tap <b>Settings</b> and allow this source, then go back and tap <b>Install</b>.</li><li>The Nyango icon appears on the home screen.</li></ol>
+ <p class="notice" style="margin-top:18px">Nyango requires no account, collects no data and contains no advertising. <a href="https://mussima.fr/confidentialite.html" target="_blank" rel="noopener">Learn more</a> (in French)</p></div>
+</div></section>
+
+'''
+page('nyango.html', 'Nyango, my pregnancy in questions · Hormones Zen',
+     'Nyango: 88 free audio answers for mothers-to-be in rural areas of French-speaking Africa, without internet and shareable via WhatsApp. Download the Android app, the WhatsApp file or open it online.',
+     NY + f"""
+<section><div class="wrap narrow">
+ <span class="eyebrow" style="color:var(--ny)">Humanitarian project</span><h2>First steps in Cameroon</h2>
+ <p>Nyango was born from an observation shared by a nurse working in remote rural areas: in many villages there is no pregnancy follow-up at all, and danger signs are not recognised in time. The Hormones Zen association supports its distribution to the women who need it most.</p>
+ <ul class="tl">
+  <li><span class="d">Dec. 2026</span><div><b>Launch.</b> The 88 audio answers are recorded, the Android app is available for free, and distribution starts in Cameroon via WhatsApp.</div></li>
+  <li><span class="d">2027</span><div><b>Scaling up.</b> Training local relays (midwives, community workers, women’s associations), having the content reviewed by health professionals, and recording versions in local languages where the need is confirmed.</div></li>
+ </ul>
+</div></section>
+
+<section class="alt" id="agir"><div class="wrap">
+ <div class="sec-head center"><span class="eyebrow" style="color:var(--ny)">Act with us</span><h2>Everyone can help Nyango go further</h2></div>
+ <div class="grid g3">
+  <div class="card"><h3>Become a relay</h3><p>Are you a midwife, a nurse, a community worker or a member of a women’s association, in Africa or in the diaspora? Get the app and pass it on to the mothers-to-be around you.</p><a class="more" href="mailto:{MAIL}?subject=Becoming%20a%20Nyango%20relay">Become a relay →</a></div>
+  <div class="card"><h3>Distribute it with your organisation</h3><p>Health centres, NGOs, community health networks, local authorities: let’s include Nyango in your maternal health programmes.</p><a class="more" href="mailto:{MAIL}?subject=Nyango%20partnership">Propose a partnership →</a></div>
+  <div class="card"><h3>Fund new content</h3><p>Translations into local languages, new audio answers, training for relays: a donation or sponsorship moves the project forward.</p><a class="more" href="soutenir.html">Support the association →</a></div>
+ </div>
+ <p class="mini center" style="margin-top:22px">Nyango is published by Mussima, Angélique Epee’s company. It is also presented on <a href="https://mussima.fr/nyango.html" target="_blank" rel="noopener">mussima.fr</a> (in French).</p>
+</div></section>
+""" + band('Would you like to help Nyango?', 'Relay, partner or donor: write to us, we reply personally.', f'<a class="btn btn-g" href="mailto:{MAIL}?subject=Nyango">{ICO["mail"]}{MAIL}</a>'), body_class='ny-page')
+
+# ---------------- Partners & press
+page('partenaires.html', 'Partners and press · Hormones Zen',
+     'Town halls, local authorities, associations, companies and media: working with the Hormones Zen association.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Local authorities and partners</span><h1>Let’s work together for women’s health</h1>
+ <p class="lead">Hormones Zen works with town halls, community centres, associations, health professionals and companies to bring prevention as close as possible to women.</p>
+</div></section>
+<section><div class="wrap">
+ <div class="grid g3">
+  <div class="card"><h3>What we bring</h3><ul class="checks"><li>Ready-to-run workshops, adapted to your audience</li><li>A speaker who is a naturopath and author</li><li>Free resources for participants</li></ul></div>
+  <div class="card"><h3>What you bring</h3><ul class="checks"><li>A venue and a time slot</li><li>Outreach to your audiences</li><li>Where possible, support with the organisation</li></ul></div>
+  <div class="card"><h3>What we build together</h3><ul class="checks"><li>Long-term workshop series</li><li>Activities on key dates: International Women’s Day, World Menopause Day</li><li>Jointly funded projects</li></ul></div>
+ </div>
+</div></section>
+<section class="alt"><div class="wrap split">
+ <div>
+  <span class="eyebrow">Documents</span><h2>Information pack for town halls and partners</h2>
+  <p>Presentation of the association, workshop catalogue, references and terms: we will send you the full pack on request, with a proposal adapted to your organisation.</p>
+  <div class="btns"><a class="btn btn-p" href="mailto:{MAIL_AT}?subject=Partner%20information%20pack%20request">{ICO["mail"]}Get the pack</a></div>
+ </div>
+ <div class="card">
+  <h3>The association at a glance</h3>
+  <dl class="kv"><dt>Legal form</dt><dd>Non-profit association (French law of 1901)</dd><dt>Registered office</dt><dd>{SIEGE}</dd><dt>RNA</dt><dd>{RNA}</dd><dt>President</dt><dd>Angélique Epee</dd></dl>
+ </div>
+</div></section>
+<section id="presse"><div class="wrap narrow">
+ <span class="eyebrow">Press</span><h2>Journalists and media</h2>
+ <p>Angélique Epee speaks about women’s hormonal health, menopause, motherhood and African care traditions. Interviews, columns, profiles, live sessions: write to us.</p>
+ <dl class="kv"><dt>Press contact</dt><dd>{mail(MAIL_PR, 'Press enquiry')}</dd><dt>WhatsApp</dt><dd><a href="https://wa.me/{WA}" target="_blank" rel="noopener">{WA_TXT}</a></dd><dt>Books</dt><dd><a href="https://mussima.fr/livres.html" target="_blank" rel="noopener">The Hormones Zen collection</a> (in French)</dd><dt>Podcast</dt><dd><a href="https://open.spotify.com/show/4NzC1UsA0jLHVyaeM6UFED" target="_blank" rel="noopener">HormonesZen on Spotify</a> (in French)</dd></dl>
+</div></section>
+''')
+
+# ---------------- Support us
+page('soutenir.html', 'Join and donate · Hormones Zen',
+     'Support the Hormones Zen association: membership and donations on HelloAsso, for prevention workshops accessible to all.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Support us</span><h1>Every contribution opens one more workshop</h1>
+ <p class="lead">The association relies on memberships, donations and the support of its partners. Payments are made securely on HelloAsso.</p>
+</div></section>
+<section><div class="wrap">
+ <div class="grid g2">
+  <div class="card"><h3>Join the association</h3><p>Become a member of Hormones Zen: you support prevention, you are the first to hear about workshops and you can take part in the life of the association.</p><div class="btns">{ha_btn(HA_ADH, 'Join')}</div></div>
+  <div class="card"><h3>Make a donation</h3><p>A donation, however small, pays for materials, tastings and free access to the workshops for participants.</p><div class="btns">{ha_btn(HA_DON, 'Donate', 'btn btn-o')}</div></div>
+ </div>
+ <p style="margin-top:20px">Find the association on <a href="{HA_PAGE}" target="_blank" rel="noopener">its HelloAsso page</a>.</p>
+ <p class="notice" style="margin-top:12px">HelloAsso is a solidarity platform: it takes no commission on payments to associations. At checkout, you are offered a voluntary contribution to HelloAsso: it is optional, and you can set it to zero.</p>
+</div></section>
+''' + band('A company or a foundation?', 'Let’s talk about a partnership or sponsorship to fund a series of workshops.', f'<a class="btn btn-g" href="mailto:{MAIL}?subject=Partnership%20or%20sponsorship">{ICO["mail"]}Write to us</a>'))
+
+# ---------------- Contact
+page('contact.html', 'Contact · Hormones Zen',
+     'Contact the Hormones Zen association: host a workshop, become a partner, press, membership.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Contact</span><h1>Write to us</h1>
+ <p class="lead">We reply personally, usually within a few days. You can write to us in English or in French.</p>
+</div></section>
+<section><div class="wrap">
+ <div class="grid g3">
+  <div class="card"><h3>Host a workshop</h3><p>Town halls, community centres, associations, companies.</p><p>{mail(MAIL_AT, 'Hosting a workshop')}</p></div>
+  <div class="card"><h3>Press and media</h3><p>Interviews, columns, profiles.</p><p>{mail(MAIL_PR, 'Press enquiry')}</p></div>
+  <div class="card"><h3>Any other question</h3><p>Membership, taking part, partnerships.</p><p>{mail()}</p></div>
+ </div>
+ <div class="card" style="margin-top:22px"><h3>By WhatsApp</h3><p>{WA_TXT}</p><a class="btn btn-o" href="https://wa.me/{WA}?text=Hello%2C%20I%20am%20writing%20from%20the%20Hormones%20Zen%20website." target="_blank" rel="noopener">{ICO["wa"]}Message us on WhatsApp</a></div>
+ <p class="mini" style="margin-top:18px">Registered office: Association Hormones Zen, {SIEGE}</p>
+</div></section>
+''')
+
+# ---------------- Legal notice
+page('mentions-legales.html', 'Legal notice · Hormones Zen', 'Legal notice of the hormoneszen.com website.',
+     f'''<section class="p-hero"><div class="wrap narrow"><h1>Legal notice</h1></div></section>
+<section><div class="wrap narrow prose">
+ <h2>Website publisher</h2>
+ <p>Association Hormones Zen, a non-profit association governed by the French law of 1 July 1901.<br>Registered office: {SIEGE}<br>RNA number: {RNA}<br>Contact: {mail()}</p>
+ <h2>Publication director</h2><p>Angélique Epee, president of the association.</p>
+ <h2>Hosting</h2><p>GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.</p>
+ <h2>Intellectual property</h2><p>The texts, logos and visuals on this website belong to the Hormones Zen association or to their authors. Any reproduction without permission is prohibited.</p>
+ <h2>Disclaimer</h2><p>The content of this website and the association’s activities are informative, educational and preventive. They are not a substitute for medical advice.</p>
+ <p class="mini">The French version of this notice prevails.</p>
+</div></section>''')
+
+# ---------------- Privacy
+page('confidentialite.html', 'Privacy · Hormones Zen', 'Privacy policy of the hormoneszen.com website.',
+     f'''<section class="p-hero"><div class="wrap narrow"><h1>Privacy</h1></div></section>
+<section><div class="wrap narrow prose">
+ <h2>What we collect</h2>
+ <p>This website sets no cookies and contains no forms. When you write to us by email or WhatsApp, we use your contact details only to reply to you and, if you ask us to, to let you know about upcoming workshops.</p>
+ <h2>Memberships and donations</h2>
+ <p>Memberships and donations are processed by HelloAsso, which sends us the information needed to manage members and issue receipts. This data is never sold.</p>
+ <h2>Your rights</h2>
+ <p>You can ask to access, correct or delete your data by writing to {mail()}. You can also contact the CNIL, the French data protection authority (cnil.fr).</p>
+ <p class="mini">The French version of this policy prevails.</p>
+</div></section>''')
+
+print('ok en')
