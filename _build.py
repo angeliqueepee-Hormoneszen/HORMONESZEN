@@ -145,7 +145,7 @@ page('index.html', 'Hormones Zen · Association de santé hormonale féminine, P
 
 <section><div class="wrap">
  <div class="sec-head"><span class="eyebrow">Notre mission</span><h2>Que chaque femme sache ce qui se passe dans son corps, et quand consulter</h2>
- <p>Règles douloureuses, fertilité, grossesse, périménopause : la santé hormonale touche toutes les femmes, à tous les âges. Pourtant l’information de prévention reste rare, souvent mal adaptée, et elle atteint encore moins les femmes africaines et afrodescendantes. Hormones Zen veut changer cela, avec des rencontres simples, chaleureuses et sans jugement.</p></div>
+ <p>Règles douloureuses, fertilité, grossesse, périménopause : la santé hormonale touche toutes les femmes, à tous les âges. Pourtant l’information de prévention reste rare et souvent mal adaptée. Hormones Zen veut changer cela, avec des rencontres simples, chaleureuses et sans jugement.</p></div>
  <div class="grid g3">
   <div class="card"><h3>Ateliers collectifs</h3><p>Alimentation, cycles, ménopause : des thèmes concrets, expliqués simplement, avec des dégustations et des gestes à refaire chez soi.</p><a class="more" href="ateliers.html">Voir les ateliers →</a></div>
   <div class="card"><h3>Conférences de prévention</h3><p>Pour un public large, dans une mairie, une médiathèque, une entreprise ou un événement : comprendre, défaire les idées reçues, savoir quand consulter.</p><a class="more" href="ateliers.html#formats">Les formats →</a></div>
@@ -156,7 +156,7 @@ page('index.html', 'Hormones Zen · Association de santé hormonale féminine, P
 <section class="alt"><div class="wrap split">
  <div>
   <span class="eyebrow">Pour qui</span><h2>Toutes les femmes, des jeunes filles aux femmes ménopausées</h2>
-  <p>Nos actions s’adressent aux adolescentes, aux femmes en âge de procréer, aux futures et jeunes mamans, et aux femmes en périménopause et ménopause. Nous portons une attention particulière aux femmes africaines et afrodescendantes vivant en France, dont les besoins sont trop peu pris en compte.</p>
+  <p>Nos actions s’adressent aux adolescentes, aux femmes en âge de procréer, aux futures et jeunes mamans, et aux femmes en périménopause et ménopause.</p>
   <ul class="checks"><li>Un langage clair, sans jargon</li><li>Des repères pour savoir quand consulter un médecin ou une sage-femme</li><li>Des approches naturelles présentées avec discernement</li><li>Un ancrage dans les cultures et les cuisines de chacune</li></ul>
  </div>
  <figure class="portrait"><img src="assets/img/angelique-epee-conference.webp" alt="Angélique Epee animant une conférence de prévention sur la santé hormonale des femmes" width="960" height="1200" loading="lazy" style="aspect-ratio:4/5;object-position:50% 20%"><figcaption>Angélique Epee<span>Conférence de prévention</span></figcaption></figure>
@@ -195,7 +195,7 @@ page('association.html', 'L’association · Hormones Zen',
    <li>La prévention et l’éducation à la santé hormonale féminine, à tous les âges de la vie</li>
    <li>L’organisation d’ateliers collectifs, de conférences, de séminaires et de cercles de femmes : déséquilibres hormonaux, fertilité, maternité, ménopause</li>
    <li>La promotion des approches naturopathiques, de la phytothérapie et des médecines traditionnelles africaines appliquées à la santé féminine</li>
-   <li>La diffusion d’informations scientifiques et pratiques au grand public, notamment aux femmes africaines et afrodescendantes vivant en France</li>
+   <li>La diffusion d’informations scientifiques et pratiques au grand public</li>
    <li>Des partenariats avec des professionnels de santé, des associations communautaires et des institutions publiques</li>
    <li>La publication de supports éducatifs : guides, livres, contenus numériques</li>
   </ul>
@@ -205,7 +205,7 @@ page('association.html', 'L’association · Hormones Zen',
 <section class="alt"><div class="wrap split">
  <div>
  <span class="eyebrow">La fondatrice</span><h2>Angélique Epee, naturopathe</h2>
- <p>Née à Douala, au Cameroun, Angélique Epee est naturopathe, spécialisée dans la santé hormonale féminine. Dans sa pratique, elle relie la naturopathie moderne, la médecine traditionnelle chinoise et les savoirs ancestraux africains.</p>
+ <p>Angélique Epee est naturopathe, spécialisée dans la santé hormonale féminine. Dans sa pratique, elle relie la naturopathie moderne, la médecine traditionnelle chinoise et les savoirs ancestraux africains.</p>
  <p>Elle est l’autrice de la collection Hormones Zen, quatre livres pour chaque saison de la vie d’une femme : <i>Adolescence &amp; Hormones</i>, <i>La Femme que je suis</i>, <i>Les Saisons d’une Maman</i> et <i>Ménopause &amp; Renaissance</i>. Ses consultations, ses livres et ses applications sont portés par son entreprise, <a href="https://mussima.fr" target="_blank" rel="noopener">Mussima</a> ; l’association porte les actions collectives et de prévention.</p>
  </div>
  <figure class="portrait"><img src="assets/img/angelique-epee.webp" alt="Angélique Epee, naturopathe, fondatrice et présidente de l’association Hormones Zen" width="1254" height="1254" loading="lazy"><figcaption>Angélique Epee<span>Fondatrice et présidente</span></figcaption></figure>
@@ -283,7 +283,7 @@ page('agenda.html', 'Agenda · Hormones Zen',
  <ul class="tl">
   <li><span class="d">Février 2027</span><div><b>Stress, cortisol et hormones : sortir du mode survie.</b> Comprendre ce que le stress et la charge mentale font aux hormones, et retrouver des gestes simples pour souffler. Pour toutes, de 18 à 60 ans.</div></li>
   <li><span class="d">Mars 2027</span><div><b>Règles douloureuses, endométriose, SOPK : comprendre, s’aider, savoir quand consulter.</b> Des repères clairs pour ne plus banaliser la douleur, autour du 8 mars et de la Journée mondiale de l’endométriose. Pour les adolescentes et les jeunes femmes.</div></li>
-  <li><span class="d">Avril 2027</span><div><b>Fibromes, règles abondantes et fatigue : ce que les femmes afro-descendantes doivent savoir.</b> Un sujet fréquent et trop peu abordé : reconnaître les signes, en parler à son médecin, prendre soin de soi au quotidien.</div></li>
+  <li><span class="d">Avril 2027</span><div><b>Fibromes, règles abondantes et fatigue : ce qu’il faut savoir.</b> Un sujet fréquent et trop peu abordé : reconnaître les signes, en parler à son médecin, prendre soin de soi au quotidien.</div></li>
   <li><span class="d">Mai 2027</span><div><b>Mères épuisées : charge mentale, sommeil et post-partum.</b> Un temps pour les mamans, à l’approche de la fête des mères, pour poser le fardeau et repartir avec des ressources.</div></li>
   <li><span class="d">Juin 2027</span><div><b>Glycémie, ventre et fringales : l’assiette qui équilibre les hormones.</b> Comprendre les pics de sucre et composer des repas qui apaisent, avec dégustations et recettes inspirées des cuisines africaines.</div></li>
  </ul>
