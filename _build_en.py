@@ -325,6 +325,7 @@ NY = f'''<section class="p-hero"><div class="wrap">
  <div class="logo-box"><img src="{A}img/nyango-logo.webp" alt="Nyango logo: pregnant woman wearing a turban, orange tones" width="420" height="840"></div>
  <div><span class="tag ny">Pregnancy app · free</span><h1>Nyango, my pregnancy in questions</h1>
  <p class="lead">An app that speaks. 88 audio answers, recorded by Angélique Epee, to support mothers-to-be during pregnancy and the baby’s first days. Even without being able to read. Even without internet. The audio is in simple French.</p>
+ <p style="font-weight:700;margin:0 0 18px"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg>In French, spoken and written. Written versions in 8 other languages in preparation.</p>
  <div class="btns"><a class="btn btn-ny" href="https://mussima.fr/telechargements/Nyango.apk" download>{ICO["android"]}Download for Android</a><a class="btn btn-ny-o" href="https://mussima.fr/nyango/app/" target="_blank" rel="noopener">{ICO["play"]}Try it online</a></div></div>
 </div></section>
 
