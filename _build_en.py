@@ -234,7 +234,7 @@ page('association.html', 'About us · Hormones Zen',
  <div>
  <span class="eyebrow">The founder</span><h2>Angélique Epee, naturopath</h2>
  <p>Angélique Epee is a naturopath specialising in women’s hormonal health. In her practice, she brings together modern naturopathy, traditional Chinese medicine and ancestral African knowledge.</p>
- <p>Certified by the Centre Européen de Formation, a French training school, she went on to spend time in India, in Ayurvedic centres, and in China, with a specialist in traditional Chinese medicine who has more than twenty years of experience. Spiritual retreats in Costa Rica, Peru and above all Cameroon deepened her knowledge of traditional healing practices.</p>
+ <p>A certified naturopath, she went on to spend time in India, in Ayurvedic centres, and in China, with a specialist in traditional Chinese medicine who has more than twenty years of experience. Spiritual retreats in Costa Rica, Peru and above all Cameroon deepened her knowledge of traditional healing practices.</p>
  <p>She is the author of the Hormones Zen collection, four books for each season of a woman’s life: <i>Adolescence &amp; Hormones</i>, <i>La Femme que je suis</i>, <i>Les Saisons d’une Maman</i> and <i>Ménopause &amp; Renaissance</i> (in French). Her consultations, books and apps are run by her company, <a href="https://mussima.fr" target="_blank" rel="noopener">Mussima</a>; the association runs the group and prevention activities.</p>
  </div>
  <figure class="portrait"><img src="{A}img/angelique-epee.webp" alt="Angélique Epee, naturopath, founder and president of the Hormones Zen association" width="1254" height="1254" loading="lazy"><figcaption>Angélique Epee<span>Founder and president</span></figcaption></figure>
