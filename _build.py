@@ -219,6 +219,7 @@ page('association.html', 'L’association · Hormones Zen',
  <div>
  <span class="eyebrow">La fondatrice</span><h2>Angélique Epee, naturopathe</h2>
  <p>Angélique Epee est naturopathe, spécialisée dans la santé hormonale féminine. Dans sa pratique, elle relie la naturopathie moderne, la médecine traditionnelle chinoise et les savoirs ancestraux africains.</p>
+ <p>Certifiée par le Centre Européen de Formation, elle a complété ses études par des séjours en Inde, dans des centres ayurvédiques, et en Chine, auprès d’un spécialiste de médecine traditionnelle chinoise qui a plus de vingt ans d’expérience. Des retraites spirituelles au Costa Rica, au Pérou et surtout au Cameroun ont approfondi sa connaissance des pratiques de guérison traditionnelles.</p>
  <p>Elle est l’autrice de la collection Hormones Zen, quatre livres pour chaque saison de la vie d’une femme : <i>Adolescence &amp; Hormones</i>, <i>La Femme que je suis</i>, <i>Les Saisons d’une Maman</i> et <i>Ménopause &amp; Renaissance</i>. Ses consultations, ses livres et ses applications sont portés par son entreprise, <a href="https://mussima.fr" target="_blank" rel="noopener">Mussima</a> ; l’association porte les actions collectives et de prévention.</p>
  </div>
  <figure class="portrait"><img src="assets/img/angelique-epee.webp" alt="Angélique Epee, naturopathe, fondatrice et présidente de l’association Hormones Zen" width="1254" height="1254" loading="lazy"><figcaption>Angélique Epee<span>Fondatrice et présidente</span></figcaption></figure>
