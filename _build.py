@@ -125,7 +125,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
     <img class="fb" src="assets/img/hormoneszen-logo.png" alt="Hormones Zen" width="180" height="125" style="background:#FAF6EE;border-radius:14px;padding:6px">
     <p>Association loi 1901 d’éducation et de prévention en santé hormonale féminine, de l’adolescence à la ménopause.</p>
    </div>
-   <div><h4>L’association</h4><ul><li><a href="association.html">Qui sommes-nous</a></li><li><a href="ateliers.html">Ateliers et conférences</a></li><li><a href="nyango.html">Nyango, action humanitaire</a></li><li><a href="agenda.html">Agenda</a></li><li><a href="soutenir.html">Adhérer, faire un don</a></li></ul></div>
+   <div><h4>L’association</h4><ul><li><a href="association.html">Qui sommes-nous</a></li><li><a href="ateliers.html">Ateliers et conférences</a></li><li><a href="nyango.html">Nyango, action humanitaire</a></li><li><a href="agenda.html">Agenda</a></li><li><a href="soutenir.html">Adhérer, faire un don</a></li><li><a href="menopause.html">Ménopause : campagne et sources</a></li></ul></div>
    <div><h4>Collectivités</h4><ul><li><a href="partenaires.html">Devenir partenaire</a></li><li><a href="partenaires.html#presse">Espace presse</a></li><li><a href="contact.html">Organiser un atelier</a></li></ul></div>
    <div><h4>Nous suivre</h4><ul><li><a href="https://www.instagram.com/hormoneszen" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61575293000595" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@hormoneszen" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@HormoneZen" target="_blank" rel="noopener">YouTube</a></li></ul></div>
   </div>
@@ -155,6 +155,9 @@ page('index.html', 'Hormones Zen · Association de santé hormonale féminine, P
  </div>
  <div class="hero-logo"><img class="hz-logo" src="assets/img/hormoneszen-logo.png" alt="Logo Hormones Zen : profil de femme au turban, bleu nuit et or" width="360" height="250"></div>
 </div></section>
+
+<section class="mist"><div class="wrap"><div class="card"><span class="tag">Janvier 2027</span><h3>Une campagne nationale sur la ménopause</h3><p>Santé publique France lance en janvier une campagne d’information. Nous relaierons ses messages, et nous partageons dès maintenant les sources publiques pour bien s’informer.</p><a class="more" href="menopause.html">La campagne et nos sources →</a></div></div></section>
+
 
 <section><div class="wrap">
  <div class="sec-head"><span class="eyebrow">Notre mission</span><h2>Que chaque femme sache ce qui se passe dans son corps, et quand consulter</h2>
@@ -281,9 +284,31 @@ page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
 <section class="alt"><div class="wrap narrow">
  <span class="eyebrow">Ressources gratuites</span><h2>Pour aller plus loin après l’atelier</h2>
  <p>Les participantes repartent avec des outils gratuits créés par Angélique Epee : l’application <a href="https://mussima.fr/mafo.html" target="_blank" rel="noopener">Mafo</a> pour la périménopause et la ménopause, l’application audio <a href="https://mussima.fr/nyango.html" target="_blank" rel="noopener">Nyango</a> pour la grossesse, et le podcast HormonesZen sur <a href="https://open.spotify.com/show/4NzC1UsA0jLHVyaeM6UFED" target="_blank" rel="noopener">Spotify</a>.</p>
- <p>Nos rencontres informent et orientent. Elles ne remplacent pas une consultation avec un médecin, un gynécologue ou une sage-femme. Pour les informations officielles : <a href="https://www.sante.fr/menopause-perimenopause" target="_blank" rel="noopener">l’espace ménopause de Santé.fr</a>. Entre 45 et 50 ans, l’Assurance maladie propose aussi « Mon bilan prévention ».</p>
+ <p>Nos rencontres informent et orientent. Elles ne remplacent pas une consultation avec un médecin, un gynécologue ou une sage-femme. Pour les informations officielles : <a href="https://www.sante.fr/menopause-perimenopause" target="_blank" rel="noopener">l’espace ménopause de Santé.fr</a>. Entre 45 et 50 ans, l’Assurance maladie propose aussi « Mon bilan prévention ». <a href="menopause.html">La campagne 2027 et toutes nos sources</a>.</p>
 </div></section>
 ''' + band('Un atelier pour votre public ?', 'Dites-nous qui vous accueillez et quand : nous vous répondons avec une proposition.', f'<a class="btn btn-g" href="mailto:{MAIL_AT}?subject=Organiser%20un%20atelier">{ICO["mail"]}Nous écrire</a>'))
+
+# ---------------- Ménopause 2027
+page('menopause.html', 'Ménopause : la campagne nationale 2027 et nos sources · Hormones Zen',
+     'La campagne nationale sur la ménopause annoncée pour janvier 2027, et les sources publiques pour s’informer : Santé.fr, ameli.fr, ministère de la Santé.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Ménopause · janvier 2027</span><h1>2027 : on parle enfin de la ménopause</h1>
+ <p class="lead">Santé publique France lance en janvier 2027 une campagne nationale d’information sur la ménopause. Hormones Zen s’en réjouit et relaiera ses messages dans ses ateliers et ses rencontres en ligne.</p>
+ <div class="btns"><a class="btn btn-p" href="https://sante.gouv.fr/prevention-en-sante/sante-des-populations/sante-des-femmes/article/la-menopause-s-informer-et-en-parler" target="_blank" rel="noopener">L’annonce du ministère</a><a class="btn btn-o" href="ateliers.html">Nos ateliers</a></div>
+</div></section>
+<section><div class="wrap split">
+ <div><span class="eyebrow">Notre rôle</span><h2>Prolonger cette information, près de chez vous</h2>
+ <p>La ménopause est une étape naturelle de la vie. Nous aidons chaque femme à la comprendre, à en parler sans tabou et à savoir quand consulter, dans un lieu où l’on peut poser ses questions sans être jugée.</p>
+ <p>Dès que les vidéos de la campagne seront en ligne, leurs liens seront ajoutés ici.</p></div>
+ <div class="card"><h3>L’essentiel à retenir</h3><ul class="checks"><li>La périménopause commence en moyenne vers 47 ans, la ménopause vers 51 ans</li><li>La ménopause est confirmée après 12 mois sans règles</li><li>Alimentation variée, mouvement, sommeil : l’hygiène de vie compte</li><li>Des traitements existent : parlez-en à un médecin, un gynécologue ou une sage-femme</li><li>Plantes et compléments : demandez toujours l’avis d’un professionnel de santé</li></ul></div>
+</div></section>
+<section class="alt" id="sources"><div class="wrap narrow">
+ <span class="eyebrow">Nos sources</span><h2>Où trouver une information fiable</h2>
+ <p>Nos contenus sur la ménopause s’appuient sur les informations publiques suivantes.</p>
+ <ul class="checks"><li><b>Santé.fr</b> : <a href="https://www.sante.fr/menopause-perimenopause" target="_blank" rel="noopener">l’espace ménopause et périménopause</a></li><li><b>Santé.fr</b> : <a href="https://www.sante.fr/menopause-perimenopause/symptomes-menopause" target="_blank" rel="noopener">les symptômes</a></li><li><b>Santé.fr</b> : <a href="https://www.sante.fr/menopause-perimenopause/vivre-au-mieux-menopause" target="_blank" rel="noopener">vivre au mieux la ménopause (hygiène de vie, plantes et compléments)</a></li><li><b>Santé.fr</b> : <a href="https://www.sante.fr/menopause-perimenopause/traitements-pour-menopause" target="_blank" rel="noopener">les traitements</a></li><li><b>Ameli.fr</b> : <a href="https://www.ameli.fr/assure/sante/themes/menopause" target="_blank" rel="noopener">le dossier ménopause de l’Assurance maladie</a></li><li><b>Ameli.fr</b> : <a href="https://www.ameli.fr/assure/sante/themes/menopause/perimenopause-premenopause-symptomes-et-contraception" target="_blank" rel="noopener">périménopause et contraception</a></li><li><b>Ameli.fr</b> : <a href="https://www.ameli.fr/assure/sante/themes/menopause/traitement" target="_blank" rel="noopener">mode de vie et traitement</a></li><li><b>Ameli.fr</b> : <a href="https://www.ameli.fr/assure/sante/themes/menopause/le-sommeil-la-menopause" target="_blank" rel="noopener">le sommeil à la ménopause</a></li><li><b>Mon bilan prévention</b> : <a href="https://www.sante.fr/mon-bilan-prevention" target="_blank" rel="noopener">un rendez-vous pris en charge à 100 %, notamment entre 45 et 50 ans</a></li><li><b>Ministère de la Santé</b> : <a href="https://sante.gouv.fr/prevention-en-sante/sante-des-populations/sante-des-femmes/article/la-menopause-s-informer-et-en-parler" target="_blank" rel="noopener">les Assises de la ménopause et les mesures annoncées</a></li><li><b>Anses</b> : <a href="https://www.anses.fr/fr/system/files/NUT-Sy-phytoestrogenes.pdf" target="_blank" rel="noopener">les phyto-œstrogènes (synthèse, PDF)</a></li></ul>
+ <p class="mini">Hormones Zen est une association indépendante. Elle n’est ni partenaire ni mandatée par ces organismes. Liste établie en décembre 2026.</p>
+</div></section>
+''')
 
 # ---------------- Agenda
 page('agenda.html', 'Agenda · Hormones Zen',

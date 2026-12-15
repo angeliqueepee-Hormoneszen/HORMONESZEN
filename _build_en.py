@@ -139,7 +139,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
     <img class="fb" src="{A}img/hormoneszen-logo.png" alt="Hormones Zen" width="180" height="125" style="background:#FAF6EE;border-radius:14px;padding:6px">
     <p>A non-profit association (French law of 1901) for education and prevention in women’s hormonal health, from adolescence to menopause.</p>
    </div>
-   <div><h4>The association</h4><ul><li><a href="association.html">About us</a></li><li><a href="ateliers.html">Workshops and talks</a></li><li><a href="nyango.html">Nyango, humanitarian project</a></li><li><a href="agenda.html">Events</a></li><li><a href="soutenir.html">Join, donate</a></li></ul></div>
+   <div><h4>The association</h4><ul><li><a href="association.html">About us</a></li><li><a href="ateliers.html">Workshops and talks</a></li><li><a href="nyango.html">Nyango, humanitarian project</a></li><li><a href="agenda.html">Events</a></li><li><a href="soutenir.html">Join, donate</a></li><li><a href="menopause.html">Menopause: campaign and sources</a></li></ul></div>
    <div><h4>Organisations</h4><ul><li><a href="partenaires.html">Become a partner</a></li><li><a href="partenaires.html#presse">Press</a></li><li><a href="contact.html">Host a workshop</a></li></ul></div>
    <div><h4>Follow us</h4><ul><li><a href="https://www.instagram.com/hormoneszen" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61575293000595" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@hormoneszen" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@HormoneZen" target="_blank" rel="noopener">YouTube</a></li></ul></div>
   </div>
@@ -170,6 +170,9 @@ page('index.html', 'Hormones Zen · Women’s hormonal health association, Paris
  </div>
  <div class="hero-logo"><img class="hz-logo" src="{A}img/hormoneszen-logo.png" alt="Hormones Zen logo: profile of a woman wearing a turban, midnight blue and gold" width="360" height="250"></div>
 </div></section>
+
+<section class="mist"><div class="wrap"><div class="card"><span class="tag">January 2027</span><h3>A national campaign on menopause</h3><p>In January, Santé publique France launches an information campaign. We will share its messages, and we already list the public sources to stay well informed.</p><a class="more" href="menopause.html">The campaign and our sources →</a></div></div></section>
+
 
 <section><div class="wrap">
  <div class="sec-head"><span class="eyebrow">Our mission</span><h2>That every woman knows what is happening in her body, and when to see a doctor</h2>
@@ -296,9 +299,31 @@ page('ateliers.html', 'Workshops and talks · Hormones Zen',
 <section class="alt"><div class="wrap narrow">
  <span class="eyebrow">Free resources</span><h2>To go further after the workshop</h2>
  <p>Participants leave with free tools created by Angélique Epee: the <a href="https://mussima.fr/mafo.html" target="_blank" rel="noopener">Mafo</a> app for perimenopause and menopause, the <a href="https://mussima.fr/nyango.html" target="_blank" rel="noopener">Nyango</a> audio app for pregnancy, and the HormonesZen podcast on <a href="https://open.spotify.com/show/4NzC1UsA0jLHVyaeM6UFED" target="_blank" rel="noopener">Spotify</a> (all in French for now).</p>
- <p>Our events inform and guide. They do not replace a consultation with a doctor, gynaecologist or midwife. For official information (in French): <a href="https://www.sante.fr/menopause-perimenopause" target="_blank" rel="noopener">the Santé.fr menopause pages</a>. In France, between ages 45 and 50, the national health insurance also offers “Mon bilan prévention”.</p>
+ <p>Our events inform and guide. They do not replace a consultation with a doctor, gynaecologist or midwife. For official information (in French): <a href="https://www.sante.fr/menopause-perimenopause" target="_blank" rel="noopener">the Santé.fr menopause pages</a>. In France, between ages 45 and 50, the national health insurance also offers “Mon bilan prévention”. <a href="menopause.html">The 2027 campaign and all our sources</a>.</p>
 </div></section>
 ''' + band('A workshop for your audience?', 'Tell us who you welcome and when: we will reply with a proposal.', f'<a class="btn btn-g" href="mailto:{MAIL_AT}?subject=Hosting%20a%20workshop">{ICO["mail"]}Write to us</a>'))
+
+# ---------------- Menopause 2027
+page('menopause.html', 'Menopause: the 2027 national campaign and our sources · Hormones Zen',
+     'The French national menopause campaign announced for January 2027, and the public sources to find information: Santé.fr, ameli.fr, Ministry of Health.',
+     f'''<section class="p-hero"><div class="wrap narrow">
+ <span class="eyebrow">Menopause · January 2027</span><h1>2027: menopause is finally being talked about</h1>
+ <p class="lead">In January 2027, Santé publique France, the national public health agency, launches an information campaign on menopause. Hormones Zen welcomes it and will share its messages in its workshops and online events.</p>
+ <div class="btns"><a class="btn btn-p" href="https://sante.gouv.fr/prevention-en-sante/sante-des-populations/sante-des-femmes/article/la-menopause-s-informer-et-en-parler" target="_blank" rel="noopener">The Ministry’s announcement (in French)</a><a class="btn btn-o" href="ateliers.html">Our workshops</a></div>
+</div></section>
+<section><div class="wrap split">
+ <div><span class="eyebrow">Our role</span><h2>Bringing this information closer to you</h2>
+ <p>Menopause is a natural stage of life. We help each woman understand it, talk about it without taboo and know when to see a doctor, in a place where she can ask questions without being judged.</p>
+ <p>As soon as the campaign videos are online, the links will be added here.</p></div>
+ <div class="card"><h3>Key points</h3><ul class="checks"><li>Perimenopause starts around age 47 on average, menopause around 51</li><li>Menopause is confirmed after 12 months without periods</li><li>Varied diet, movement, sleep: healthy habits matter</li><li>Treatments exist: talk to a doctor, gynaecologist or midwife</li><li>Plants and supplements: always ask a health professional first</li></ul></div>
+</div></section>
+<section class="alt" id="sources"><div class="wrap narrow">
+ <span class="eyebrow">Our sources</span><h2>Where to find reliable information</h2>
+ <p>Our menopause content is based on the following public information, in French.</p>
+ <ul class="checks"><li><b>Santé.fr</b> : <a href="https://www.sante.fr/menopause-perimenopause" target="_blank" rel="noopener">menopause and perimenopause pages</a></li><li><b>Santé.fr</b> : <a href="https://www.sante.fr/menopause-perimenopause/symptomes-menopause" target="_blank" rel="noopener">symptoms</a></li><li><b>Santé.fr</b> : <a href="https://www.sante.fr/menopause-perimenopause/vivre-au-mieux-menopause" target="_blank" rel="noopener">living well with menopause (healthy habits, plants and supplements)</a></li><li><b>Santé.fr</b> : <a href="https://www.sante.fr/menopause-perimenopause/traitements-pour-menopause" target="_blank" rel="noopener">treatments</a></li><li><b>Ameli.fr</b> : <a href="https://www.ameli.fr/assure/sante/themes/menopause" target="_blank" rel="noopener">the national health insurance menopause pages</a></li><li><b>Ameli.fr</b> : <a href="https://www.ameli.fr/assure/sante/themes/menopause/perimenopause-premenopause-symptomes-et-contraception" target="_blank" rel="noopener">perimenopause and contraception</a></li><li><b>Ameli.fr</b> : <a href="https://www.ameli.fr/assure/sante/themes/menopause/traitement" target="_blank" rel="noopener">lifestyle and treatment</a></li><li><b>Ameli.fr</b> : <a href="https://www.ameli.fr/assure/sante/themes/menopause/le-sommeil-la-menopause" target="_blank" rel="noopener">sleep and menopause</a></li><li><b>Mon bilan prévention</b> : <a href="https://www.sante.fr/mon-bilan-prevention" target="_blank" rel="noopener">a fully covered check-up, including between ages 45 and 50</a></li><li><b>Ministère de la Santé</b> : <a href="https://sante.gouv.fr/prevention-en-sante/sante-des-populations/sante-des-femmes/article/la-menopause-s-informer-et-en-parler" target="_blank" rel="noopener">the national menopause conference and the measures announced</a></li><li><b>Anses</b> : <a href="https://www.anses.fr/fr/system/files/NUT-Sy-phytoestrogenes.pdf" target="_blank" rel="noopener">phytoestrogens (summary, PDF)</a></li></ul>
+ <p class="mini">Hormones Zen is an independent association. It is neither a partner of these organisations nor appointed by them. List compiled in December 2026.</p>
+</div></section>
+''')
 
 # ---------------- Events
 page('agenda.html', 'Events · Hormones Zen',
