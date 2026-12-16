@@ -355,15 +355,15 @@ page('agenda.html', 'Events · Hormones Zen',
 NY = f'''<section class="p-hero"><div class="wrap">
  <div class="logo-box"><img src="{A}img/nyango-logo.webp" alt="Nyango logo: pregnant woman wearing a turban, orange tones" width="420" height="840"></div>
  <div><span class="tag ny">Pregnancy app · free</span><h1>Nyango, my pregnancy in questions</h1>
- <p class="lead">An app that speaks. 88 audio answers, written by Angélique Epee, to support mothers-to-be during pregnancy and the baby’s first days. Even without being able to read. Even without internet. The audio is in simple French.</p>
- <p style="font-weight:700;margin:0 0 18px"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg>In French, spoken and written. Written versions in 8 other languages in preparation.</p>
- <div class="btns"><a class="btn btn-ny" href="https://mussima.fr/telechargements/Nyango.apk" download>{ICO["android"]}Download for Android</a><a class="btn btn-ny-o" href="https://mussima.fr/nyango/app/" target="_blank" rel="noopener">{ICO["play"]}Try it online</a></div></div>
+ <p class="lead">An app that speaks. 88 audio answers, written by Angélique Epee, to support mothers-to-be during pregnancy and the baby’s first days. Even without being able to read. Even without internet.</p>
+ <p style="font-weight:700;margin:0 0 18px"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg>In French and English, spoken and written. Written versions in 7 other languages in preparation.</p>
+ <div class="btns"><a class="btn btn-ny" href="https://mussima.fr/telechargements/Nyango.apk" download>{ICO["android"]}Download for Android</a><a class="btn btn-ny-o" href="https://mussima.fr/nyango/app/" target="_blank" rel="noopener">{ICO["play"]}Try it online</a></div><p class="ny-test" style="margin:16px 0 0;padding:10px 14px;border-left:4px solid #C55A28;background:rgba(197,90,40,.09);border-radius:8px;font-size:.95rem;line-height:1.45">Test version, in French and English. The content will be reviewed by a doctor or a midwife before launch.</p></div>
 </div></section>
 
 <section class="alt"><div class="wrap split">
  <div><span class="eyebrow" style="color:var(--ny)">Who it is for</span><h2>For the women information does not reach</h2>
  <p>In many villages of French-speaking Africa, mothers-to-be live far from a health centre, read little and are often very young. Nyango brings them the right information, in a reassuring voice, on the phone they already have.</p>
- <ul class="checks"><li><b>88 short audio answers</b>, in simple French</li><li><b>Danger signs</b> at the top of the app: when to go to the health centre straight away</li><li><b>An illustrated calendar</b>, month by month, with what to do</li><li><b>Works without internet</b> once installed</li><li><b>Shared via WhatsApp</b>, from one woman to the next</li></ul></div>
+ <ul class="checks"><li><b>88 short audio answers</b>, in French and English, with simple words</li><li><b>Danger signs</b> at the top of the app: when to go to the health centre straight away</li><li><b>An illustrated calendar</b>, month by month, with what to do</li><li><b>Works without internet</b> once installed</li><li><b>Shared via WhatsApp</b>, from one woman to the next</li></ul></div>
  <div class="phones"><div class="phone"><img src="{A}img/ny1.webp" alt="Nyango home screen: listen to the introduction and danger signs" width="390" height="780" loading="lazy"></div><div class="phone"><img src="{A}img/ny2.webp" alt="Nyango pregnancy calendar, month 1" width="390" height="780" loading="lazy"></div></div>
 </div></section>
 
@@ -393,7 +393,7 @@ page('nyango.html', 'Nyango, my pregnancy in questions · Hormones Zen',
  <span class="eyebrow" style="color:var(--ny)">Humanitarian project</span><h2>First steps in Cameroon</h2>
  <p>Nyango was born from an observation shared by a nurse working in remote rural areas: in many villages there is no pregnancy follow-up at all, and danger signs are not recognised in time. The Hormones Zen association supports its distribution to the women who need it most.</p>
  <ul class="tl">
-  <li><span class="d">Dec. 2026</span><div><b>Launch.</b> The 88 audio answers are ready, the Android app is available for free, and distribution starts in Cameroon via WhatsApp.</div></li>
+  <li><span class="d">Dec. 2026</span><div><b>Test phase.</b> The 88 audio answers are ready in French and English, and the app is being tested free of charge. The launch in Cameroon will follow the review by a doctor or a midwife.</div></li>
   <li><span class="d">2027</span><div><b>Scaling up.</b> Training local relays (midwives, community workers, women’s associations), having the content reviewed by health professionals, and recording versions in local languages where the need is confirmed.</div></li>
  </ul>
 </div></section>
