@@ -393,7 +393,7 @@ page('nyango.html', 'Nyango, my pregnancy in questions · Hormones Zen',
  <span class="eyebrow" style="color:var(--ny)">Humanitarian project</span><h2>First steps in Cameroon</h2>
  <p>Nyango was born from an observation shared by a nurse working in remote rural areas: in many villages there is no pregnancy follow-up at all, and danger signs are not recognised in time. The Hormones Zen association supports its distribution to the women who need it most.</p>
  <ul class="tl">
-  <li><span class="d">Dec. 2026</span><div><b>Test phase.</b> The 88 audio answers are ready in French and English, and the app is being tested free of charge. The launch in Cameroon will follow the review by a doctor or a midwife.</div></li>
+  <li><span class="d">Dec. 2026</span><div><b>Test phase.</b> The 88 audio answers are ready in French and English, and the app is being tested free of charge.</div></li>
   <li><span class="d">2027</span><div><b>Scaling up.</b> Training local relays (midwives, community workers, women’s associations).</div></li>
  </ul>
 </div></section>

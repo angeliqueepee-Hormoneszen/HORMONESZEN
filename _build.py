@@ -346,7 +346,7 @@ page('nyango.html', 'Nyango, ma grossesse en questions · Hormones Zen',
  <span class="eyebrow" style="color:var(--ny)">Action humanitaire</span><h2>Premiers pas au Cameroun</h2>
  <p>Nyango est née d’un constat partagé par une infirmière exerçant en brousse : dans beaucoup de villages, il n’y a aucun suivi de grossesse, et les signes de danger ne sont pas reconnus à temps. L’association Hormones Zen soutient sa diffusion auprès des femmes qui en ont le plus besoin.</p>
  <ul class="tl">
-  <li><span class="d">Déc. 2026</span><div><b>Phase de test.</b> Les 88 audios sont prêts en français et en anglais, et l’appli est testée gratuitement. Le lancement au Cameroun suivra la relecture par un médecin ou une sage-femme.</div></li>
+  <li><span class="d">Déc. 2026</span><div><b>Phase de test.</b> Les 88 audios sont prêts en français et en anglais, et l’appli est testée gratuitement.</div></li>
   <li><span class="d">2027</span><div><b>Élargir.</b> Former des relais sur place (sages-femmes, animatrices, associations de femmes).</div></li>
  </ul>
 </div></section>
