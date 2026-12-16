@@ -357,7 +357,7 @@ NY = f'''<section class="p-hero"><div class="wrap">
  <div><span class="tag ny">Pregnancy app · free</span><h1>Nyango, my pregnancy in questions</h1>
  <p class="lead">An app that speaks. 88 audio answers, written by Angélique Epee, to support mothers-to-be during pregnancy and the baby’s first days. Even without being able to read. Even without internet.</p>
  <p style="font-weight:700;margin:0 0 18px"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg>In French and English, spoken and written. Written versions in 7 other languages in preparation.</p>
- <div class="btns"><a class="btn btn-ny" href="https://mussima.fr/telechargements/Nyango.apk" download>{ICO["android"]}Download for Android</a><a class="btn btn-ny-o" href="https://mussima.fr/nyango/app/" target="_blank" rel="noopener">{ICO["play"]}Try it online</a></div><p class="ny-test" style="margin:16px 0 0;padding:10px 14px;border-left:4px solid #C55A28;background:rgba(197,90,40,.09);border-radius:8px;font-size:.95rem;line-height:1.45">Test version, in French and English. The content will be reviewed by a doctor or a midwife before launch.</p></div>
+ <div class="btns"><a class="btn btn-ny" href="https://mussima.fr/telechargements/Nyango.apk" download>{ICO["android"]}Download for Android</a><a class="btn btn-ny-o" href="https://mussima.fr/nyango/app/" target="_blank" rel="noopener">{ICO["play"]}Try it online</a></div></div>
 </div></section>
 
 <section class="alt"><div class="wrap split">
