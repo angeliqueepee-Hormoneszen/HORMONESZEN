@@ -300,7 +300,7 @@ page('ateliers.html', 'Workshops and talks · Hormones Zen',
 </div></section>
 <section class="alt"><div class="wrap narrow">
  <span class="eyebrow">Free resources</span><h2>To go further after the workshop</h2>
- <p>Participants leave with free resources created by Angélique Epee: the cards and audio series in the <a href="https://mussima.fr/mafo.html" target="_blank" rel="noopener">Mafo</a> app for perimenopause and menopause, the <a href="https://mussima.fr/nyango.html" target="_blank" rel="noopener">Nyango</a> audio app for pregnancy, and the HormonesZen podcast on <a href="https://open.spotify.com/show/4NzC1UsA0jLHVyaeM6UFED" target="_blank" rel="noopener">Spotify</a> (all in French for now).</p>
+ <p>Participants leave with free resources created by Angélique Epee: the cards and audio series in the <a href="https://mussima.fr/mafo.html" target="_blank" rel="noopener">Mafo</a> app for perimenopause and menopause, the <a href="nyango.html">Nyango</a> audio app for pregnancy, and the HormonesZen podcast on <a href="https://open.spotify.com/show/4NzC1UsA0jLHVyaeM6UFED" target="_blank" rel="noopener">Spotify</a> (all in French for now).</p>
  <p>Our events inform and guide. They do not replace a consultation with a doctor, gynaecologist or midwife. For official information (in French): <a href="https://www.sante.fr/menopause-perimenopause" target="_blank" rel="noopener">the Santé.fr menopause pages</a>. In France, between ages 45 and 50, the national health insurance also offers “Mon bilan prévention”. <a href="menopause.html">The 2027 campaign and all our sources</a>.</p>
 </div></section>
 ''' + band('A workshop for your audience?', 'Tell us who you welcome and when: we will reply with a proposal.', f'<a class="btn btn-g" href="mailto:{MAIL_AT}?subject=Hosting%20a%20workshop">{ICO["mail"]}Write to us</a>'))
@@ -409,7 +409,7 @@ page('nyango.html', 'Nyango, my pregnancy in questions · Hormones Zen',
   <div class="card"><h3>Distribute it with your organisation</h3><p>Health centres, NGOs, community health networks, local authorities: let’s include Nyango in your maternal health programmes.</p><a class="more" href="mailto:{MAIL}?subject=Nyango%20partnership">Propose a partnership →</a></div>
   <div class="card"><h3>Fund new content</h3><p>Translations into local languages, new audio answers, training for relays: a donation or sponsorship moves the project forward.</p><a class="more" href="soutenir.html">Support the association →</a></div>
  </div>
- <p class="mini center" style="margin-top:22px">Nyango is published by Mussima, Angélique Epee’s company. It is also presented on <a href="https://mussima.fr/nyango.html" target="_blank" rel="noopener">mussima.fr</a> (in French).</p>
+ <p class="mini center" style="margin-top:22px">Nyango is published by Mussima, Angélique Epee’s company. It is also presented on <a href="nyango.html">mussima.fr</a> (in French).</p>
 </div></section>
 """ + band('Would you like to help Nyango?', 'Relay, partner or donor: write to us, we reply personally.', f'<a class="btn btn-g" href="mailto:{MAIL}?subject=Nyango">{ICO["mail"]}{MAIL}</a>'), body_class='ny-page')
 

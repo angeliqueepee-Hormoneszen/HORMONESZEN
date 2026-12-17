@@ -285,7 +285,7 @@ page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
 </div></section>
 <section class="alt"><div class="wrap narrow">
  <span class="eyebrow">Ressources gratuites</span><h2>Pour aller plus loin après l’atelier</h2>
- <p>Les participantes repartent avec des ressources gratuites créées par Angélique Epee : les fiches et la série audio de l’application <a href="https://mussima.fr/mafo.html" target="_blank" rel="noopener">Mafo</a> pour la périménopause et la ménopause, l’application audio <a href="https://mussima.fr/nyango.html" target="_blank" rel="noopener">Nyango</a> pour la grossesse, et le podcast HormonesZen sur <a href="https://open.spotify.com/show/4NzC1UsA0jLHVyaeM6UFED" target="_blank" rel="noopener">Spotify</a>.</p>
+ <p>Les participantes repartent avec des ressources gratuites créées par Angélique Epee : les fiches et la série audio de l’application <a href="https://mussima.fr/mafo.html" target="_blank" rel="noopener">Mafo</a> pour la périménopause et la ménopause, l’application audio <a href="nyango.html">Nyango</a> pour la grossesse, et le podcast HormonesZen sur <a href="https://open.spotify.com/show/4NzC1UsA0jLHVyaeM6UFED" target="_blank" rel="noopener">Spotify</a>.</p>
  <p>Nos rencontres informent et orientent. Elles ne remplacent pas une consultation avec un médecin, un gynécologue ou une sage-femme. Pour les informations officielles : <a href="https://www.sante.fr/menopause-perimenopause" target="_blank" rel="noopener">l’espace ménopause de Santé.fr</a>. Entre 45 et 50 ans, l’Assurance maladie propose aussi « Mon bilan prévention ». <a href="menopause.html">La campagne 2027 et toutes nos sources</a>.</p>
 </div></section>
 ''' + band('Un atelier pour votre public ?', 'Dites-nous qui vous accueillez et quand : nous vous répondons avec une proposition.', f'<a class="btn btn-g" href="mailto:{MAIL_AT}?subject=Organiser%20un%20atelier">{ICO["mail"]}Nous écrire</a>'))
@@ -363,7 +363,7 @@ page('nyango.html', 'Nyango, ma grossesse en questions · Hormones Zen',
   <div class="card"><h3>Diffuser avec votre structure</h3><p>Centres de santé, ONG, réseaux de santé communautaire, collectivités : intégrons Nyango à vos programmes de santé maternelle.</p><a class="more" href="mailto:{MAIL}?subject=Partenariat%20Nyango">Proposer un partenariat →</a></div>
   <div class="card"><h3>Financer de nouveaux contenus</h3><p>Traductions en langues locales, nouveaux audios, formation des relais : un don ou un mécénat fait avancer le projet.</p><a class="more" href="soutenir.html">Soutenir l’association →</a></div>
  </div>
- <p class="mini center" style="margin-top:22px">Nyango est éditée par Mussima, l’entreprise d’Angélique Epee. Elle est aussi présentée sur <a href="https://mussima.fr/nyango.html" target="_blank" rel="noopener">mussima.fr</a>.</p>
+ <p class="mini center" style="margin-top:22px">Nyango est éditée par Mussima, l’entreprise d’Angélique Epee. Elle est aussi présentée sur <a href="nyango.html">mussima.fr</a>.</p>
 </div></section>
 """ + band('Vous voulez aider Nyango ?', 'Relais, partenaire ou donateur : écrivez-nous, nous vous répondons personnellement.', f'<a class="btn btn-g" href="mailto:{MAIL}?subject=Nyango">{ICO["mail"]}{MAIL}</a>'), body_class='ny-page')
 
