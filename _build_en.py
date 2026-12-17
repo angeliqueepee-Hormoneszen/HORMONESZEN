@@ -71,7 +71,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<meta name="theme-color" content="#FAF6EE">
+<meta name="theme-color" content="#F7FBF6">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="fr" href="{fr_url}">
 <link rel="alternate" hreflang="en" href="{url}">
@@ -91,7 +91,6 @@ def page(fname, title, desc, body, current=None, body_class=''):
 .mini{{font-size:.95rem;color:var(--muted)}}
 .g2{{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){{.g2{{grid-template-columns:1fr}}}}
-.p-hero{{background:linear-gradient(180deg,var(--mist),var(--ivory))}}
 .p-hero .wrap.narrow{{display:block}}
 .card .btns{{margin-top:14px}}
 .hero-logo{{background:transparent;box-shadow:none;border:0;padding:0;text-align:center}}
@@ -105,7 +104,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
 .tl li{{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--ivory-2)}}
 .tl .d{{font-family:Lora,serif;font-weight:700;color:var(--forest)}}
 .tl-v li{{grid-template-columns:220px 1fr;align-items:start}}
-.tl-v .tl-pic img{{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 6px 18px rgba(60,20,30,.18)}}
+.tl-v .tl-pic img{{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 6px 18px rgba(14,70,48,.18)}}
 .tl-v .d{{display:block;margin-bottom:6px}}
 @media (max-width:560px){{.tl-v li{{grid-template-columns:130px 1fr;gap:14px}}}}
 @media (max-width:560px){{.tl li{{grid-template-columns:1fr;gap:4px}}}}
@@ -136,7 +135,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
  <div class="wrap">
   <div class="foot">
    <div>
-    <img class="fb" src="{A}img/hormoneszen-logo.png" alt="Hormones Zen" width="180" height="125" style="background:#FAF6EE;border-radius:14px;padding:6px">
+    <img class="fb" src="{A}img/hormoneszen-logo.png" alt="Hormones Zen" width="180" height="125" style="background:#fff;border-radius:14px;padding:6px">
     <p>A non-profit association (French law of 1901) for education and prevention in women’s hormonal health, from adolescence to menopause.</p>
    </div>
    <div><h4>The association</h4><ul><li><a href="association.html">About us</a></li><li><a href="ateliers.html">Workshops and talks</a></li><li><a href="nyango.html">Nyango, humanitarian project</a></li><li><a href="agenda.html">Events</a></li><li><a href="soutenir.html">Join, donate</a></li><li><a href="menopause.html">Menopause: campaign and sources</a></li></ul></div>
@@ -168,7 +167,7 @@ page('index.html', 'Hormones Zen · Women’s hormonal health association, Paris
   <p class="lead">Hormones Zen runs education and prevention activities in women’s hormonal health: workshops, talks and women’s circles, with town halls, community centres, associations and companies.</p>
   <div class="btns"><a class="btn btn-p" href="ateliers.html">Discover our workshops</a><a class="btn btn-o" href="partenaires.html">Local authorities and partners</a></div>
  </div>
- <div class="hero-logo"><img class="hz-logo" src="{A}img/hormoneszen-logo.png" alt="Hormones Zen logo: profile of a woman wearing a turban, midnight blue and gold" width="360" height="250"></div>
+ <figure class="photo"><img src="{A}img/ph-amies-foret.webp" alt="Three smiling friends celebrating in a lush green garden" width="1200" height="953" style="aspect-ratio:5/4;object-position:50% 25%"><img class="badge" src="{A}img/hormoneszen-logo.png" alt="Hormones Zen logo: profile of a woman wearing a turban, midnight blue and gold" width="360" height="250"></figure>
 </div></section>
 
 <section class="mist"><div class="wrap"><div class="card"><span class="tag">January 2027</span><h3>A national campaign on menopause</h3><p>In January, Santé publique France launches an information campaign. We will share its messages, and we already list the public sources to stay well informed.</p><a class="more" href="menopause.html">The campaign and our sources →</a></div></div></section>
@@ -215,9 +214,11 @@ page('index.html', 'Hormones Zen · Women’s hormonal health association, Paris
 # ---------------- About us
 page('association.html', 'About us · Hormones Zen',
      'Hormones Zen, a French non-profit association founded by Angélique Epee, naturopath: purpose, values and organisation.',
-     f'''<section class="p-hero"><div class="wrap narrow">
+     f'''<section class="p-hero"><div class="wrap ph-split"><div>
  <span class="eyebrow">About us</span><h1>An association for education in women’s hormonal health</h1>
  <p class="lead">Hormones Zen is a non-profit association under the French law of 1901, based in Paris. It works exclusively in the fields of health education and the public interest.</p>
+</div>
+ <figure class="photo"><img src="{A}img/ph-mere-fille.webp" alt="Mother hugging her daughter and kissing her forehead" width="900" height="901" style="aspect-ratio:1/1;object-position:50% 25%"></figure>
 </div></section>
 <section><div class="wrap narrow">
  <div>
@@ -262,6 +263,7 @@ page('ateliers.html', 'Workshops and talks · Hormones Zen',
  <p class="lead">Fun, accessible sessions for everyone, from young girls to women after menopause. More than a lecture, a time for sharing, where everyone leaves with practical tips.</p>
 </div></section>
 <section><div class="wrap">
+ <figure class="photo"><img src="{A}img/ph-danse-jardin.webp" alt="Four friends dancing barefoot on the grass in the sun" width="1600" height="821" loading="lazy" style="aspect-ratio:2/1;object-position:50% 70%;margin-bottom:34px"></figure>
  <div class="grid g2">
   <div class="card"><span class="tag">Nutrition · all ages</span><h3>Your body changes, so should your plate</h3><p><b>Eating right, from adolescence to menopause.</b> What the body needs at every age, explained simply, with tastings of juices, fruit and vegetables during the talk.</p><p class="mini">About 1 hour · up to 30 people</p></div>
   <div class="card"><span class="tag">Menopause</span><h3>Menopause &amp; Renaissance</h3><p><b>What if menopause were your best new beginning?</b> Understanding the hormonal transition, recognising the changes, finding practical guidance (nutrition, physical activity, sleep), knowing when to see a doctor, and making this passage a new chapter.</p><p class="mini">30 minutes to 1 h 30 with discussion · open to all</p></div>
@@ -306,10 +308,12 @@ page('ateliers.html', 'Workshops and talks · Hormones Zen',
 # ---------------- Menopause 2027
 page('menopause.html', 'Menopause: the 2027 national campaign and our sources · Hormones Zen',
      'The French national menopause campaign announced for January 2027, and the public sources to find information: Santé.fr, ameli.fr, Ministry of Health.',
-     f'''<section class="p-hero"><div class="wrap narrow">
+     f'''<section class="p-hero"><div class="wrap ph-split"><div>
  <span class="eyebrow">Menopause · January 2027</span><h1>2027: menopause is finally being talked about</h1>
  <p class="lead">In January 2027, Santé publique France, the national public health agency, launches an information campaign on menopause. Hormones Zen welcomes it and will share its messages in its workshops and online events.</p>
  <div class="btns"><a class="btn btn-p" href="https://sante.gouv.fr/prevention-en-sante/sante-des-populations/sante-des-femmes/article/la-menopause-s-informer-et-en-parler" target="_blank" rel="noopener">The Ministry’s announcement (in French)</a><a class="btn btn-o" href="ateliers.html">Our workshops</a></div>
+</div>
+ <figure class="photo"><img src="{A}img/ph-rire-foulard.webp" alt="Woman laughing heartily, a colourful shawl over her hair" width="900" height="769" style="aspect-ratio:1/1;object-position:50% 40%"></figure>
 </div></section>
 <section><div class="wrap split">
  <div><span class="eyebrow">Our role</span><h2>Bringing this information closer to you</h2>
@@ -412,9 +416,11 @@ page('nyango.html', 'Nyango, my pregnancy in questions · Hormones Zen',
 # ---------------- Partners & press
 page('partenaires.html', 'Partners and press · Hormones Zen',
      'Town halls, local authorities, associations, companies and media: working with the Hormones Zen association.',
-     f'''<section class="p-hero"><div class="wrap narrow">
+     f'''<section class="p-hero"><div class="wrap ph-split"><div>
  <span class="eyebrow">Local authorities and partners</span><h1>Let’s work together for women’s health</h1>
  <p class="lead">Hormones Zen works with town halls, community centres, associations, health professionals and companies to bring prevention as close as possible to women.</p>
+</div>
+ <figure class="photo"><img src="{A}img/ph-jeune-lectrice.webp" alt="Smiling young woman in a headscarf holding an open book" width="900" height="876" style="aspect-ratio:1/1;object-position:50% 20%"></figure>
 </div></section>
 <section><div class="wrap">
  <div class="grid g3">
@@ -444,9 +450,11 @@ page('partenaires.html', 'Partners and press · Hormones Zen',
 # ---------------- Support us
 page('soutenir.html', 'Join and donate · Hormones Zen',
      'Support the Hormones Zen association: membership and donations on HelloAsso, for prevention workshops accessible to all.',
-     f'''<section class="p-hero"><div class="wrap narrow">
+     f'''<section class="p-hero"><div class="wrap ph-split"><div>
  <span class="eyebrow">Support us</span><h1>Every contribution opens one more workshop</h1>
  <p class="lead">The association relies on memberships, donations and the support of its partners. Payments are made securely on HelloAsso.</p>
+</div>
+ <figure class="photo"><img src="{A}img/ph-saut-fleurs.webp" alt="Woman jumping for joy above a field of yellow flowers" width="900" height="901" style="aspect-ratio:1/1;object-position:50% 40%"></figure>
 </div></section>
 <section><div class="wrap">
  <div class="grid g2">
@@ -485,6 +493,7 @@ page('mentions-legales.html', 'Legal notice · Hormones Zen', 'Legal notice of t
  <h2>Publication director</h2><p>Angélique Epee, president of the association.</p>
  <h2>Hosting</h2><p>GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.</p>
  <h2>Intellectual property</h2><p>The texts, logos and visuals on this website belong to the Hormones Zen association or to their authors. Any reproduction without permission is prohibited.</p>
+ <p>Some illustration photos come from Pexels (Anthony Shkraba, Kampus, Musstashy, Gabby K, Leyla Helvaci, Helen1) and remain the property of their authors. The people pictured are models: they have no connection with the association.</p>
  <h2>Disclaimer</h2><p>The content of this website and the association’s activities are informative, educational and preventive. They are not a substitute for medical advice.</p>
  <p class="mini">The French version of this notice prevails.</p>
 </div></section>''')

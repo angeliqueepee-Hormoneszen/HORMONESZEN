@@ -57,7 +57,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<meta name="theme-color" content="#FAF6EE">
+<meta name="theme-color" content="#F7FBF6">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="fr" href="{url}">
 <link rel="alternate" hreflang="en" href="{SITE}en/{'' if fname == 'index.html' else fname}">
@@ -77,7 +77,6 @@ def page(fname, title, desc, body, current=None, body_class=''):
 .mini{{font-size:.95rem;color:var(--muted)}}
 .g2{{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){{.g2{{grid-template-columns:1fr}}}}
-.p-hero{{background:linear-gradient(180deg,var(--mist),var(--ivory))}}
 .p-hero .wrap.narrow{{display:block}}
 .card .btns{{margin-top:14px}}
 .hero-logo{{background:transparent;box-shadow:none;border:0;padding:0;text-align:center}}
@@ -91,7 +90,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
 .tl li{{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--ivory-2)}}
 .tl .d{{font-family:Lora,serif;font-weight:700;color:var(--forest)}}
 .tl-v li{{grid-template-columns:220px 1fr;align-items:start}}
-.tl-v .tl-pic img{{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 6px 18px rgba(60,20,30,.18)}}
+.tl-v .tl-pic img{{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 6px 18px rgba(14,70,48,.18)}}
 .tl-v .d{{display:block;margin-bottom:6px}}
 @media (max-width:560px){{.tl-v li{{grid-template-columns:130px 1fr;gap:14px}}}}
 @media (max-width:560px){{.tl li{{grid-template-columns:1fr;gap:4px}}}}
@@ -122,7 +121,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
  <div class="wrap">
   <div class="foot">
    <div>
-    <img class="fb" src="assets/img/hormoneszen-logo.png" alt="Hormones Zen" width="180" height="125" style="background:#FAF6EE;border-radius:14px;padding:6px">
+    <img class="fb" src="assets/img/hormoneszen-logo.png" alt="Hormones Zen" width="180" height="125" style="background:#fff;border-radius:14px;padding:6px">
     <p>Association loi 1901 d’éducation et de prévention en santé hormonale féminine, de l’adolescence à la ménopause.</p>
    </div>
    <div><h4>L’association</h4><ul><li><a href="association.html">Qui sommes-nous</a></li><li><a href="ateliers.html">Ateliers et conférences</a></li><li><a href="nyango.html">Nyango, action humanitaire</a></li><li><a href="agenda.html">Agenda</a></li><li><a href="soutenir.html">Adhérer, faire un don</a></li><li><a href="menopause.html">Ménopause : campagne et sources</a></li></ul></div>
@@ -153,7 +152,7 @@ page('index.html', 'Hormones Zen · Association de santé hormonale féminine, P
   <p class="lead">Hormones Zen mène des actions d’éducation et de prévention en santé hormonale féminine : ateliers, conférences et cercles de femmes, avec les mairies, les centres sociaux, les associations et les entreprises.</p>
   <div class="btns"><a class="btn btn-p" href="ateliers.html">Découvrir nos ateliers</a><a class="btn btn-o" href="partenaires.html">Collectivités et partenaires</a></div>
  </div>
- <div class="hero-logo"><img class="hz-logo" src="assets/img/hormoneszen-logo.png" alt="Logo Hormones Zen : profil de femme au turban, bleu nuit et or" width="360" height="250"></div>
+ <figure class="photo"><img src="assets/img/ph-amies-foret.webp" alt="Trois amies souriantes font la fête dans un jardin verdoyant" width="1200" height="953" style="aspect-ratio:5/4;object-position:50% 25%"><img class="badge" src="assets/img/hormoneszen-logo.png" alt="Logo Hormones Zen : profil de femme au turban, bleu nuit et or" width="360" height="250"></figure>
 </div></section>
 
 <section class="mist"><div class="wrap"><div class="card"><span class="tag">Janvier 2027</span><h3>Une campagne nationale sur la ménopause</h3><p>Santé publique France lance en janvier une campagne d’information. Nous relaierons ses messages, et nous partageons dès maintenant les sources publiques pour bien s’informer.</p><a class="more" href="menopause.html">La campagne et nos sources →</a></div></div></section>
@@ -200,9 +199,11 @@ page('index.html', 'Hormones Zen · Association de santé hormonale féminine, P
 # ---------------- L'association
 page('association.html', 'L’association · Hormones Zen',
      'Hormones Zen, association loi 1901 fondée par Angélique Epee, naturopathe : objet, valeurs et fonctionnement.',
-     f'''<section class="p-hero"><div class="wrap narrow">
+     f'''<section class="p-hero"><div class="wrap ph-split"><div>
  <span class="eyebrow">Qui sommes-nous</span><h1>Une association d’éducation à la santé hormonale féminine</h1>
  <p class="lead">Hormones Zen est une association loi 1901, dont le siège est à Paris. Elle agit exclusivement dans le champ de l’éducation pour la santé et de l’intérêt général.</p>
+</div>
+ <figure class="photo"><img src="assets/img/ph-mere-fille.webp" alt="Maman qui serre sa fille dans ses bras et l’embrasse sur le front" width="900" height="901" style="aspect-ratio:1/1;object-position:50% 25%"></figure>
 </div></section>
 <section><div class="wrap narrow">
  <div>
@@ -247,6 +248,7 @@ page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
  <p class="lead">Des interventions ludiques et accessibles à toutes, des jeunes filles aux femmes ménopausées. Plus qu’un cours, un temps d’échange où chacune repart avec des gestes concrets.</p>
 </div></section>
 <section><div class="wrap">
+ <figure class="photo"><img src="assets/img/ph-danse-jardin.webp" alt="Quatre amies dansent pieds nus dans l’herbe, au soleil" width="1600" height="821" loading="lazy" style="aspect-ratio:2/1;object-position:50% 70%;margin-bottom:34px"></figure>
  <div class="grid g2">
   <div class="card"><span class="tag">Alimentation · tous âges</span><h3>Ton corps change, ton assiette aussi</h3><p><b>Manger juste, de l’adolescence à la ménopause.</b> Ce dont le corps a besoin à chaque âge, expliqué simplement, avec des dégustations de jus, de fruits et de légumes pendant l’exposé.</p><p class="mini">Environ 1 heure · jusqu’à 30 personnes</p></div>
   <div class="card"><span class="tag">Ménopause</span><h3>Ménopause &amp; Renaissance</h3><p><b>Et si la ménopause était ton meilleur recommencement ?</b> Comprendre la transition hormonale, reconnaître les changements, trouver des repères concrets (alimentation, activité physique, sommeil), savoir quand consulter, et faire de ce passage une nouvelle étape.</p><p class="mini">30 minutes à 1 h 30 avec les échanges · ouvert à toutes et tous</p></div>
@@ -291,10 +293,12 @@ page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
 # ---------------- Ménopause 2027
 page('menopause.html', 'Ménopause : la campagne nationale 2027 et nos sources · Hormones Zen',
      'La campagne nationale sur la ménopause annoncée pour janvier 2027, et les sources publiques pour s’informer : Santé.fr, ameli.fr, ministère de la Santé.',
-     f'''<section class="p-hero"><div class="wrap narrow">
+     f'''<section class="p-hero"><div class="wrap ph-split"><div>
  <span class="eyebrow">Ménopause · janvier 2027</span><h1>2027 : on parle enfin de la ménopause</h1>
  <p class="lead">Santé publique France lance en janvier 2027 une campagne nationale d’information sur la ménopause. Hormones Zen s’en réjouit et relaiera ses messages dans ses ateliers et ses rencontres en ligne.</p>
  <div class="btns"><a class="btn btn-p" href="https://sante.gouv.fr/prevention-en-sante/sante-des-populations/sante-des-femmes/article/la-menopause-s-informer-et-en-parler" target="_blank" rel="noopener">L’annonce du ministère</a><a class="btn btn-o" href="ateliers.html">Nos ateliers</a></div>
+</div>
+ <figure class="photo"><img src="assets/img/ph-rire-foulard.webp" alt="Femme qui rit aux éclats, une étole colorée sur les cheveux" width="900" height="769" style="aspect-ratio:1/1;object-position:50% 40%"></figure>
 </div></section>
 <section><div class="wrap split">
  <div><span class="eyebrow">Notre rôle</span><h2>Prolonger cette information, près de chez vous</h2>
@@ -366,9 +370,11 @@ page('nyango.html', 'Nyango, ma grossesse en questions · Hormones Zen',
 # ---------------- Partenaires & presse
 page('partenaires.html', 'Partenaires et presse · Hormones Zen',
      'Mairies, collectivités, associations, entreprises et médias : travailler avec l’association Hormones Zen.',
-     f'''<section class="p-hero"><div class="wrap narrow">
+     f'''<section class="p-hero"><div class="wrap ph-split"><div>
  <span class="eyebrow">Collectivités et partenaires</span><h1>Agissons ensemble pour la santé des femmes</h1>
  <p class="lead">Hormones Zen travaille avec les mairies, les centres sociaux, les associations, les professionnels de santé et les entreprises pour porter la prévention au plus près des femmes.</p>
+</div>
+ <figure class="photo"><img src="assets/img/ph-jeune-lectrice.webp" alt="Jeune femme voilée souriante, un livre ouvert dans les mains" width="900" height="876" style="aspect-ratio:1/1;object-position:50% 20%"></figure>
 </div></section>
 <section><div class="wrap">
  <div class="grid g3">
@@ -398,9 +404,11 @@ page('partenaires.html', 'Partenaires et presse · Hormones Zen',
 # ---------------- Soutenir
 page('soutenir.html', 'Adhérer et faire un don · Hormones Zen',
      'Soutenez l’association Hormones Zen : adhésion et dons sur HelloAsso, pour des ateliers de prévention accessibles à toutes.',
-     f'''<section class="p-hero"><div class="wrap narrow">
+     f'''<section class="p-hero"><div class="wrap ph-split"><div>
  <span class="eyebrow">Nous soutenir</span><h1>Chaque soutien ouvre un atelier de plus</h1>
  <p class="lead">L’association vit des adhésions, des dons et du soutien de ses partenaires. Les paiements se font en toute sécurité sur HelloAsso.</p>
+</div>
+ <figure class="photo"><img src="assets/img/ph-saut-fleurs.webp" alt="Femme qui saute de joie au-dessus d’un champ de fleurs jaunes" width="900" height="901" style="aspect-ratio:1/1;object-position:50% 40%"></figure>
 </div></section>
 <section><div class="wrap">
  <div class="grid g2">
@@ -439,6 +447,7 @@ page('mentions-legales.html', 'Mentions légales · Hormones Zen', 'Mentions lé
  <h2>Directrice de la publication</h2><p>Angélique Epee, présidente de l’association.</p>
  <h2>Hébergement</h2><p>GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
  <h2>Propriété intellectuelle</h2><p>Les textes, logos et visuels de ce site appartiennent à l’association Hormones Zen ou à leurs auteurs. Toute reproduction sans autorisation est interdite.</p>
+ <p>Certaines photos d’illustration viennent de Pexels (Anthony Shkraba, Kampus, Musstashy, Gabby K, Leyla Helvaci, Helen1) et restent la propriété de leurs auteurs. Les personnes photographiées sont des modèles : elles ne sont pas liées à l’association.</p>
  <h2>Avertissement</h2><p>Les contenus de ce site et les actions de l’association sont informatifs, éducatifs et préventifs. Ils ne remplacent pas une consultation médicale.</p>
 </div></section>''')
 
