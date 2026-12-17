@@ -167,7 +167,7 @@ page('index.html', 'Hormones Zen · Women’s hormonal health association, Paris
   <p class="lead">Hormones Zen runs education and prevention activities in women’s hormonal health: workshops, talks and women’s circles, with town halls, community centres, associations and companies.</p>
   <div class="btns"><a class="btn btn-p" href="ateliers.html">Discover our workshops</a><a class="btn btn-o" href="partenaires.html">Local authorities and partners</a></div>
  </div>
- <figure class="photo"><img src="{A}img/ph-amies-foret.webp" alt="Three smiling friends celebrating in a lush green garden" width="1200" height="953" style="aspect-ratio:5/4;object-position:50% 25%"><img class="badge" src="{A}img/hormoneszen-logo.png" alt="Hormones Zen logo: profile of a woman wearing a turban, midnight blue and gold" width="360" height="250"></figure>
+ <figure class="photo"><img src="{A}img/ph-amies-foret.webp" alt="Three smiling friends celebrating in a lush green garden" width="1200" height="953" style="aspect-ratio:5/4;object-position:50% 25%"></figure>
 </div></section>
 
 <section class="mist"><div class="wrap"><div class="card"><span class="tag">January 2027</span><h3>A national campaign on menopause</h3><p>In January, Santé publique France launches an information campaign. We will share its messages, and we already list the public sources to stay well informed.</p><a class="more" href="menopause.html">The campaign and our sources →</a></div></div></section>
