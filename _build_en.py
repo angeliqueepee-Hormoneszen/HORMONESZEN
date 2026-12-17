@@ -264,7 +264,7 @@ page('ateliers.html', 'Workshops and talks · Hormones Zen',
  <p class="lead">Fun, accessible sessions for everyone, from young girls to women after menopause. More than a lecture, a time for sharing, where everyone leaves with practical tips.</p>
 </div></section>
 <section><div class="wrap">
- <figure class="photo"><img src="{A}img/ph-danse-jardin.webp" alt="Four friends dancing barefoot on the grass in the sun" width="1600" height="821" loading="lazy" style="aspect-ratio:2/1;object-position:50% 70%;margin-bottom:34px"></figure>
+ <figure class="photo"><img src="{A}img/ph-atelier-salle.webp" alt="Attentive participants seated around tables in a bright room" width="1600" height="800" loading="lazy" style="aspect-ratio:2/1;object-position:50% 60%;margin-bottom:34px"></figure>
  <div class="grid g2">
   <div class="card"><span class="tag">Nutrition · all ages</span><h3>Your body changes, so should your plate</h3><p><b>Eating right, from adolescence to menopause.</b> What the body needs at every age, explained simply, with tastings of juices, fruit and vegetables during the talk.</p><p class="mini">About 1 hour · up to 30 people</p></div>
   <div class="card"><span class="tag">Menopause</span><h3>Menopause &amp; Renaissance</h3><p><b>What if menopause were your best new beginning?</b> Understanding the hormonal transition, recognising the changes, finding practical guidance (nutrition, physical activity, sleep), knowing when to see a doctor, and making this passage a new chapter.</p><p class="mini">30 minutes to 1 h 30 with discussion · open to all</p></div>
@@ -517,7 +517,7 @@ page('mentions-legales.html', 'Legal notice · Hormones Zen', 'Legal notice of t
  <h2>Publication director</h2><p>Angélique Epee, president of the association.</p>
  <h2>Hosting</h2><p>GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.</p>
  <h2>Intellectual property</h2><p>The texts, logos and visuals on this website belong to the Hormones Zen association or to their authors. Any reproduction without permission is prohibited.</p>
- <p>Some illustration photos come from Pexels (Anthony Shkraba, Kampus, Musstashy, Gabby K, Leyla Helvaci, Helen1) and remain the property of their authors. The people pictured are models: they have no connection with the association.</p>
+ <p>Some illustration photos come from Pexels (Anthony Shkraba, Kampus, Musstashy, Gabby K, Leyla Helvaci, Helen1, Bertelli Fotografia) and remain the property of their authors. The people pictured are models: they have no connection with the association.</p>
  <h2>Disclaimer</h2><p>The content of this website and the association’s activities are informative, educational and preventive. They are not a substitute for medical advice.</p>
  <p class="mini">The French version of this notice prevails.</p>
 </div></section>''')

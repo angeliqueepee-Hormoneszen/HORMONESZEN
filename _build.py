@@ -249,7 +249,7 @@ page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
  <p class="lead">Des interventions gratuites, ludiques et accessibles à toutes, des jeunes filles aux femmes ménopausées. Plus qu’un cours, un temps d’échange où chacune repart avec des gestes concrets.</p>
 </div></section>
 <section><div class="wrap">
- <figure class="photo"><img src="assets/img/ph-danse-jardin.webp" alt="Quatre amies dansent pieds nus dans l’herbe, au soleil" width="1600" height="821" loading="lazy" style="aspect-ratio:2/1;object-position:50% 70%;margin-bottom:34px"></figure>
+ <figure class="photo"><img src="assets/img/ph-atelier-salle.webp" alt="Des participantes et des participants attentifs, assis autour de tables dans une salle lumineuse" width="1600" height="800" loading="lazy" style="aspect-ratio:2/1;object-position:50% 60%;margin-bottom:34px"></figure>
  <div class="grid g2">
   <div class="card"><span class="tag">Alimentation · tous âges</span><h3>Ton corps change, ton assiette aussi</h3><p><b>Manger juste, de l’adolescence à la ménopause.</b> Ce dont le corps a besoin à chaque âge, expliqué simplement, avec des dégustations de jus, de fruits et de légumes pendant l’exposé.</p><p class="mini">Environ 1 heure · jusqu’à 30 personnes</p></div>
   <div class="card"><span class="tag">Ménopause</span><h3>Ménopause &amp; Renaissance</h3><p><b>Et si la ménopause était ton meilleur recommencement ?</b> Comprendre la transition hormonale, reconnaître les changements, trouver des repères concrets (alimentation, activité physique, sommeil), savoir quand consulter, et faire de ce passage une nouvelle étape.</p><p class="mini">30 minutes à 1 h 30 avec les échanges · ouvert à toutes et tous</p></div>
@@ -471,7 +471,7 @@ page('mentions-legales.html', 'Mentions légales · Hormones Zen', 'Mentions lé
  <h2>Directrice de la publication</h2><p>Angélique Epee, présidente de l’association.</p>
  <h2>Hébergement</h2><p>GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
  <h2>Propriété intellectuelle</h2><p>Les textes, logos et visuels de ce site appartiennent à l’association Hormones Zen ou à leurs auteurs. Toute reproduction sans autorisation est interdite.</p>
- <p>Certaines photos d’illustration viennent de Pexels (Anthony Shkraba, Kampus, Musstashy, Gabby K, Leyla Helvaci, Helen1) et restent la propriété de leurs auteurs. Les personnes photographiées sont des modèles : elles ne sont pas liées à l’association.</p>
+ <p>Certaines photos d’illustration viennent de Pexels (Anthony Shkraba, Kampus, Musstashy, Gabby K, Leyla Helvaci, Helen1, Bertelli Fotografia) et restent la propriété de leurs auteurs. Les personnes photographiées sont des modèles : elles ne sont pas liées à l’association.</p>
  <h2>Avertissement</h2><p>Les contenus de ce site et les actions de l’association sont informatifs, éducatifs et préventifs. Ils ne remplacent pas une consultation médicale.</p>
 </div></section>''')
 
