@@ -153,7 +153,7 @@ page('index.html', 'Hormones Zen · Association de santé hormonale féminine, P
   <p class="lead">Hormones Zen mène des actions d’éducation et de prévention en santé hormonale féminine : ateliers, conférences et cercles de femmes, avec les mairies, les centres sociaux, les associations et les entreprises.</p>
   <div class="btns"><a class="btn btn-p" href="ateliers.html">Découvrir nos ateliers</a><a class="btn btn-o" href="partenaires.html">Collectivités et partenaires</a></div>
  </div>
- <figure class="photo"><img src="assets/img/ph-amies-banc.webp" alt="Trois femmes souriantes assises côte à côte sur un banc, dans un parc" width="1200" height="664" style="aspect-ratio:5/4"><img class="badge" src="assets/img/hormoneszen-logo.png" alt="Logo Hormones Zen : profil de femme au turban, bleu nuit et or" width="360" height="250"></figure>
+ <div class="hero-logo"><img class="hz-logo" src="assets/img/hormoneszen-logo.png" alt="Logo Hormones Zen : profil de femme au turban, bleu nuit et or" width="360" height="250"></div>
 </div></section>
 
 <section class="mist"><div class="wrap"><div class="card"><span class="tag">Janvier 2027</span><h3>Une campagne nationale sur la ménopause</h3><p>Santé publique France lance en janvier une campagne d’information. Nous relaierons ses messages, et nous partageons dès maintenant les sources publiques pour bien s’informer.</p><a class="more" href="menopause.html">La campagne et nos sources →</a></div></div></section>
@@ -247,7 +247,6 @@ page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
  <p class="lead">Des interventions ludiques et accessibles à toutes, des jeunes filles aux femmes ménopausées. Plus qu’un cours, un temps d’échange où chacune repart avec des gestes concrets.</p>
 </div></section>
 <section><div class="wrap">
- <figure class="photo" style="margin-bottom:34px"><img src="assets/img/ph-groupe.webp" alt="Groupe de quatre personnes avec des tapis de yoga, au bord de la mer" width="1600" height="1044" style="aspect-ratio:2/1;object-position:50% 22%"><figcaption>Photo d’illustration</figcaption></figure>
  <div class="grid g2">
   <div class="card"><span class="tag">Alimentation · tous âges</span><h3>Ton corps change, ton assiette aussi</h3><p><b>Manger juste, de l’adolescence à la ménopause.</b> Ce dont le corps a besoin à chaque âge, expliqué simplement, avec des dégustations de jus, de fruits et de légumes pendant l’exposé.</p><p class="mini">Environ 1 heure · jusqu’à 30 personnes</p></div>
   <div class="card"><span class="tag">Ménopause</span><h3>Ménopause &amp; Renaissance</h3><p><b>Et si la ménopause était ton meilleur recommencement ?</b> Comprendre la transition hormonale, reconnaître les changements, trouver des repères concrets (alimentation, activité physique, sommeil), savoir quand consulter, et faire de ce passage une nouvelle étape.</p><p class="mini">30 minutes à 1 h 30 avec les échanges · ouvert à toutes et tous</p></div>
@@ -292,12 +291,10 @@ page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
 # ---------------- Ménopause 2027
 page('menopause.html', 'Ménopause : la campagne nationale 2027 et nos sources · Hormones Zen',
      'La campagne nationale sur la ménopause annoncée pour janvier 2027, et les sources publiques pour s’informer : Santé.fr, ameli.fr, ministère de la Santé.',
-     f'''<section class="p-hero"><div class="wrap ph-split"><div>
+     f'''<section class="p-hero"><div class="wrap narrow">
  <span class="eyebrow">Ménopause · janvier 2027</span><h1>2027 : on parle enfin de la ménopause</h1>
  <p class="lead">Santé publique France lance en janvier 2027 une campagne nationale d’information sur la ménopause. Hormones Zen s’en réjouit et relaiera ses messages dans ses ateliers et ses rencontres en ligne.</p>
  <div class="btns"><a class="btn btn-p" href="https://sante.gouv.fr/prevention-en-sante/sante-des-populations/sante-des-femmes/article/la-menopause-s-informer-et-en-parler" target="_blank" rel="noopener">L’annonce du ministère</a><a class="btn btn-o" href="ateliers.html">Nos ateliers</a></div>
-</div>
- <figure class="photo"><img src="assets/img/ph-portrait-orange.webp" alt="Femme souriante en haut orange, les mains posées sur le cœur" width="900" height="1080" style="aspect-ratio:4/5;object-position:50% 30%"></figure>
 </div></section>
 <section><div class="wrap split">
  <div><span class="eyebrow">Notre rôle</span><h2>Prolonger cette information, près de chez vous</h2>
@@ -401,11 +398,9 @@ page('partenaires.html', 'Partenaires et presse · Hormones Zen',
 # ---------------- Soutenir
 page('soutenir.html', 'Adhérer et faire un don · Hormones Zen',
      'Soutenez l’association Hormones Zen : adhésion et dons sur HelloAsso, pour des ateliers de prévention accessibles à toutes.',
-     f'''<section class="p-hero"><div class="wrap ph-split"><div>
+     f'''<section class="p-hero"><div class="wrap narrow">
  <span class="eyebrow">Nous soutenir</span><h1>Chaque soutien ouvre un atelier de plus</h1>
  <p class="lead">L’association vit des adhésions, des dons et du soutien de ses partenaires. Les paiements se font en toute sécurité sur HelloAsso.</p>
-</div>
- <figure class="photo"><img src="assets/img/ph-lunettes-rouges.webp" alt="Femme aux lunettes rouges, le regard tourné vers l’avenir" width="900" height="758" style="aspect-ratio:4/5;object-position:45% 50%"></figure>
 </div></section>
 <section><div class="wrap">
  <div class="grid g2">
@@ -444,7 +439,6 @@ page('mentions-legales.html', 'Mentions légales · Hormones Zen', 'Mentions lé
  <h2>Directrice de la publication</h2><p>Angélique Epee, présidente de l’association.</p>
  <h2>Hébergement</h2><p>GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
  <h2>Propriété intellectuelle</h2><p>Les textes, logos et visuels de ce site appartiennent à l’association Hormones Zen ou à leurs auteurs. Toute reproduction sans autorisation est interdite.</p>
- <p>Certaines photos d’illustration viennent de Pexels (Newman Photographs, RDNE Stock project, 2mephoto) et restent la propriété de leurs auteurs. Les personnes photographiées sont des modèles : elles ne sont pas liées à l’association.</p>
  <h2>Avertissement</h2><p>Les contenus de ce site et les actions de l’association sont informatifs, éducatifs et préventifs. Ils ne remplacent pas une consultation médicale.</p>
 </div></section>''')
 

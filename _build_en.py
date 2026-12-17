@@ -168,7 +168,7 @@ page('index.html', 'Hormones Zen · Women’s hormonal health association, Paris
   <p class="lead">Hormones Zen runs education and prevention activities in women’s hormonal health: workshops, talks and women’s circles, with town halls, community centres, associations and companies.</p>
   <div class="btns"><a class="btn btn-p" href="ateliers.html">Discover our workshops</a><a class="btn btn-o" href="partenaires.html">Local authorities and partners</a></div>
  </div>
- <figure class="photo"><img src="{A}img/ph-amies-banc.webp" alt="Three smiling women sitting side by side on a bench in a park" width="1200" height="664" style="aspect-ratio:5/4"><img class="badge" src="{A}img/hormoneszen-logo.png" alt="Hormones Zen logo: profile of a woman wearing a turban, midnight blue and gold" width="360" height="250"></figure>
+ <div class="hero-logo"><img class="hz-logo" src="{A}img/hormoneszen-logo.png" alt="Hormones Zen logo: profile of a woman wearing a turban, midnight blue and gold" width="360" height="250"></div>
 </div></section>
 
 <section class="mist"><div class="wrap"><div class="card"><span class="tag">January 2027</span><h3>A national campaign on menopause</h3><p>In January, Santé publique France launches an information campaign. We will share its messages, and we already list the public sources to stay well informed.</p><a class="more" href="menopause.html">The campaign and our sources →</a></div></div></section>
@@ -262,7 +262,6 @@ page('ateliers.html', 'Workshops and talks · Hormones Zen',
  <p class="lead">Fun, accessible sessions for everyone, from young girls to women after menopause. More than a lecture, a time for sharing, where everyone leaves with practical tips.</p>
 </div></section>
 <section><div class="wrap">
- <figure class="photo" style="margin-bottom:34px"><img src="{A}img/ph-groupe.webp" alt="Group of four people with yoga mats by the sea" width="1600" height="1044" style="aspect-ratio:2/1;object-position:50% 22%"><figcaption>Illustration photo</figcaption></figure>
  <div class="grid g2">
   <div class="card"><span class="tag">Nutrition · all ages</span><h3>Your body changes, so should your plate</h3><p><b>Eating right, from adolescence to menopause.</b> What the body needs at every age, explained simply, with tastings of juices, fruit and vegetables during the talk.</p><p class="mini">About 1 hour · up to 30 people</p></div>
   <div class="card"><span class="tag">Menopause</span><h3>Menopause &amp; Renaissance</h3><p><b>What if menopause were your best new beginning?</b> Understanding the hormonal transition, recognising the changes, finding practical guidance (nutrition, physical activity, sleep), knowing when to see a doctor, and making this passage a new chapter.</p><p class="mini">30 minutes to 1 h 30 with discussion · open to all</p></div>
@@ -307,12 +306,10 @@ page('ateliers.html', 'Workshops and talks · Hormones Zen',
 # ---------------- Menopause 2027
 page('menopause.html', 'Menopause: the 2027 national campaign and our sources · Hormones Zen',
      'The French national menopause campaign announced for January 2027, and the public sources to find information: Santé.fr, ameli.fr, Ministry of Health.',
-     f'''<section class="p-hero"><div class="wrap ph-split"><div>
+     f'''<section class="p-hero"><div class="wrap narrow">
  <span class="eyebrow">Menopause · January 2027</span><h1>2027: menopause is finally being talked about</h1>
  <p class="lead">In January 2027, Santé publique France, the national public health agency, launches an information campaign on menopause. Hormones Zen welcomes it and will share its messages in its workshops and online events.</p>
  <div class="btns"><a class="btn btn-p" href="https://sante.gouv.fr/prevention-en-sante/sante-des-populations/sante-des-femmes/article/la-menopause-s-informer-et-en-parler" target="_blank" rel="noopener">The Ministry’s announcement (in French)</a><a class="btn btn-o" href="ateliers.html">Our workshops</a></div>
-</div>
- <figure class="photo"><img src="{A}img/ph-portrait-orange.webp" alt="Smiling woman in an orange top, hands resting on her heart" width="900" height="1080" style="aspect-ratio:4/5;object-position:50% 30%"></figure>
 </div></section>
 <section><div class="wrap split">
  <div><span class="eyebrow">Our role</span><h2>Bringing this information closer to you</h2>
@@ -447,11 +444,9 @@ page('partenaires.html', 'Partners and press · Hormones Zen',
 # ---------------- Support us
 page('soutenir.html', 'Join and donate · Hormones Zen',
      'Support the Hormones Zen association: membership and donations on HelloAsso, for prevention workshops accessible to all.',
-     f'''<section class="p-hero"><div class="wrap ph-split"><div>
+     f'''<section class="p-hero"><div class="wrap narrow">
  <span class="eyebrow">Support us</span><h1>Every contribution opens one more workshop</h1>
  <p class="lead">The association relies on memberships, donations and the support of its partners. Payments are made securely on HelloAsso.</p>
-</div>
- <figure class="photo"><img src="{A}img/ph-lunettes-rouges.webp" alt="Woman with red glasses looking into the distance" width="900" height="758" style="aspect-ratio:4/5;object-position:45% 50%"></figure>
 </div></section>
 <section><div class="wrap">
  <div class="grid g2">
@@ -490,7 +485,6 @@ page('mentions-legales.html', 'Legal notice · Hormones Zen', 'Legal notice of t
  <h2>Publication director</h2><p>Angélique Epee, president of the association.</p>
  <h2>Hosting</h2><p>GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.</p>
  <h2>Intellectual property</h2><p>The texts, logos and visuals on this website belong to the Hormones Zen association or to their authors. Any reproduction without permission is prohibited.</p>
- <p>Some illustration photos come from Pexels (Newman Photographs, RDNE Stock project, 2mephoto) and remain the property of their authors. The people pictured are models: they have no connection with the association.</p>
  <h2>Disclaimer</h2><p>The content of this website and the association’s activities are informative, educational and preventive. They are not a substitute for medical advice.</p>
  <p class="mini">The French version of this notice prevails.</p>
 </div></section>''')
