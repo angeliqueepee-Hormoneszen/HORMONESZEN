@@ -363,7 +363,7 @@ page('nyango.html', 'Nyango, ma grossesse en questions · Hormones Zen',
   <div class="card"><h3>Diffuser avec votre structure</h3><p>Centres de santé, ONG, réseaux de santé communautaire, collectivités : intégrons Nyango à vos programmes de santé maternelle.</p><a class="more" href="mailto:{MAIL}?subject=Partenariat%20Nyango">Proposer un partenariat →</a></div>
   <div class="card"><h3>Financer de nouveaux contenus</h3><p>Traductions en langues locales, nouveaux audios, formation des relais : un don ou un mécénat fait avancer le projet.</p><a class="more" href="soutenir.html">Soutenir l’association →</a></div>
  </div>
- <p class="mini center" style="margin-top:22px">Nyango est éditée par Mussima, l’entreprise d’Angélique Epee. Elle est aussi présentée sur <a href="nyango.html">mussima.fr</a>.</p>
+ <p class="mini center" style="margin-top:22px">Nyango est éditée par Mussima, l’entreprise d’Angélique Epee.</p>
 </div></section>
 """ + band('Vous voulez aider Nyango ?', 'Relais, partenaire ou donateur : écrivez-nous, nous vous répondons personnellement.', f'<a class="btn btn-g" href="mailto:{MAIL}?subject=Nyango">{ICO["mail"]}{MAIL}</a>'), body_class='ny-page')
 

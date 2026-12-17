@@ -409,7 +409,7 @@ page('nyango.html', 'Nyango, my pregnancy in questions · Hormones Zen',
   <div class="card"><h3>Distribute it with your organisation</h3><p>Health centres, NGOs, community health networks, local authorities: let’s include Nyango in your maternal health programmes.</p><a class="more" href="mailto:{MAIL}?subject=Nyango%20partnership">Propose a partnership →</a></div>
   <div class="card"><h3>Fund new content</h3><p>Translations into local languages, new audio answers, training for relays: a donation or sponsorship moves the project forward.</p><a class="more" href="soutenir.html">Support the association →</a></div>
  </div>
- <p class="mini center" style="margin-top:22px">Nyango is published by Mussima, Angélique Epee’s company. It is also presented on <a href="nyango.html">mussima.fr</a> (in French).</p>
+ <p class="mini center" style="margin-top:22px">Nyango is published by Mussima, Angélique Epee’s company.</p>
 </div></section>
 """ + band('Would you like to help Nyango?', 'Relay, partner or donor: write to us, we reply personally.', f'<a class="btn btn-g" href="mailto:{MAIL}?subject=Nyango">{ICO["mail"]}{MAIL}</a>'), body_class='ny-page')
 
