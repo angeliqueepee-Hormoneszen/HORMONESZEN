@@ -18,8 +18,8 @@ SIEGE = '88 boulevard Saint-Germain, 75005 Paris, France'
 OUT = 'en'
 A = '../assets/'   # assets live at the site root
 
-NAV = [('index.html', 'Home'), ('association.html', 'About us'), ('ateliers.html', 'Workshops'), ('nyango.html', 'Nyango'),
-       ('agenda.html', 'Events'), ('partenaires.html', 'Partners & press'), ('soutenir.html', 'Support us')]
+NAV = [('index.html', 'Home'), ('association.html', 'About us'), ('ateliers.html', 'Workshops & events'), ('nyango.html', 'Nyango'),
+       ('partenaires.html', 'Partners & press'), ('soutenir.html', 'Support us')]
 
 # Icons copied from the French build so both versions stay identical
 _src = open('_build.py', encoding='utf-8').read()
@@ -138,7 +138,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
     <img class="fb" src="{A}img/hormoneszen-logo.png" alt="Hormones Zen" width="180" height="125" style="background:#fff;border-radius:14px;padding:6px">
     <p>A non-profit association (French law of 1901) for education and prevention in women’s hormonal health, from adolescence to menopause. All our activities are free.</p>
    </div>
-   <div><h4>The association</h4><ul><li><a href="association.html">About us</a></li><li><a href="ateliers.html">Workshops and talks</a></li><li><a href="agenda.html#lives">Free webinars</a></li><li><a href="nyango.html">Nyango, in Africa</a></li><li><a href="agenda.html">Events</a></li><li><a href="soutenir.html">Join, donate</a></li><li><a href="menopause.html">Menopause: campaign and sources</a></li></ul></div>
+   <div><h4>The association</h4><ul><li><a href="association.html">About us</a></li><li><a href="ateliers.html">Workshops and events</a></li><li><a href="ateliers.html#lives">Free webinars</a></li><li><a href="nyango.html">Nyango, in Africa</a></li><li><a href="soutenir.html">Join, donate</a></li><li><a href="menopause.html">Menopause: campaign and sources</a></li></ul></div>
    <div><h4>Organisations</h4><ul><li><a href="partenaires.html">Become a partner</a></li><li><a href="partenaires.html#presse">Press</a></li><li><a href="contact.html">Host a workshop</a></li></ul></div>
    <div><h4>Follow us</h4><ul><li><a href="https://www.instagram.com/hormoneszen" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61575293000595" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@hormoneszen" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@HormoneZen" target="_blank" rel="noopener">YouTube</a></li></ul></div>
   </div>
@@ -165,7 +165,7 @@ page('index.html', 'Hormones Zen · Women’s hormonal health association, Paris
   <span class="eyebrow">Non-profit association · free activities</span>
   <h1>Understanding your body, at every stage of life</h1>
   <p class="lead">Hormones Zen provides free information on women’s hormonal health at every age: online webinars, workshops, talks and women’s circles, with town halls, community centres and associations.</p>
-  <div class="btns"><a class="btn btn-p" href="agenda.html#lives">Free webinars</a><a class="btn btn-o" href="ateliers.html">Our workshops</a></div>
+  <div class="btns"><a class="btn btn-p" href="ateliers.html#lives">Free webinars</a><a class="btn btn-o" href="ateliers.html">Our workshops</a></div>
  </div>
  <figure class="photo"><img src="{A}img/ph-amies-foret.webp" alt="Three smiling friends celebrating in a lush green garden" width="1200" height="953" style="aspect-ratio:5/4;object-position:50% 25%"></figure>
 </div></section>
@@ -177,10 +177,10 @@ page('index.html', 'Hormones Zen · Women’s hormonal health association, Paris
  <div class="sec-head"><span class="eyebrow">Our mission</span><h2>That every woman knows what is happening in her body, and when to see a doctor</h2>
  <p>Painful periods, fertility, pregnancy, perimenopause: hormonal health concerns all women, at every age. Yet prevention information remains scarce and often poorly suited. Hormones Zen wants to change that, with simple, warm and non-judgemental gatherings.</p></div>
  <div class="grid g4">
-  <div class="card"><h3>Free webinars</h3><p>Every Thursday evening, January to March 2027: one live hour to understand perimenopause and ask your questions (in French).</p><a class="more" href="agenda.html#lives">The programme →</a></div>
+  <div class="card"><h3>Free webinars</h3><p>Every Thursday evening, January to March 2027: one live hour to understand perimenopause and ask your questions (in French).</p><a class="more" href="ateliers.html#lives">The programme →</a></div>
   <div class="card"><h3>Group workshops</h3><p>Nutrition, cycles, menopause: practical topics, explained simply, with tastings and habits to take home.</p><a class="more" href="ateliers.html">See the workshops →</a></div>
   <div class="card"><h3>Prevention talks</h3><p>For a wide audience, in a town hall, a community hub, a library or at an event: understanding, debunking myths, knowing when to see a doctor.</p><a class="more" href="ateliers.html#formats">The formats →</a></div>
-  <div class="card"><h3>Women’s circles</h3><p>Safe spaces where every woman can speak without being judged, share her experience and leave feeling less alone.</p><a class="more" href="agenda.html">Events →</a></div>
+  <div class="card"><h3>Women’s circles</h3><p>Safe spaces where every woman can speak without being judged, share her experience and leave feeling less alone.</p><a class="more" href="ateliers.html#agenda">Events →</a></div>
  </div>
 </div></section>
 
@@ -206,7 +206,7 @@ page('index.html', 'Hormones Zen · Women’s hormonal health association, Paris
  <div class="sec-head center"><span class="eyebrow">Act together</span><h2>Three ways to join us</h2></div>
  <div class="grid g3">
   <div class="card"><h3>You are a town hall or an organisation</h3><p>Host a free workshop or talk in your town, your community centre or your association.</p><a class="more" href="partenaires.html">Become a partner →</a></div>
-  <div class="card"><h3>You would like to take part</h3><p>Find the upcoming dates and be told about new workshops near you.</p><a class="more" href="agenda.html">See the events →</a></div>
+  <div class="card"><h3>You would like to take part</h3><p>Find the upcoming dates and be told about new workshops near you.</p><a class="more" href="ateliers.html#agenda">See the events →</a></div>
   <div class="card"><h3>You would like to support us</h3><p>Join the association or make a donation: every contribution helps us open new free workshops.</p><a class="more" href="soutenir.html">Support us →</a></div>
  </div>
 </div></section>
@@ -257,22 +257,38 @@ page('association.html', 'About us · Hormones Zen',
 ''' + band('Join the association', 'Becoming a member supports prevention, and you are the first to hear about our workshops.', '<a class="btn btn-g" href="soutenir.html">Join or donate</a>'))
 
 # ---------------- Workshops
-page('ateliers.html', 'Workshops and talks · Hormones Zen',
-     'Free workshops and talks on women’s hormonal health for town halls, community centres and associations: nutrition, cycles, motherhood, menopause.',
+page('ateliers.html', 'Workshops, talks and events · Hormones Zen',
+     'Free workshops, talks, webinars and women’s circles of the Hormones Zen association: upcoming dates and topics for town halls, community centres and associations.',
      f'''<section class="p-hero"><div class="wrap narrow">
- <span class="eyebrow">Free workshops and talks</span><h1>Learning together, in good spirits</h1>
- <p class="lead">Fun, accessible sessions for everyone, from young girls to women after menopause. More than a lecture, a time for sharing, where everyone leaves with practical tips.</p>
+ <span class="eyebrow">Workshops, talks and events · all free</span><h1>Learning together, in good spirits</h1>
+ <p class="lead">Webinars, workshops, talks and women’s circles, for everyone from young girls to women after menopause. More than a lecture, a time for sharing, where everyone leaves with practical tips. From January to March 2027, a webinar every Thursday (in French); from February to June, one workshop a month.</p>
+ <div class="btns" style="justify-content:center"><a class="btn btn-p" href="#agenda">Upcoming dates</a><a class="btn btn-o" href="#formats">Host a workshop</a></div>
 </div></section>
-<section><div class="wrap">
- <figure class="photo"><img src="{A}img/ph-atelier-salle.webp" alt="Attentive participants seated around tables in a bright room" width="1600" height="800" loading="lazy" style="aspect-ratio:2/1;object-position:50% 60%;margin-bottom:34px"></figure>
- <div class="grid g2">
-  <div class="card"><span class="tag">Nutrition · all ages</span><h3>Your body changes, so should your plate</h3><p><b>Eating right, from adolescence to menopause.</b> What the body needs at every age, explained simply, with tastings of juices, fruit and vegetables during the talk.</p><p class="mini">About 1 hour · up to 30 people</p></div>
-  <div class="card"><span class="tag">Menopause</span><h3>Menopause &amp; Renaissance</h3><p><b>What if menopause were your best new beginning?</b> Understanding the hormonal transition, recognising the changes, finding practical guidance (nutrition, physical activity, sleep), knowing when to see a doctor, and making this passage a new chapter.</p><p class="mini">30 minutes to 1 h 30 with discussion · open to all</p></div>
+<div id="agenda"></div>
+<section class="mist" id="lives"><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">Free webinars · January to March</span><h2>Perimenopause, every Thursday at 8.30 pm</h2></div>
+ <div class="event" style="grid-template-columns:1fr">
+ <div>
+ <p class="lead">From January to March 2027, a free webinar every Thursday to understand perimenopause and menopause, ask your questions live and leave with practical guidance. Live with Angélique Epee, naturopath. The webinars are in French.</p>
+ <ul class="event-meta">
+   <li><b>Thursday 7 January</b> · Am I in perimenopause? The first signs</li>
+   <li><b>Thursday 14 January</b> · Exhaustion, the symptom nobody talks about</li>
+   <li><b>Thursday 21 January</b> · Sleep and waking up at 3 am</li>
+   <li><b>Thursday 28 January</b> · Brain fog</li>
+   <li><b>Thursday 4 February</b> · Mood, anxiety and anger</li>
+   <li><b>Thursday 11 February</b> · Intimacy and libido</li>
+   <li><b>Thursday 18 February</b> · Weight gain and metabolism</li>
+   <li><b>Thursday 25 February</b> · Muscle, bones and strength</li>
+   <li><b>Thursday 4 March</b> · Menopausal hormone therapy: how to talk about it with your doctor</li>
+   <li><b>Thursday 11 March</b> · Plants and supplements: what we know, and the precautions</li>
+ </ul>
+ <p class="muted" style="margin:10px 0 0">A French national campaign on menopause is announced for January 2027. <a href="menopause.html" target="_blank" rel="noopener">The campaign and our official sources</a></p>
+ <p class="muted" style="margin:10px 0 0">Paris time (8.30 pm in Douala and Yaoundé, 7.30 pm in Abidjan and Dakar).</p>
+ <div class="btns"><a class="btn btn-p" href="../telechargements/lives-jeudi-2027.ics" download>Add the 10 webinars to my calendar</a><a class="btn btn-o" href="https://mussima.fr/mafo/app/index-en.html#communaute">Sign up in the Mafo app</a></div>
  </div>
- <figure style="margin:34px auto 0;max-width:560px"><img src="{A}img/angelique-epee-conference.webp" alt="Angélique Epee giving a talk on women’s hormonal health" width="960" height="1200" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;border-radius:22px;box-shadow:var(--shadow)"></figure>
- <p class="center" style="margin-top:24px">Other topics can be tailored to your audience: cycles and premenstrual syndrome, adolescence, pregnancy and postpartum, stress and sleep.</p>
+ </div>
 </div></section>
-<section class="mist" id="soupe-joumou"><div class="wrap split">
+<section id="soupe-joumou"><div class="wrap split">
  <div>
   <span class="eyebrow">Next workshop · Sunday 24 January 2027</span><h2>Soup joumou: cooking freedom, playing history</h2>
   <p>Hormones Zen joins the association <b>Kafe Kiltirel</b> for a day around soup joumou, the Haitian dish of freedom, on UNESCO’s heritage list since 2021. In the morning, we cook it together (vegetarian workshop) and share the meal; in the afternoon, we replay in three acts the Revolution that led to Haiti’s independence on 1 January 1804.</p>
@@ -287,7 +303,20 @@ page('ateliers.html', 'Workshops and talks · Hormones Zen',
  </div>
  <figure class="portrait"><img src="{A}img/atelier-soupe-joumou-2027.webp" alt="Poster for the soup joumou day with Kafe Kiltirel and Hormones Zen, 24 January 2027 at Centre Rosa Parks, Paris 19th" width="900" height="1272" loading="lazy" style="aspect-ratio:900/1272"></figure>
 </div></section>
-<section class="alt"><div class="wrap split">
+<section class="alt" id="mensuels"><div class="wrap narrow">
+ <span class="eyebrow">Monthly workshops · February to June 2027</span><h2>One workshop a month, five topics</h2>
+ <p>Five topics, five gatherings. Dates and venues are being scheduled with our partner organisations and will be announced here.</p>
+ <ul class="tl tl-v">
+  <li><a class="tl-pic" href="../assets/img/atelier-2027-fevrier.webp" target="_blank" rel="noopener"><img src="../assets/img/atelier-2027-fevrier.webp" alt="Workshop poster : Stress, cortisol and hormones: getting out of survival mode." width="900" height="985" loading="lazy"></a><div><span class="d">February 2027</span><b>Stress, cortisol and hormones: getting out of survival mode.</b> Understanding what stress and mental load do to your hormones, and finding simple ways to breathe again. For all women aged 18 to 60.</div></li>
+  <li><a class="tl-pic" href="../assets/img/atelier-2027-mars.webp?v=2" target="_blank" rel="noopener"><img src="../assets/img/atelier-2027-mars.webp?v=2" alt="Workshop poster : Plants, spices and natural remedies: nature’s pharmacy for your hormones." width="900" height="985" loading="lazy"></a><div><span class="d">March 2027</span><b>Plants, spices and natural remedies: nature’s pharmacy for your hormones.</b> Herbal teas, kitchen spices, plants for the cycle and for menopause: what they are for, how to use them safely and when to seek medical advice. With a tasting of herbal teas and spices. For all women aged 18 to 65.</div></li>
+  <li><a class="tl-pic" href="../assets/img/atelier-2027-avril.webp" target="_blank" rel="noopener"><img src="../assets/img/atelier-2027-avril.webp" alt="Workshop poster : Painful periods, heavy periods and PMS: when everything intensifies in perimenopause." width="900" height="985" loading="lazy"></a><div><span class="d">April 2027</span><b>Painful periods, heavy periods and PMS: when everything intensifies in perimenopause.</b> As they approach their forties, many women find their pain, bleeding and premenstrual symptoms getting worse. Understanding why, recognising the signs that call for a doctor’s visit (fibroids, iron deficiency, endometriosis) and leaving with practical solutions for everyday life. For women aged 35 to 55.</div></li>
+  <li><a class="tl-pic" href="../assets/img/atelier-2027-mai.webp" target="_blank" rel="noopener"><img src="../assets/img/atelier-2027-mai.webp" alt="Workshop poster : Exhausted mothers: mental load, sleep and postpartum." width="900" height="985" loading="lazy"></a><div><span class="d">May 2027</span><b>Exhausted mothers: mental load, sleep and postpartum.</b> A time for mums, as Mother’s Day approaches, to put the burden down and leave with resources.</div></li>
+  <li><a class="tl-pic" href="../assets/img/atelier-2027-juin.webp" target="_blank" rel="noopener"><img src="../assets/img/atelier-2027-juin.webp" alt="Workshop poster : Eating well during perimenopause: the plate that supports the transition." width="900" height="985" loading="lazy"></a><div><span class="d">June 2027</span><b>Eating well during perimenopause: the plate that supports the transition.</b> What changes in the body after 40 (blood sugar, belly, bones, sleep) and the dietary adjustments that really help: protein, fibre, healthy fats, calcium, regular meals. With tastings and recipes inspired by African cuisines.</div></li>
+ </ul>
+ <p class="mini">Our workshops are times for information and discussion. They are not a substitute for medical advice.</p>
+ <div class="card" style="margin-top:24px"><h3>Hear about the dates</h3><p>To know as soon as one of these workshops is scheduled near you, write to us or follow <b>@hormoneszen</b> on Instagram and Facebook.</p><div class="btns"><a class="btn btn-p" href="mailto:{MAIL}?subject=Tell%20me%20about%20upcoming%20workshops">{ICO["mail"]}Keep me posted</a><a class="btn btn-o" href="https://wa.me/{WA}" target="_blank" rel="noopener">{ICO["wa"]}WhatsApp</a></div></div>
+ </div></section>
+<section><div class="wrap split">
  <div>
   <span class="eyebrow">Our latest workshop</span><h2>Menopause &amp; Renaissance at MINA</h2>
   <p>On 5 December 2026, the association led a workshop-talk at MINA, the African designers’ market in Paris. Around ten women and nearly an hour and a half of discussion: understanding the hormonal transition, recognising the changes, leaving with practical guidance.</p>
@@ -295,6 +324,16 @@ page('ateliers.html', 'Workshops and talks · Hormones Zen',
   <div class="btns"><a class="btn btn-p" href="mailto:{MAIL_AT}?subject=Hosting%20a%20workshop">{ICO["mail"]}Host this workshop</a></div>
  </div>
  <figure class="portrait"><img src="{A}img/atelier-mina-2026.webp" alt="Poster for the Menopause and Renaissance workshop-talk at MINA, 5 December 2026" width="800" height="875"><figcaption>Menopause &amp; Renaissance<span>MINA, Paris, 5 December 2026</span></figcaption></figure>
+</div></section>
+<section class="alt" id="themes"><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">On request</span><h2>Our workshops and talks</h2><p class="lead">Topics we run for your audience, on the date that suits you.</p></div>
+ <figure class="photo"><img src="{A}img/ph-atelier-salle.webp" alt="Attentive participants seated around tables in a bright room" width="1600" height="800" loading="lazy" style="aspect-ratio:2/1;object-position:50% 60%;margin-bottom:34px"></figure>
+ <div class="grid g2">
+  <div class="card"><span class="tag">Nutrition · all ages</span><h3>Your body changes, so should your plate</h3><p><b>Eating right, from adolescence to menopause.</b> What the body needs at every age, explained simply, with tastings of juices, fruit and vegetables during the talk.</p><p class="mini">About 1 hour · up to 30 people</p></div>
+  <div class="card"><span class="tag">Menopause</span><h3>Menopause &amp; Renaissance</h3><p><b>What if menopause were your best new beginning?</b> Understanding the hormonal transition, recognising the changes, finding practical guidance (nutrition, physical activity, sleep), knowing when to see a doctor, and making this passage a new chapter.</p><p class="mini">30 minutes to 1 h 30 with discussion · open to all</p></div>
+ </div>
+ <figure style="margin:34px auto 0;max-width:560px"><img src="{A}img/angelique-epee-conference.webp" alt="Angélique Epee giving a talk on women’s hormonal health" width="960" height="1200" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;border-radius:22px;box-shadow:var(--shadow)"></figure>
+ <p class="center" style="margin-top:24px">Other topics can be tailored to your audience: cycles and premenstrual syndrome, adolescence, pregnancy and postpartum, stress and sleep.</p>
 </div></section>
 <section id="formats"><div class="wrap split">
  <div>
@@ -347,54 +386,6 @@ page('menopause.html', 'Menopause: the 2027 national campaign and our sources ·
 ''')
 
 # ---------------- Events
-page('agenda.html', 'Events · Hormones Zen',
-     'Upcoming workshops, talks and women’s circles of the Hormones Zen association.',
-     f'''<section class="p-hero"><div class="wrap narrow">
- <span class="eyebrow">Events</span><h1>Our gatherings</h1>
- <p class="lead">Workshops, talks and women’s circles. From February to June 2027, one workshop a month on a different topic; dates and venues are being scheduled with several Paris town halls.</p>
-</div></section>
-<section class="mist" id="lives"><div class="wrap">
- <div class="sec-head"><span class="eyebrow">Free webinars · January to March</span><h2>Perimenopause, every Thursday at 8.30 pm</h2></div>
- <div class="event" style="grid-template-columns:1fr">
- <div>
- <p class="lead">From January to March 2027, a free webinar every Thursday to understand perimenopause and menopause, ask your questions live and leave with practical guidance. Live with Angélique Epee, naturopath. The webinars are in French.</p>
- <ul class="event-meta">
-   <li><b>Thursday 7 January</b> · Am I in perimenopause? The first signs</li>
-   <li><b>Thursday 14 January</b> · Exhaustion, the symptom nobody talks about</li>
-   <li><b>Thursday 21 January</b> · Sleep and waking up at 3 am</li>
-   <li><b>Thursday 28 January</b> · Brain fog</li>
-   <li><b>Thursday 4 February</b> · Mood, anxiety and anger</li>
-   <li><b>Thursday 11 February</b> · Intimacy and libido</li>
-   <li><b>Thursday 18 February</b> · Weight gain and metabolism</li>
-   <li><b>Thursday 25 February</b> · Muscle, bones and strength</li>
-   <li><b>Thursday 4 March</b> · Menopausal hormone therapy: how to talk about it with your doctor</li>
-   <li><b>Thursday 11 March</b> · Plants and supplements: what we know, and the precautions</li>
- </ul>
- <p class="muted" style="margin:10px 0 0">A French national campaign on menopause is announced for January 2027. <a href="menopause.html" target="_blank" rel="noopener">The campaign and our official sources</a></p>
- <p class="muted" style="margin:10px 0 0">Paris time (8.30 pm in Douala and Yaoundé, 7.30 pm in Abidjan and Dakar).</p>
- <div class="btns"><a class="btn btn-p" href="../telechargements/lives-jeudi-2027.ics" download>Add the 10 webinars to my calendar</a><a class="btn btn-o" href="https://mussima.fr/mafo/app/index-en.html#communaute">Sign up in the Mafo app</a></div>
- </div>
- </div>
-</div></section>
-<section><div class="wrap narrow">
- <h2>Coming up: one workshop a month, February to June 2027</h2>
- <p>Five topics, five gatherings. Dates and venues are being scheduled with our partner organisations and will be announced here.</p>
- <ul class="tl tl-v">
-  <li><a class="tl-pic" href="../assets/img/atelier-2027-fevrier.webp" target="_blank" rel="noopener"><img src="../assets/img/atelier-2027-fevrier.webp" alt="Workshop poster : Stress, cortisol and hormones: getting out of survival mode." width="900" height="985" loading="lazy"></a><div><span class="d">February 2027</span><b>Stress, cortisol and hormones: getting out of survival mode.</b> Understanding what stress and mental load do to your hormones, and finding simple ways to breathe again. For all women aged 18 to 60.</div></li>
-  <li><a class="tl-pic" href="../assets/img/atelier-2027-mars.webp?v=2" target="_blank" rel="noopener"><img src="../assets/img/atelier-2027-mars.webp?v=2" alt="Workshop poster : Plants, spices and natural remedies: nature’s pharmacy for your hormones." width="900" height="985" loading="lazy"></a><div><span class="d">March 2027</span><b>Plants, spices and natural remedies: nature’s pharmacy for your hormones.</b> Herbal teas, kitchen spices, plants for the cycle and for menopause: what they are for, how to use them safely and when to seek medical advice. With a tasting of herbal teas and spices. For all women aged 18 to 65.</div></li>
-  <li><a class="tl-pic" href="../assets/img/atelier-2027-avril.webp" target="_blank" rel="noopener"><img src="../assets/img/atelier-2027-avril.webp" alt="Workshop poster : Painful periods, heavy periods and PMS: when everything intensifies in perimenopause." width="900" height="985" loading="lazy"></a><div><span class="d">April 2027</span><b>Painful periods, heavy periods and PMS: when everything intensifies in perimenopause.</b> As they approach their forties, many women find their pain, bleeding and premenstrual symptoms getting worse. Understanding why, recognising the signs that call for a doctor’s visit (fibroids, iron deficiency, endometriosis) and leaving with practical solutions for everyday life. For women aged 35 to 55.</div></li>
-  <li><a class="tl-pic" href="../assets/img/atelier-2027-mai.webp" target="_blank" rel="noopener"><img src="../assets/img/atelier-2027-mai.webp" alt="Workshop poster : Exhausted mothers: mental load, sleep and postpartum." width="900" height="985" loading="lazy"></a><div><span class="d">May 2027</span><b>Exhausted mothers: mental load, sleep and postpartum.</b> A time for mums, as Mother’s Day approaches, to put the burden down and leave with resources.</div></li>
-  <li><a class="tl-pic" href="../assets/img/atelier-2027-juin.webp" target="_blank" rel="noopener"><img src="../assets/img/atelier-2027-juin.webp" alt="Workshop poster : Eating well during perimenopause: the plate that supports the transition." width="900" height="985" loading="lazy"></a><div><span class="d">June 2027</span><b>Eating well during perimenopause: the plate that supports the transition.</b> What changes in the body after 40 (blood sugar, belly, bones, sleep) and the dietary adjustments that really help: protein, fibre, healthy fats, calcium, regular meals. With tastings and recipes inspired by African cuisines.</div></li>
- </ul>
- <p class="mini">Our workshops are times for information and discussion. They are not a substitute for medical advice.</p>
- <div class="card" style="margin-top:24px"><h3>Hear about the dates</h3><p>To know as soon as one of these workshops is scheduled near you, write to us or follow <b>@hormoneszen</b> on Instagram and Facebook.</p><div class="btns"><a class="btn btn-p" href="mailto:{MAIL}?subject=Tell%20me%20about%20upcoming%20workshops">{ICO["mail"]}Keep me posted</a><a class="btn btn-o" href="https://wa.me/{WA}" target="_blank" rel="noopener">{ICO["wa"]}WhatsApp</a></div></div>
- <h2 style="margin-top:48px">Past events</h2>
- <ul class="tl">
-  <li><span class="d">5 Dec. 2026</span><div><b>Menopause &amp; Renaissance</b>, workshop-talk at MINA, the African designers’ market, Paris 17th. Around ten participants and nearly an hour and a half of discussion.<img src="{A}img/atelier-mina-2026.webp" alt="Poster for the Menopause and Renaissance workshop-talk at MINA, 5 December 2026" width="800" height="875" style="display:block;width:100%;max-width:340px;height:auto;margin-top:16px;border-radius:18px;box-shadow:var(--shadow)"></div></li>
- </ul>
-</div></section>
-''' + band('Would you like to host a date?', 'Town hall, community hub, association: offer us a venue and an audience.', '<a class="btn btn-g" href="partenaires.html">Become a partner</a>'))
-
 # ---------------- Nyango
 NY = f'''<section class="p-hero"><div class="wrap">
  <div class="logo-box"><img src="{A}img/nyango-logo.webp" alt="Nyango logo: pregnant woman wearing a turban, orange tones" width="420" height="840"></div>
@@ -551,3 +542,8 @@ page('confidentialite.html', 'Privacy · Hormones Zen', 'Privacy policy of the h
 </div></section>''')
 
 print('ok en')
+
+
+# ---------------- agenda.html : fusionnée avec ateliers.html, simple redirection
+_red = '''<!doctype html><html><head><meta charset="utf-8"><title>Events · Hormones Zen</title><meta name="robots" content="noindex"><link rel="canonical" href="ateliers.html#agenda"><meta http-equiv="refresh" content="0; url=ateliers.html#agenda"></head><body><a href="ateliers.html#agenda">ateliers.html</a><script>location.replace('ateliers.html'+(location.hash||'#agenda'))</script></body></html>'''
+open(os.path.join(OUT, 'agenda.html'), 'w', encoding='utf-8').write(_red)

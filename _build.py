@@ -15,8 +15,8 @@ HA_PAGE = 'https://www.helloasso.com/associations/hormoneszen'
 RNA = 'W751286329'
 SIEGE = '88 boulevard Saint-Germain, 75005 Paris'
 
-NAV = [('index.html', 'Accueil'), ('association.html', 'L’association'), ('ateliers.html', 'Ateliers'), ('nyango.html', 'Nyango'),
-       ('agenda.html', 'Agenda'), ('partenaires.html', 'Partenaires & presse'), ('soutenir.html', 'Nous soutenir')]
+NAV = [('index.html', 'Accueil'), ('association.html', 'L’association'), ('ateliers.html', 'Ateliers & agenda'), ('nyango.html', 'Nyango'),
+       ('partenaires.html', 'Partenaires & presse'), ('soutenir.html', 'Nous soutenir')]
 
 ICO = {
  'heart': '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C.9 8.1 3.3 4.5 6.9 4.5c2 0 3.4 1.1 5.1 3 1.7-1.9 3.1-3 5.1-3 3.6 0 6 3.6 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg>',
@@ -124,7 +124,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
     <img class="fb" src="assets/img/hormoneszen-logo.png" alt="Hormones Zen" width="180" height="125" style="background:#fff;border-radius:14px;padding:6px">
     <p>Association loi 1901 d’éducation et de prévention en santé hormonale féminine, de l’adolescence à la ménopause. Toutes nos actions sont gratuites.</p>
    </div>
-   <div><h4>L’association</h4><ul><li><a href="association.html">Qui sommes-nous</a></li><li><a href="ateliers.html">Ateliers et conférences</a></li><li><a href="agenda.html#lives">Webinaires gratuits</a></li><li><a href="nyango.html">Nyango, en Afrique</a></li><li><a href="agenda.html">Agenda</a></li><li><a href="soutenir.html">Adhérer, faire un don</a></li><li><a href="menopause.html">Ménopause : campagne et sources</a></li></ul></div>
+   <div><h4>L’association</h4><ul><li><a href="association.html">Qui sommes-nous</a></li><li><a href="ateliers.html">Ateliers et agenda</a></li><li><a href="ateliers.html#lives">Webinaires gratuits</a></li><li><a href="nyango.html">Nyango, en Afrique</a></li><li><a href="soutenir.html">Adhérer, faire un don</a></li><li><a href="menopause.html">Ménopause : campagne et sources</a></li></ul></div>
    <div><h4>Collectivités</h4><ul><li><a href="partenaires.html">Devenir partenaire</a></li><li><a href="partenaires.html#presse">Espace presse</a></li><li><a href="contact.html">Organiser un atelier</a></li></ul></div>
    <div><h4>Nous suivre</h4><ul><li><a href="https://www.instagram.com/hormoneszen" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61575293000595" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@hormoneszen" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@HormoneZen" target="_blank" rel="noopener">YouTube</a></li></ul></div>
   </div>
@@ -150,7 +150,7 @@ page('index.html', 'Hormones Zen · Association de santé hormonale féminine, P
   <span class="eyebrow">Association loi 1901 · actions gratuites</span>
   <h1>Comprendre son corps, à chaque âge de la vie</h1>
   <p class="lead">Hormones Zen informe gratuitement sur la santé hormonale des femmes, à tous les âges : webinaires en ligne, ateliers, conférences et cercles de femmes, avec les mairies, les MVAC, les centres sociaux et les associations.</p>
-  <div class="btns"><a class="btn btn-p" href="agenda.html#lives">Les webinaires gratuits</a><a class="btn btn-o" href="ateliers.html">Nos ateliers</a></div>
+  <div class="btns"><a class="btn btn-p" href="ateliers.html#lives">Les webinaires gratuits</a><a class="btn btn-o" href="ateliers.html">Nos ateliers</a></div>
  </div>
  <figure class="photo"><img src="assets/img/ph-amies-foret.webp" alt="Trois amies souriantes font la fête dans un jardin verdoyant" width="1200" height="953" style="aspect-ratio:5/4;object-position:50% 25%"></figure>
 </div></section>
@@ -162,10 +162,10 @@ page('index.html', 'Hormones Zen · Association de santé hormonale féminine, P
  <div class="sec-head"><span class="eyebrow">Notre mission</span><h2>Que chaque femme sache ce qui se passe dans son corps, et quand consulter</h2>
  <p>Règles douloureuses, fertilité, grossesse, périménopause : la santé hormonale touche toutes les femmes, à tous les âges. Pourtant l’information de prévention reste rare et souvent mal adaptée. Hormones Zen veut changer cela, avec des rencontres simples, chaleureuses et sans jugement.</p></div>
  <div class="grid g4">
-  <div class="card"><h3>Webinaires gratuits</h3><p>Chaque jeudi soir, de janvier à mars 2027 : une heure en direct pour comprendre la périménopause et poser ses questions.</p><a class="more" href="agenda.html#lives">Le programme →</a></div>
+  <div class="card"><h3>Webinaires gratuits</h3><p>Chaque jeudi soir, de janvier à mars 2027 : une heure en direct pour comprendre la périménopause et poser ses questions.</p><a class="more" href="ateliers.html#lives">Le programme →</a></div>
   <div class="card"><h3>Ateliers collectifs</h3><p>Alimentation, cycles, ménopause : des thèmes concrets, expliqués simplement, avec des dégustations et des gestes à refaire chez soi.</p><a class="more" href="ateliers.html">Voir les ateliers →</a></div>
   <div class="card"><h3>Conférences de prévention</h3><p>Pour un public large, dans une mairie, une MVAC, une médiathèque ou un événement : comprendre, défaire les idées reçues, savoir quand consulter.</p><a class="more" href="ateliers.html#formats">Les formats →</a></div>
-  <div class="card"><h3>Cercles de femmes</h3><p>Des temps de parole où chacune peut s’exprimer sans être jugée, partager son expérience et repartir moins seule.</p><a class="more" href="agenda.html">L’agenda →</a></div>
+  <div class="card"><h3>Cercles de femmes</h3><p>Des temps de parole où chacune peut s’exprimer sans être jugée, partager son expérience et repartir moins seule.</p><a class="more" href="ateliers.html#agenda">L’agenda →</a></div>
  </div>
 </div></section>
 
@@ -191,7 +191,7 @@ page('index.html', 'Hormones Zen · Association de santé hormonale féminine, P
  <div class="sec-head center"><span class="eyebrow">Agir ensemble</span><h2>Trois manières de nous rejoindre</h2></div>
  <div class="grid g3">
   <div class="card"><h3>Vous êtes une mairie ou une structure</h3><p>Accueillez gratuitement un atelier ou une conférence dans votre commune, votre MVAC, votre centre social ou votre association.</p><a class="more" href="partenaires.html">Devenir partenaire →</a></div>
-  <div class="card"><h3>Vous voulez participer</h3><p>Retrouvez les prochaines dates et soyez prévenue des nouveaux ateliers près de chez vous.</p><a class="more" href="agenda.html">Voir l’agenda →</a></div>
+  <div class="card"><h3>Vous voulez participer</h3><p>Retrouvez les prochaines dates et soyez prévenue des nouveaux ateliers près de chez vous.</p><a class="more" href="ateliers.html#agenda">Voir l’agenda →</a></div>
   <div class="card"><h3>Vous voulez nous soutenir</h3><p>Adhérez à l’association ou faites un don : chaque soutien permet d’ouvrir de nouveaux ateliers gratuits.</p><a class="more" href="soutenir.html">Nous soutenir →</a></div>
  </div>
 </div></section>
@@ -242,22 +242,38 @@ page('association.html', 'L’association · Hormones Zen',
 ''' + band('Rejoignez l’association', 'Adhérer, c’est soutenir la prévention et être prévenue en priorité des ateliers.', '<a class="btn btn-g" href="soutenir.html">Adhérer ou donner</a>'))
 
 # ---------------- Ateliers
-page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
-     'Ateliers et conférences gratuits de santé hormonale féminine pour les mairies, MVAC, centres sociaux et associations : alimentation, cycles, maternité, ménopause.',
+page('ateliers.html', 'Ateliers, conférences et agenda · Hormones Zen',
+     'Les ateliers, conférences, webinaires et cercles de femmes gratuits de l’association Hormones Zen : prochaines dates et thèmes pour les mairies, MVAC, centres sociaux et associations.',
      f'''<section class="p-hero"><div class="wrap narrow">
- <span class="eyebrow">Ateliers et conférences gratuits</span><h1>Apprendre ensemble, dans la bonne humeur</h1>
- <p class="lead">Des interventions gratuites, ludiques et accessibles à toutes, des jeunes filles aux femmes ménopausées. Plus qu’un cours, un temps d’échange où chacune repart avec des gestes concrets.</p>
+ <span class="eyebrow">Ateliers, conférences et agenda · tout est gratuit</span><h1>Apprendre ensemble, dans la bonne humeur</h1>
+ <p class="lead">Webinaires, ateliers, conférences et cercles de femmes, des jeunes filles aux femmes ménopausées. Plus qu’un cours, un temps d’échange où chacune repart avec des gestes concrets. De janvier à mars 2027, un webinaire chaque jeudi ; de février à juin, un atelier par mois.</p>
+ <div class="btns" style="justify-content:center"><a class="btn btn-p" href="#agenda">Les prochaines dates</a><a class="btn btn-o" href="#formats">Accueillir un atelier</a></div>
 </div></section>
-<section><div class="wrap">
- <figure class="photo"><img src="assets/img/ph-atelier-salle.webp" alt="Des participantes et des participants attentifs, assis autour de tables dans une salle lumineuse" width="1600" height="800" loading="lazy" style="aspect-ratio:2/1;object-position:50% 60%;margin-bottom:34px"></figure>
- <div class="grid g2">
-  <div class="card"><span class="tag">Alimentation · tous âges</span><h3>Ton corps change, ton assiette aussi</h3><p><b>Manger juste, de l’adolescence à la ménopause.</b> Ce dont le corps a besoin à chaque âge, expliqué simplement, avec des dégustations de jus, de fruits et de légumes pendant l’exposé.</p><p class="mini">Environ 1 heure · jusqu’à 30 personnes</p></div>
-  <div class="card"><span class="tag">Ménopause</span><h3>Ménopause &amp; Renaissance</h3><p><b>Et si la ménopause était ton meilleur recommencement ?</b> Comprendre la transition hormonale, reconnaître les changements, trouver des repères concrets (alimentation, activité physique, sommeil), savoir quand consulter, et faire de ce passage une nouvelle étape.</p><p class="mini">30 minutes à 1 h 30 avec les échanges · ouvert à toutes et tous</p></div>
+<div id="agenda"></div>
+<section class="mist" id="lives"><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">Webinaires gratuits · janvier à mars</span><h2>La périménopause, chaque jeudi à 20&nbsp;h&nbsp;30</h2></div>
+ <div class="event" style="grid-template-columns:1fr">
+ <div>
+ <p class="lead">De janvier à mars 2027, un webinaire gratuit chaque jeudi pour comprendre la périménopause et la ménopause, poser vos questions en direct et repartir avec des repères concrets. Live en direct avec Angélique Epee, naturopathe.</p>
+ <ul class="event-meta">
+   <li><b>Jeudi 7 janvier</b> · Suis-je en périménopause ? Les premiers signes</li>
+   <li><b>Jeudi 14 janvier</b> · L’épuisement, le symptôme dont on ne parle pas</li>
+   <li><b>Jeudi 21 janvier</b> · Le sommeil et les réveils à 3 h du matin</li>
+   <li><b>Jeudi 28 janvier</b> · Le brouillard mental</li>
+   <li><b>Jeudi 4 février</b> · L’humeur, l’anxiété et la colère</li>
+   <li><b>Jeudi 11 février</b> · Intimité et libido</li>
+   <li><b>Jeudi 18 février</b> · La prise de poids et le métabolisme</li>
+   <li><b>Jeudi 25 février</b> · Muscle, os et renforcement</li>
+   <li><b>Jeudi 4 mars</b> · Le traitement hormonal de la ménopause (THM) : en parler avec son médecin</li>
+   <li><b>Jeudi 11 mars</b> · Plantes et compléments : ce que l’on sait, les précautions</li>
+ </ul>
+ <p class="muted" style="margin:10px 0 0">Une campagne nationale sur la ménopause est annoncée pour janvier 2027. <a href="menopause.html" >La campagne et nos sources officielles</a></p>
+ <p class="muted" style="margin:10px 0 0">Heure de Paris (20 h 30 à Douala et Yaoundé, 19 h 30 à Abidjan et Dakar).</p>
+ <div class="btns"><a class="btn btn-p" href="telechargements/lives-jeudi-2027.ics" download>Ajouter les 10 webinaires à mon agenda</a><a class="btn btn-o" href="https://mussima.fr/mafo/app/#communaute">M’inscrire dans l’appli Mafo</a></div>
  </div>
- <figure style="margin:34px auto 0;max-width:560px"><img src="assets/img/angelique-epee-conference.webp" alt="Angélique Epee animant une conférence sur la santé hormonale des femmes" width="960" height="1200" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;border-radius:22px;box-shadow:var(--shadow)"></figure>
- <p class="center" style="margin-top:24px">D’autres thèmes peuvent être construits sur mesure : cycles et syndrome prémenstruel, adolescence, grossesse et post-partum, stress et sommeil.</p>
+ </div>
 </div></section>
-<section class="mist" id="soupe-joumou"><div class="wrap split">
+<section id="soupe-joumou"><div class="wrap split">
  <div>
   <span class="eyebrow">Prochain atelier · dimanche 24 janvier 2027</span><h2>La soupe joumou : cuisiner la liberté, jouer l’histoire</h2>
   <p>Hormones Zen s’associe à l’association <b>Kafe Kiltirel</b> pour une journée autour de la soupe joumou, plat de la liberté haïtienne inscrit au patrimoine de l’UNESCO depuis 2021. Le matin, on la cuisine ensemble (atelier végétarien) et on partage le repas ; l’après-midi, on rejoue en trois actes la Révolution qui a mené à l’indépendance d’Haïti, le 1<sup>er</sup> janvier 1804.</p>
@@ -272,7 +288,20 @@ page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
  </div>
  <figure class="portrait"><img src="assets/img/atelier-soupe-joumou-2027.webp" alt="Affiche de la journée La soupe joumou, avec Kafe Kiltirel et Hormones Zen, le 24 janvier 2027 au Centre Rosa Parks, Paris 19e" width="900" height="1272" loading="lazy" style="aspect-ratio:900/1272"></figure>
 </div></section>
-<section class="alt"><div class="wrap split">
+<section class="alt" id="mensuels"><div class="wrap narrow">
+ <span class="eyebrow">Ateliers mensuels · février à juin 2027</span><h2>Un atelier par mois, cinq thèmes</h2>
+ <p>Cinq thèmes, cinq rendez-vous. Dates et lieux en cours de programmation avec nos structures partenaires : ils seront annoncés ici.</p>
+ <ul class="tl tl-v">
+  <li><a class="tl-pic" href="assets/img/atelier-2027-fevrier.webp" target="_blank" rel="noopener"><img src="assets/img/atelier-2027-fevrier.webp" alt="Affiche de l’atelier : Stress, cortisol et hormones : sortir du mode survie." width="900" height="985" loading="lazy"></a><div><span class="d">Février 2027</span><b>Stress, cortisol et hormones : sortir du mode survie.</b> Comprendre ce que le stress et la charge mentale font aux hormones, et retrouver des gestes simples pour souffler. Pour toutes, de 18 à 60 ans.</div></li>
+  <li><a class="tl-pic" href="assets/img/atelier-2027-mars.webp?v=2" target="_blank" rel="noopener"><img src="assets/img/atelier-2027-mars.webp?v=2" alt="Affiche de l’atelier : Plantes, épices et solutions naturelles : la pharmacie de la nature au service des hormones." width="900" height="985" loading="lazy"></a><div><span class="d">Mars 2027</span><b>Plantes, épices et solutions naturelles : la pharmacie de la nature au service des hormones.</b> Tisanes, épices de la cuisine, plantes du cycle et de la ménopause : à quoi elles servent, comment les utiliser sans risque et quand demander un avis médical. Avec dégustation de tisanes et d’épices. Pour toutes, de 18 à 65 ans.</div></li>
+  <li><a class="tl-pic" href="assets/img/atelier-2027-avril.webp" target="_blank" rel="noopener"><img src="assets/img/atelier-2027-avril.webp" alt="Affiche de l’atelier : Règles douloureuses, règles abondantes et syndrome prémenstruel : quand tout s’intensifie à la périménopause." width="900" height="985" loading="lazy"></a><div><span class="d">Avril 2027</span><b>Règles douloureuses, règles abondantes et syndrome prémenstruel : quand tout s’intensifie à la périménopause.</b> À l’approche de la quarantaine, beaucoup de femmes voient leurs douleurs, leurs saignements et leurs symptômes prémenstruels s’aggraver. Comprendre pourquoi, reconnaître les signes qui doivent amener à consulter (fibromes, manque de fer, endométriose) et repartir avec des solutions concrètes pour le quotidien. Pour les femmes de 35 à 55 ans.</div></li>
+  <li><a class="tl-pic" href="assets/img/atelier-2027-mai.webp" target="_blank" rel="noopener"><img src="assets/img/atelier-2027-mai.webp" alt="Affiche de l’atelier : Mères épuisées : charge mentale, sommeil et post-partum." width="900" height="985" loading="lazy"></a><div><span class="d">Mai 2027</span><b>Mères épuisées : charge mentale, sommeil et post-partum.</b> Un temps pour les mamans, à l’approche de la fête des mères, pour poser le fardeau et repartir avec des ressources.</div></li>
+  <li><a class="tl-pic" href="assets/img/atelier-2027-juin.webp" target="_blank" rel="noopener"><img src="assets/img/atelier-2027-juin.webp" alt="Affiche de l’atelier : Bien manger pendant la périménopause : l’assiette qui accompagne la transition." width="900" height="985" loading="lazy"></a><div><span class="d">Juin 2027</span><b>Bien manger pendant la périménopause : l’assiette qui accompagne la transition.</b> Ce qui change dans le corps après 40 ans (sucre, ventre, os, sommeil) et les ajustements alimentaires qui aident vraiment : protéines, fibres, bonnes graisses, calcium, rythme des repas. Avec dégustations et recettes inspirées des cuisines africaines.</div></li>
+ </ul>
+ <p class="mini">Nos ateliers sont des temps d’information et d’échange. Ils ne remplacent pas un avis médical.</p>
+ <div class="card" style="margin-top:24px"><h3>Être prévenue des dates</h3><p>Pour savoir dès qu’un de ces ateliers est programmé près de chez vous, écrivez-nous ou suivez <b>@hormoneszen</b> sur Instagram et Facebook.</p><div class="btns"><a class="btn btn-p" href="mailto:{MAIL}?subject=Me%20pr%C3%A9venir%20des%20prochains%20ateliers">{ICO["mail"]}Être prévenue</a><a class="btn btn-o" href="https://wa.me/{WA}" target="_blank" rel="noopener">{ICO["wa"]}WhatsApp</a></div></div>
+ </div></section>
+<section><div class="wrap split">
  <div>
   <span class="eyebrow">Notre dernier atelier</span><h2>Ménopause &amp; Renaissance au MINA</h2>
   <p>Le 5 décembre 2026, l’association a animé un atelier-conférence au MINA, le marché de créateur·ice·s africain·e·s, à Paris. Une dizaine de femmes, près d’une heure et demie d’échanges : comprendre la transition hormonale, reconnaître les changements, repartir avec des repères concrets.</p>
@@ -280,6 +309,16 @@ page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
   <div class="btns"><a class="btn btn-p" href="mailto:{MAIL_AT}?subject=Organiser%20un%20atelier">{ICO["mail"]}Accueillir cet atelier</a></div>
  </div>
  <figure class="portrait"><img src="assets/img/atelier-mina-2026.webp" alt="Affiche de l’atelier-conférence Ménopause et Renaissance au MINA, le 5 décembre 2026" width="800" height="875"><figcaption>Ménopause &amp; Renaissance<span>MINA, Paris, 5 décembre 2026</span></figcaption></figure>
+</div></section>
+<section class="alt" id="themes"><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">À la demande</span><h2>Nos ateliers et conférences</h2><p class="lead">Des thèmes que nous animons pour votre public, à la date qui vous convient.</p></div>
+ <figure class="photo"><img src="assets/img/ph-atelier-salle.webp" alt="Des participantes et des participants attentifs, assis autour de tables dans une salle lumineuse" width="1600" height="800" loading="lazy" style="aspect-ratio:2/1;object-position:50% 60%;margin-bottom:34px"></figure>
+ <div class="grid g2">
+  <div class="card"><span class="tag">Alimentation · tous âges</span><h3>Ton corps change, ton assiette aussi</h3><p><b>Manger juste, de l’adolescence à la ménopause.</b> Ce dont le corps a besoin à chaque âge, expliqué simplement, avec des dégustations de jus, de fruits et de légumes pendant l’exposé.</p><p class="mini">Environ 1 heure · jusqu’à 30 personnes</p></div>
+  <div class="card"><span class="tag">Ménopause</span><h3>Ménopause &amp; Renaissance</h3><p><b>Et si la ménopause était ton meilleur recommencement ?</b> Comprendre la transition hormonale, reconnaître les changements, trouver des repères concrets (alimentation, activité physique, sommeil), savoir quand consulter, et faire de ce passage une nouvelle étape.</p><p class="mini">30 minutes à 1 h 30 avec les échanges · ouvert à toutes et tous</p></div>
+ </div>
+ <figure style="margin:34px auto 0;max-width:560px"><img src="assets/img/angelique-epee-conference.webp" alt="Angélique Epee animant une conférence sur la santé hormonale des femmes" width="960" height="1200" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;border-radius:22px;box-shadow:var(--shadow)"></figure>
+ <p class="center" style="margin-top:24px">D’autres thèmes peuvent être construits sur mesure : cycles et syndrome prémenstruel, adolescence, grossesse et post-partum, stress et sommeil.</p>
 </div></section>
 <section id="formats"><div class="wrap split">
  <div>
@@ -332,55 +371,6 @@ page('menopause.html', 'Ménopause : la campagne nationale 2027 et nos sources �
 ''')
 
 # ---------------- Agenda
-page('agenda.html', 'Agenda · Hormones Zen',
-     'Les prochains webinaires gratuits, ateliers, conférences et cercles de femmes de l’association Hormones Zen.',
-     f'''<section class="p-hero"><div class="wrap narrow">
- <span class="eyebrow">Agenda</span><h1>Nos rendez-vous</h1>
- <p class="lead">Webinaires, ateliers, conférences et cercles de femmes, tous gratuits. De janvier à mars 2027, un webinaire chaque jeudi ; de février à juin, un atelier par mois, avec plusieurs mairies parisiennes.</p>
-</div></section>
-<section class="mist" id="lives"><div class="wrap">
- <div class="sec-head"><span class="eyebrow">Webinaires gratuits · janvier à mars</span><h2>La périménopause, chaque jeudi à 20&nbsp;h&nbsp;30</h2></div>
- <div class="event" style="grid-template-columns:1fr">
- <div>
- <p class="lead">De janvier à mars 2027, un webinaire gratuit chaque jeudi pour comprendre la périménopause et la ménopause, poser vos questions en direct et repartir avec des repères concrets. Live en direct avec Angélique Epee, naturopathe.</p>
- <ul class="event-meta">
-   <li><b>Jeudi 7 janvier</b> · Suis-je en périménopause ? Les premiers signes</li>
-   <li><b>Jeudi 14 janvier</b> · L’épuisement, le symptôme dont on ne parle pas</li>
-   <li><b>Jeudi 21 janvier</b> · Le sommeil et les réveils à 3 h du matin</li>
-   <li><b>Jeudi 28 janvier</b> · Le brouillard mental</li>
-   <li><b>Jeudi 4 février</b> · L’humeur, l’anxiété et la colère</li>
-   <li><b>Jeudi 11 février</b> · Intimité et libido</li>
-   <li><b>Jeudi 18 février</b> · La prise de poids et le métabolisme</li>
-   <li><b>Jeudi 25 février</b> · Muscle, os et renforcement</li>
-   <li><b>Jeudi 4 mars</b> · Le traitement hormonal de la ménopause (THM) : en parler avec son médecin</li>
-   <li><b>Jeudi 11 mars</b> · Plantes et compléments : ce que l’on sait, les précautions</li>
- </ul>
- <p class="muted" style="margin:10px 0 0">Une campagne nationale sur la ménopause est annoncée pour janvier 2027. <a href="menopause.html" >La campagne et nos sources officielles</a></p>
- <p class="muted" style="margin:10px 0 0">Heure de Paris (20 h 30 à Douala et Yaoundé, 19 h 30 à Abidjan et Dakar).</p>
- <div class="btns"><a class="btn btn-p" href="telechargements/lives-jeudi-2027.ics" download>Ajouter les 10 webinaires à mon agenda</a><a class="btn btn-o" href="https://mussima.fr/mafo/app/#communaute">M’inscrire dans l’appli Mafo</a></div>
- </div>
- </div>
-</div></section>
-<section><div class="wrap narrow">
- <h2>À venir : un atelier par mois, de février à juin 2027</h2>
- <p>Cinq thèmes, cinq rendez-vous. Dates et lieux en cours de programmation avec nos structures partenaires : ils seront annoncés ici.</p>
- <ul class="tl tl-v">
-  <li><a class="tl-pic" href="assets/img/atelier-2027-fevrier.webp" target="_blank" rel="noopener"><img src="assets/img/atelier-2027-fevrier.webp" alt="Affiche de l’atelier : Stress, cortisol et hormones : sortir du mode survie." width="900" height="985" loading="lazy"></a><div><span class="d">Février 2027</span><b>Stress, cortisol et hormones : sortir du mode survie.</b> Comprendre ce que le stress et la charge mentale font aux hormones, et retrouver des gestes simples pour souffler. Pour toutes, de 18 à 60 ans.</div></li>
-  <li><a class="tl-pic" href="assets/img/atelier-2027-mars.webp?v=2" target="_blank" rel="noopener"><img src="assets/img/atelier-2027-mars.webp?v=2" alt="Affiche de l’atelier : Plantes, épices et solutions naturelles : la pharmacie de la nature au service des hormones." width="900" height="985" loading="lazy"></a><div><span class="d">Mars 2027</span><b>Plantes, épices et solutions naturelles : la pharmacie de la nature au service des hormones.</b> Tisanes, épices de la cuisine, plantes du cycle et de la ménopause : à quoi elles servent, comment les utiliser sans risque et quand demander un avis médical. Avec dégustation de tisanes et d’épices. Pour toutes, de 18 à 65 ans.</div></li>
-  <li><a class="tl-pic" href="assets/img/atelier-2027-avril.webp" target="_blank" rel="noopener"><img src="assets/img/atelier-2027-avril.webp" alt="Affiche de l’atelier : Règles douloureuses, règles abondantes et syndrome prémenstruel : quand tout s’intensifie à la périménopause." width="900" height="985" loading="lazy"></a><div><span class="d">Avril 2027</span><b>Règles douloureuses, règles abondantes et syndrome prémenstruel : quand tout s’intensifie à la périménopause.</b> À l’approche de la quarantaine, beaucoup de femmes voient leurs douleurs, leurs saignements et leurs symptômes prémenstruels s’aggraver. Comprendre pourquoi, reconnaître les signes qui doivent amener à consulter (fibromes, manque de fer, endométriose) et repartir avec des solutions concrètes pour le quotidien. Pour les femmes de 35 à 55 ans.</div></li>
-  <li><a class="tl-pic" href="assets/img/atelier-2027-mai.webp" target="_blank" rel="noopener"><img src="assets/img/atelier-2027-mai.webp" alt="Affiche de l’atelier : Mères épuisées : charge mentale, sommeil et post-partum." width="900" height="985" loading="lazy"></a><div><span class="d">Mai 2027</span><b>Mères épuisées : charge mentale, sommeil et post-partum.</b> Un temps pour les mamans, à l’approche de la fête des mères, pour poser le fardeau et repartir avec des ressources.</div></li>
-  <li><a class="tl-pic" href="assets/img/atelier-2027-juin.webp" target="_blank" rel="noopener"><img src="assets/img/atelier-2027-juin.webp" alt="Affiche de l’atelier : Bien manger pendant la périménopause : l’assiette qui accompagne la transition." width="900" height="985" loading="lazy"></a><div><span class="d">Juin 2027</span><b>Bien manger pendant la périménopause : l’assiette qui accompagne la transition.</b> Ce qui change dans le corps après 40 ans (sucre, ventre, os, sommeil) et les ajustements alimentaires qui aident vraiment : protéines, fibres, bonnes graisses, calcium, rythme des repas. Avec dégustations et recettes inspirées des cuisines africaines.</div></li>
- </ul>
- <p class="mini">Nos ateliers sont des temps d’information et d’échange. Ils ne remplacent pas un avis médical.</p>
- <div class="card" style="margin-top:24px"><h3>Être prévenue des dates</h3><p>Pour savoir dès qu’un de ces ateliers est programmé près de chez vous, écrivez-nous ou suivez <b>@hormoneszen</b> sur Instagram et Facebook.</p><div class="btns"><a class="btn btn-p" href="mailto:{MAIL}?subject=Me%20pr%C3%A9venir%20des%20prochains%20ateliers">{ICO["mail"]}Être prévenue</a><a class="btn btn-o" href="https://wa.me/{WA}" target="_blank" rel="noopener">{ICO["wa"]}WhatsApp</a></div></div>
- <h2 style="margin-top:48px">Ils ont eu lieu</h2>
- <ul class="tl">
-  <li><span class="d">5 déc. 2026</span><div><b>Ménopause &amp; Renaissance</b>, atelier-conférence au MINA, le marché de créateur·ice·s africain·e·s, Paris 17e. Une dizaine de participantes, près d’une heure et demie d’échanges.<img src="assets/img/atelier-mina-2026.webp" alt="Affiche de l’atelier-conférence Ménopause et Renaissance au MINA, le 5 décembre 2026" width="800" height="875" style="display:block;width:100%;max-width:340px;height:auto;margin-top:16px;border-radius:18px;box-shadow:var(--shadow)"></div></li>
- </ul>
-</div></section>
-''' + band('Vous voulez accueillir une date ?', 'Mairie, MVAC, association : proposez-nous un lieu et un public.', '<a class="btn btn-g" href="partenaires.html">Devenir partenaire</a>'))
-
-
 # ---------------- Nyango (même présentation que mussima.fr/nyango.html, plus le volet humanitaire)
 NY_MUSSIMA = '<section class="p-hero"><div class="wrap">\n <div class="logo-box"><img src="assets/img/nyango-logo.webp" alt="Logo Nyango : femme enceinte au turban, tons orangés" width="420" height="840"></div>\n <div><span class="tag ny">Appli grossesse · gratuite</span><h1>Nyango, ma grossesse en questions</h1>\n <p class="lead">Une application qui parle. 88 réponses audio, écrites par Angélique Epee, pour accompagner les futures mamans pendant la grossesse et les premiers jours du bébé. Même sans savoir lire. Même sans internet. Diffusée uniquement en Afrique.</p>\n <p style="font-weight:700;margin:0 0 18px"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg>En français et en anglais, à l’oral et à l’écrit. Versions écrites dans 7 autres langues en préparation.</p>\n <div class="btns"><a class="btn btn-ny" href="https://mussima.fr/telechargements/Nyango.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.6 9.5l1.7-3a.4.4 0 00-.7-.4l-1.7 3a10.3 10.3 0 00-9.8 0l-1.7-3a.4.4 0 00-.7.4l1.7 3A9.6 9.6 0 002 17h20a9.6 9.6 0 00-4.4-7.5zM7.5 14.2a1 1 0 110-2 1 1 0 010 2zm9 0a1 1 0 110-2 1 1 0 010 2z"/></svg>Télécharger pour Android</a><a class="btn btn-ny-o" href="https://mussima.fr/nyango/app/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Essayer en ligne</a></div></div>\n</div></section>\n\n<section class="alt"><div class="wrap split">\n <div><span class="eyebrow" style="color:var(--ny)">Pour qui</span><h2>Pour les femmes que l’information n’atteint pas</h2>\n <p>Dans beaucoup de villages d’Afrique francophone, les futures mamans sont loin d’un centre de santé, lisent peu, et sont souvent très jeunes. Nyango leur apporte les bonnes informations, dans une voix rassurante, sur le téléphone qu’elles ont déjà.</p>\n <ul class="checks"><li><b>88 réponses audio</b> courtes, en français et en anglais, avec des mots simples</li><li><b>Les signes de danger</b> en tête de l’appli : quand aller tout de suite au centre de santé</li><li><b>Un calendrier illustré</b>, mois par mois, avec les gestes à faire</li><li><b>Fonctionne sans internet</b> une fois installée</li><li><b>Se partage par WhatsApp</b>, d’une femme à l’autre</li></ul></div>\n <div class="phones"><div class="phone"><img src="assets/img/ny1.webp" alt="Écran d’accueil de Nyango : écouter l’introduction et signes de danger" width="390" height="780" loading="lazy"></div><div class="phone"><img src="assets/img/ny2.webp" alt="Calendrier de grossesse de Nyango, mois 1" width="390" height="780" loading="lazy"></div></div>\n</div></section>\n\n<section><div class="wrap narrow center">\n <span class="eyebrow" style="color:var(--ny)">Notre engagement</span><h2>Un pont vers le soin, jamais un substitut</h2>\n <p class="lead">Nyango ne remplace ni la sage-femme, ni l’infirmière, ni le médecin. Elle aide à poser les bonnes questions, à reconnaître les signes d’alerte et à se rendre au centre de santé au bon moment.</p>\n</div></section>\n\n<section class="alt" id="telecharger"><div class="wrap split">\n <div><span class="eyebrow" style="color:var(--ny)">Obtenir Nyango</span><h2>Trois façons de l’avoir sur son téléphone</h2><p>Besoin d’aide ? <a href="https://mussima.fr/installer-nyango.html" target="_blank" rel="noopener"><b>Le guide d’installation pas à pas, Android et iPhone</b></a> — à partager par WhatsApp.</p>\n <div class="dl">\n  <div class="dl-item"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.6 9.5l1.7-3a.4.4 0 00-.7-.4l-1.7 3a10.3 10.3 0 00-9.8 0l-1.7-3a.4.4 0 00-.7.4l1.7 3A9.6 9.6 0 002 17h20a9.6 9.6 0 00-4.4-7.5zM7.5 14.2a1 1 0 110-2 1 1 0 010 2zm9 0a1 1 0 110-2 1 1 0 010 2z"/></svg></div><div><h3>L’application Android</h3><p>Pour les téléphones Android. Une icône Nyango sur l’écran d’accueil, tout fonctionne sans internet. Environ 30 Mo.</p><a class="btn btn-ny" href="https://mussima.fr/telechargements/Nyango.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.6 9.5l1.7-3a.4.4 0 00-.7-.4l-1.7 3a10.3 10.3 0 00-9.8 0l-1.7-3a.4.4 0 00-.7.4l1.7 3A9.6 9.6 0 002 17h20a9.6 9.6 0 00-4.4-7.5zM7.5 14.2a1 1 0 110-2 1 1 0 010 2zm9 0a1 1 0 110-2 1 1 0 010 2z"/></svg>Télécharger l’APK</a></div></div>\n  <div class="dl-item"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.5-.3z"/></svg></div><div><h3>Le fichier à partager par WhatsApp</h3><p>Pour tous les téléphones, même sans installation. On l’envoie comme « Document » et on l’ouvre dans le navigateur. Environ 20 Mo.</p><a class="btn btn-ny-o" href="https://mussima.fr/telechargements/Nyango.html" download><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.5-.3z"/></svg>Télécharger le fichier</a></div></div>\n  <div class="dl-item"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg></div><div><h3>En ligne</h3><p>Pour découvrir l’appli tout de suite, avec une connexion internet.</p><a class="btn btn-ny-o" href="https://mussima.fr/nyango/app/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Ouvrir Nyango</a></div></div>\n </div></div>\n <div><h3>Installer l’application Android</h3><ol class="steps"><li>Téléchargez le fichier, ou recevez-le par WhatsApp comme « Document ».</li><li>Touchez le fichier puis <b>Installer</b>.</li><li>Si le téléphone bloque, touchez <b>Paramètres</b> et autorisez cette source, puis revenez et touchez <b>Installer</b>.</li><li>L’icône Nyango apparaît sur l’écran d’accueil.</li></ol>\n <h3 style="margin-top:26px">Installer Nyango sur iPhone</h3><ol class="steps"><li>Ouvrez <b>mussima.fr/nyango/app</b> dans <b>Safari</b>, ou touchez « Ouvrir Nyango » ci-contre.</li><li>Touchez le bouton <b>Partager</b>, le carré avec une flèche vers le haut, en bas de l’écran.</li><li>Faites défiler et touchez <b>Sur l’écran d’accueil</b>, puis <b>Ajouter</b>.</li><li>Ouvrez Nyango une première fois avec internet. Elle fonctionne ensuite sans réseau, et chaque audio reste disponible hors ligne après une première écoute.</li></ol><p class="mini">Le fichier APK ne fonctionne pas sur iPhone.</p>\n <p class="notice" style="margin-top:18px">Nyango ne demande aucun compte, ne collecte aucune donnée et ne contient aucune publicité. <a href="https://mussima.fr/confidentialite.html" target="_blank" rel="noopener">En savoir plus</a></p></div>\n</div></section>\n\n'
 page('nyango.html', 'Nyango, ma grossesse en questions · Hormones Zen',
@@ -503,3 +493,8 @@ page('confidentialite.html', 'Confidentialité · Hormones Zen', 'Politique de c
 </div></section>''')
 
 print('ok')
+
+
+# ---------------- agenda.html : fusionnée avec ateliers.html, simple redirection
+_red = '''<!doctype html><html><head><meta charset="utf-8"><title>Agenda · Hormones Zen</title><meta name="robots" content="noindex"><link rel="canonical" href="ateliers.html#agenda"><meta http-equiv="refresh" content="0; url=ateliers.html#agenda"></head><body><a href="ateliers.html#agenda">ateliers.html</a><script>location.replace('ateliers.html'+(location.hash||'#agenda'))</script></body></html>'''
+open('agenda.html', 'w', encoding='utf-8').write(_red)
