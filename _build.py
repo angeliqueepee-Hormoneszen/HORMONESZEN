@@ -44,7 +44,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
         ld = '<script type="application/ld+json">' + json.dumps({
             "@context": "https://schema.org", "@type": "NGO", "name": "Hormones Zen",
             "alternateName": "Association Hormones Zen", "url": SITE,
-            "logo": SITE + "assets/img/hormoneszen-logo.png",
+            "logo": SITE + "assets/img/hormoneszen-logo-complet.png",
             "description": "Association loi 1901 d’éducation et de prévention en santé hormonale féminine : ateliers, conférences et cercles de femmes, de l’adolescence à la ménopause.",
             "email": MAIL, "address": {"@type": "PostalAddress", "streetAddress": "88 boulevard Saint-Germain", "postalCode": "75005", "addressLocality": "Paris", "addressCountry": "FR"},
             "founder": {"@type": "Person", "name": "Angélique Epee"},
@@ -68,9 +68,9 @@ def page(fname, title, desc, body, current=None, body_class=''):
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Hormones Zen">
-<meta property="og:image" content="{SITE}assets/img/hormoneszen-logo.png">
+<meta property="og:image" content="{SITE}assets/img/hormoneszen-logo-complet.png">
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=5">
 <style>
 .hz-logo{{width:100%;max-width:380px;}}
 .brand img{{}}
@@ -108,7 +108,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="top" id="top">
  <div class="wrap">
-  <a class="brand" href="index.html" aria-label="Hormones Zen, accueil"><img src="assets/img/hormoneszen-logo.png" alt="Hormones Zen" width="75" height="52"></a>
+  <a class="brand" href="index.html" aria-label="Hormones Zen, accueil"><img src="assets/img/hormoneszen-entete.webp" alt="Hormones Zen" width="198" height="60"></a>
   <button class="burger" aria-expanded="false" aria-controls="menu" onclick="var t=document.getElementById('top');var o=t.classList.toggle('nav-open');this.setAttribute('aria-expanded',o)"><span></span>Menu</button>
   <nav class="menu" id="menu" aria-label="Navigation principale">{nav}<a class="cta" href="contact.html">Contact</a></nav>
   <div class="lang" role="group" aria-label="Langue / Language"><a href="{fname}" aria-current="true" lang="fr">FR</a><a href="en/{fname}" lang="en" hreflang="en">EN</a></div>
@@ -121,7 +121,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
  <div class="wrap">
   <div class="foot">
    <div>
-    <img class="fb" src="assets/img/hormoneszen-logo.png" alt="Hormones Zen" width="180" height="125" style="background:#fff;border-radius:14px;padding:6px">
+    <img class="fb" src="assets/img/hormoneszen-logo-pied.webp" alt="Hormones Zen" width="260" height="77">
     <p>Association loi 1901 d’éducation et de prévention en santé hormonale féminine, de l’adolescence à la ménopause. Toutes nos actions sont gratuites.</p>
    </div>
    <div><h4>L’association</h4><ul><li><a href="association.html">Qui sommes-nous</a></li><li><a href="ateliers.html">Ateliers et agenda</a></li><li><a href="ateliers.html#lives">Webinaires gratuits</a></li><li><a href="nyango.html">Nyango, en Afrique</a></li><li><a href="soutenir.html">Adhérer, faire un don</a></li><li><a href="menopause.html">Ménopause : campagne et sources</a></li></ul></div>
