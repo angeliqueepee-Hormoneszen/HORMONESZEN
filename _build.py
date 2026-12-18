@@ -70,7 +70,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
 <meta property="og:site_name" content="Hormones Zen">
 <meta property="og:image" content="{SITE}assets/img/hormoneszen-logo-complet.png">
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="assets/site.css?v=6">
+<link rel="stylesheet" href="assets/site.css?v=7">
 <style>
 .hz-logo{{width:100%;max-width:380px;}}
 .brand img{{}}
