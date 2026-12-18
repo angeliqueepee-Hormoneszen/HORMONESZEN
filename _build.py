@@ -69,7 +69,10 @@ def page(fname, title, desc, body, current=None, body_class=''):
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Hormones Zen">
 <meta property="og:image" content="{SITE}assets/img/hormoneszen-logo-complet.png">
-<link rel="icon" type="image/png" href="favicon.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="assets/img/hz-icon-180.png?v=3">
 <link rel="stylesheet" href="assets/site.css?v=7">
 <style>
 .hz-logo{{width:100%;max-width:380px;}}
