@@ -70,7 +70,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
 <meta property="og:site_name" content="Hormones Zen">
 <meta property="og:image" content="{SITE}assets/img/hormoneszen-logo-complet.png">
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="assets/site.css?v=5">
+<link rel="stylesheet" href="assets/site.css?v=6">
 <style>
 .hz-logo{{width:100%;max-width:380px;}}
 .brand img{{}}
@@ -132,6 +132,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
   <p style="font-size:.82rem;margin-top:14px;opacity:.8">Les actions de l’association sont éducatives et préventives. Elles ne remplacent pas une consultation médicale.</p>
  </div>
 </footer>
+<script src="assets/anim.js?v=1" defer></script>
 </body>
 </html>
 '''
