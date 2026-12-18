@@ -257,6 +257,21 @@ page('ateliers.html', 'Ateliers et conférences · Hormones Zen',
  <figure style="margin:34px auto 0;max-width:560px"><img src="assets/img/angelique-epee-conference.webp" alt="Angélique Epee animant une conférence sur la santé hormonale des femmes" width="960" height="1200" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;border-radius:22px;box-shadow:var(--shadow)"></figure>
  <p class="center" style="margin-top:24px">D’autres thèmes peuvent être construits sur mesure : cycles et syndrome prémenstruel, adolescence, grossesse et post-partum, stress et sommeil.</p>
 </div></section>
+<section class="mist" id="soupe-joumou"><div class="wrap split">
+ <div>
+  <span class="eyebrow">Prochain atelier · dimanche 24 janvier 2027</span><h2>La soupe joumou : cuisiner la liberté, jouer l’histoire</h2>
+  <p>Hormones Zen s’associe à l’association <b>Kafe Kiltirel</b> pour une journée autour de la soupe joumou, plat de la liberté haïtienne inscrit au patrimoine de l’UNESCO depuis 2021. Le matin, on la cuisine ensemble (atelier végétarien) et on partage le repas ; l’après-midi, on rejoue en trois actes la Révolution qui a mené à l’indépendance d’Haïti, le 1<sup>er</sup> janvier 1804.</p>
+  <p><b>L’intervention d’Angélique, naturopathe : « Les bienfaits des épices haïtiennes et africaines, entre santé, traditions et héritage ancestral ».</b> Clou de girofle, thym, ail, piment, gingembre… les épices qui parfument la soupe joumou et nos cuisines ont aussi une histoire de soin. Leurs usages traditionnels pour la digestion, la vitalité et le bien-être, comment les intégrer au quotidien, et ce que les savoirs transmis par nos aînées nous apprennent encore aujourd’hui.</p>
+  <ul class="event-meta">
+   <li><b>Quand</b> · dimanche 24 janvier 2027, 10 h – 16 h 45</li>
+   <li><b>Où</b> · Centre Rosa Parks, Paris 19<sup>e</sup></li>
+   <li><b>Avec</b> · Christie Baz, médiatrice culturelle et autrice, et le conteur Félicien</li>
+   <li><b>Pour qui</b> · 10 à 40 personnes, jeux et animations pour les enfants</li>
+  </ul>
+  <div class="btns"><a class="btn btn-p" href="mailto:contact.kafekiltirel@gmail.com?subject=R%C3%A9servation%20soupe%20joumou%2024%20janvier">{ICO["mail"]}Réserver auprès de Kafe Kiltirel</a></div>
+ </div>
+ <figure class="portrait"><img src="assets/img/atelier-soupe-joumou-2027.webp" alt="Affiche de la journée La soupe joumou, avec Kafe Kiltirel et Hormones Zen, le 24 janvier 2027 au Centre Rosa Parks, Paris 19e" width="900" height="1272" loading="lazy" style="aspect-ratio:900/1272"></figure>
+</div></section>
 <section class="alt"><div class="wrap split">
  <div>
   <span class="eyebrow">Notre dernier atelier</span><h2>Ménopause &amp; Renaissance au MINA</h2>

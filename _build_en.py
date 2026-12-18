@@ -272,6 +272,21 @@ page('ateliers.html', 'Workshops and talks · Hormones Zen',
  <figure style="margin:34px auto 0;max-width:560px"><img src="{A}img/angelique-epee-conference.webp" alt="Angélique Epee giving a talk on women’s hormonal health" width="960" height="1200" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;border-radius:22px;box-shadow:var(--shadow)"></figure>
  <p class="center" style="margin-top:24px">Other topics can be tailored to your audience: cycles and premenstrual syndrome, adolescence, pregnancy and postpartum, stress and sleep.</p>
 </div></section>
+<section class="mist" id="soupe-joumou"><div class="wrap split">
+ <div>
+  <span class="eyebrow">Next workshop · Sunday 24 January 2027</span><h2>Soup joumou: cooking freedom, playing history</h2>
+  <p>Hormones Zen joins the association <b>Kafe Kiltirel</b> for a day around soup joumou, the Haitian dish of freedom, on UNESCO’s heritage list since 2021. In the morning, we cook it together (vegetarian workshop) and share the meal; in the afternoon, we replay in three acts the Revolution that led to Haiti’s independence on 1 January 1804.</p>
+  <p><b>Angélique’s talk, as a naturopath: “The benefits of Haitian and African spices, between health, traditions and ancestral heritage”.</b> Cloves, thyme, garlic, chilli, ginger… the spices that flavour soup joumou and our kitchens also have a history of care. Their traditional uses for digestion, vitality and well-being, how to bring them into everyday life, and what the knowledge passed down by our elders still teaches us today.</p>
+  <ul class="event-meta">
+   <li><b>When</b> · Sunday 24 January 2027, 10 am – 4.45 pm</li>
+   <li><b>Where</b> · Centre Rosa Parks, Paris 19th</li>
+   <li><b>With</b> · Christie Baz, cultural mediator and author, and the storyteller Félicien</li>
+   <li><b>Who</b> · 10 to 40 people, games and activities for children (in French)</li>
+  </ul>
+  <div class="btns"><a class="btn btn-p" href="mailto:contact.kafekiltirel@gmail.com?subject=Soup%20joumou%2024%20January%20booking">{ICO["mail"]}Book with Kafe Kiltirel</a></div>
+ </div>
+ <figure class="portrait"><img src="{A}img/atelier-soupe-joumou-2027.webp" alt="Poster for the soup joumou day with Kafe Kiltirel and Hormones Zen, 24 January 2027 at Centre Rosa Parks, Paris 19th" width="900" height="1272" loading="lazy" style="aspect-ratio:900/1272"></figure>
+</div></section>
 <section class="alt"><div class="wrap split">
  <div>
   <span class="eyebrow">Our latest workshop</span><h2>Menopause &amp; Renaissance at MINA</h2>
