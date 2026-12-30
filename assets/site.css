@@ -325,3 +325,14 @@ body{overflow-x:clip}
 @media (max-width:820px){.portrait,.hero .portrait{max-width:min(190px,50%);margin-left:auto;margin-right:auto}}
 .portrait img{border-width:4px;border-radius:20px}
 figure.portrait figcaption{position:static;transform:none;background:none;box-shadow:none;padding:0;margin:12px -40px 0;width:auto;min-width:0;max-width:none;font-size:1rem;white-space:normal}
+
+/* en-tête sur téléphone : logo, langue et menu tiennent dans la largeur */
+@media (max-width:520px){
+ .top .wrap{gap:8px;padding:0 14px;min-height:64px}
+ .top .brand{flex:0 1 auto;min-width:0}
+ .top .brand img{height:auto;width:clamp(104px,36vw,170px)}
+ .top .lang a{padding:7px 9px}
+ .top .burger{padding:10px 12px;gap:7px;flex:none}
+ .top .menu{max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);overflow-y:auto}
+ .top .menu a{padding:14px;font-size:1.02rem}
+}
