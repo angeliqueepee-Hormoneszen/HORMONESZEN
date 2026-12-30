@@ -73,7 +73,7 @@ def page(fname, title, desc, body, current=None, body_class=''):
 <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=3">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="assets/img/hz-icon-180.png?v=3">
-<link rel="stylesheet" href="assets/site.css?v=7">
+<link rel="stylesheet" href="assets/site.css?v=8">
 <style>
 .hz-logo{{width:100%;max-width:380px;}}
 .brand img{{}}
@@ -322,7 +322,7 @@ page('ateliers.html', 'Ateliers, conférences et agenda · Hormones Zen',
   <div class="card"><span class="tag">Alimentation · tous âges</span><h3>Ton corps change, ton assiette aussi</h3><p><b>Manger juste, de l’adolescence à la ménopause.</b> Ce dont le corps a besoin à chaque âge, expliqué simplement, avec des dégustations de jus, de fruits et de légumes pendant l’exposé.</p><p class="mini">Environ 1 heure · jusqu’à 30 personnes</p></div>
   <div class="card"><span class="tag">Ménopause</span><h3>Ménopause &amp; Renaissance</h3><p><b>Et si la ménopause était ton meilleur recommencement ?</b> Comprendre la transition hormonale, reconnaître les changements, trouver des repères concrets (alimentation, activité physique, sommeil), savoir quand consulter, et faire de ce passage une nouvelle étape.</p><p class="mini">30 minutes à 1 h 30 avec les échanges · ouvert à toutes et tous</p></div>
  </div>
- <figure style="margin:34px auto 0;max-width:560px"><img src="assets/img/angelique-epee-conference.webp" alt="Angélique Epee animant une conférence sur la santé hormonale des femmes" width="960" height="1200" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;border-radius:22px;box-shadow:var(--shadow)"></figure>
+ <figure style="margin:34px auto 0;max-width:min(280px,50%)"><img src="assets/img/angelique-epee-conference.webp" alt="Angélique Epee animant une conférence sur la santé hormonale des femmes" width="960" height="1200" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 20%;border-radius:22px;box-shadow:var(--shadow)"></figure>
  <p class="center" style="margin-top:24px">D’autres thèmes peuvent être construits sur mesure : cycles et syndrome prémenstruel, adolescence, grossesse et post-partum, stress et sommeil.</p>
 </div></section>
 <section id="formats"><div class="wrap split">
